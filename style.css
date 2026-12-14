@@ -425,3 +425,107 @@ html[lang="th"] .nav-container {
     }
 
 }
+
+
+/* ========================================
+   ACCOMMODATION GUIDE CARDS
+   ======================================== */
+
+.guide-section {
+    margin-bottom: 32px;
+}
+
+.guide-heading {
+    font-size: 22px;
+    font-weight: 600;
+    color: var(--color-primary);
+    margin-bottom: 16px;
+}
+
+.guide-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.guide-card {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+
+    background-color: var(--color-surface);
+    border-radius: var(--radius-lg);
+    padding: 20px;
+}
+
+.guide-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+
+    background-color: #F0F2ED;
+    color: var(--color-primary);
+    border-radius: var(--radius-md);
+}
+
+.guide-icon svg {
+    width: 24px;
+    height: 24px;
+}
+
+.guide-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.guide-content h3 {
+    color: var(--color-primary);
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 2px;
+}
+
+.guide-content p {
+    color: var(--color-text-muted);
+    font-size: 13px;
+}
+
+.guide-arrow {
+    width: 18px;
+    height: 18px;
+    color: var(--color-secondary);
+    flex-shrink: 0;
+}
+
+/* Guide Cards - Mobile */
+
+@media (max-width: 600px) {
+
+    .guide-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .guide-card {
+        padding: 16px;
+        gap: 12px;
+    }
+
+    .guide-heading {
+        font-size: 20px;
+    }
+
+    .guide-icon {
+        width: 44px;
+        height: 44px;
+    }
+
+    .guide-content h3 {
+        font-size: 15px;
+    }
+
+}

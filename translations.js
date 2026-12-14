@@ -40,7 +40,26 @@ const translations = {
         wifiGuideDescription: "Connect to the internet",
 
         selfCheckOut: "Self Check-out",
-        selfCheckOutDescription: "Before you leave"
+        selfCheckOutDescription: "Before you leave",
+
+        // Facilities & Services
+        facilitiesServices: "Facilities & Services",
+
+        facilities: "Facilities",
+        facilitiesDescription: "Explore our facilities",
+
+        airportTransfer: "Airport Transfer",
+        airportTransferDescription: "Travel to and from the airport",
+
+        // Explore & Assistance
+        exploreAssistance: "Explore & Assistance",
+
+        nearbyFood: "Nearby Food",
+        nearbyFoodDescription: "Discover local food",
+
+        contactAssistance: "Contact & Assistance",
+        contactAssistanceDescription: "We're here to help"
+
 
 
     },
@@ -79,7 +98,26 @@ const translations = {
         wifiGuideDescription: "เชื่อมต่ออินเทอร์เน็ต",
 
         selfCheckOut: "เช็กเอาต์ด้วยตนเอง",
-        selfCheckOutDescription: "ขั้นตอนก่อนออกจากที่พัก"
+        selfCheckOutDescription: "ขั้นตอนก่อนออกจากที่พัก",
+
+        // Facilities & Services
+        facilitiesServices: "สิ่งอำนวยความสะดวกและบริการ",
+
+        facilities: "สิ่งอำนวยความสะดวก",
+        facilitiesDescription: "ข้อมูลสิ่งอำนวยความสะดวก",
+
+        airportTransfer: "บริการรับส่งสนามบิน",
+        airportTransferDescription: "การเดินทางไปและกลับสนามบิน",
+
+        // Explore & Assistance
+        exploreAssistance: "สถานที่ใกล้เคียงและความช่วยเหลือ",
+
+        nearbyFood: "ร้านอาหารใกล้เคียง",
+        nearbyFoodDescription: "แนะนำร้านอาหารใกล้ที่พัก",
+
+        contactAssistance: "ติดต่อและขอความช่วยเหลือ",
+        contactAssistanceDescription: "ช่องทางติดต่อเจ้าหน้าที่"
+
 
 
     }

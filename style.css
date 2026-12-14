@@ -391,3 +391,37 @@ img {
     }
 
 }
+
+/* ========================================
+   THAI LANGUAGE TYPOGRAPHY
+   ======================================== */
+
+html[lang="th"] body {
+    font-family: 'Noto Sans Thai', 'Inter', sans-serif;
+}
+
+html[lang="th"] .welcome-title {
+    letter-spacing: 0;
+    line-height: 1.4;
+}
+
+html[lang="th"] .section-label,
+html[lang="th"] .time-label {
+    letter-spacing: 0;
+}
+
+html[lang="th"] .welcome-description {
+    line-height: 1.8;
+}
+
+html[lang="th"] .nav-container {
+    gap: 24px;
+}
+
+@media (max-width: 768px) {
+
+    html[lang="th"] .nav-container {
+        gap: 0;
+    }
+
+}

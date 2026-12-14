@@ -32,3 +32,76 @@ if (menuToggle && siteNav) {
     });
 
 }
+
+
+/* ========================================
+   LANGUAGE SWITCHING
+   ======================================== */
+
+const languageButtons = document.querySelectorAll('.language-btn');
+
+function setLanguage(language) {
+
+    // Validate selected language
+    if (!Object.hasOwn(translations, language)) {
+        language = 'en';
+    }
+
+    // Update document language
+    document.documentElement.lang = language;
+
+    // Update translated content
+    document.querySelectorAll('[data-i18n]').forEach(element => {
+
+        const key = element.dataset.i18n;
+        const translation = translations[language][key];
+
+        if (typeof translation === 'string') {
+            element.textContent = translation;
+        }
+
+    });
+
+    // Update active language button
+    languageButtons.forEach(button => {
+
+        const isActive = button.dataset.lang === language;
+
+        button.classList.toggle('active', isActive);
+        button.setAttribute('aria-pressed', String(isActive));
+
+    });
+
+    // Update browser tab title
+    document.title =
+        'Convenient Resort | ' + translations[language].navGuide;
+
+    // Remember selected language
+    try {
+        localStorage.setItem('preferredLanguage', language);
+    } catch (error) {
+        // Language switching still works without storage
+    }
+
+}
+
+// Language button events
+languageButtons.forEach(button => {
+
+    button.addEventListener('click', () => {
+        setLanguage(button.dataset.lang);
+    });
+
+});
+
+// Load saved language
+let savedLanguage = 'en';
+
+try {
+    savedLanguage =
+        localStorage.getItem('preferredLanguage') || 'en';
+} catch (error) {
+    // Use English if storage is unavailable
+}
+
+setLanguage(savedLanguage);

@@ -1,0 +1,55 @@
+
+/* ========================================
+   CONVENIENT RESORT
+   Translation Dictionary
+   ======================================== */
+
+const translations = {
+
+    en: {
+
+        // Navigation
+        navHome: "Home",
+        navGuide: "Accommodation Guide",
+        navRooms: "Rooms",
+        navResidents: "Residents",
+        navServices: "Services",
+        navContact: "Contact",
+
+        // Welcome Section
+        welcomeLabel: "Accommodation Guide",
+        welcomeTitle: "Welcome to your stay.",
+        welcomeDescription: "Everything you need for a comfortable stay at Convenient Resort.",
+
+        // Check-in & Check-out
+        checkIn: "Check-in",
+        checkOut: "Check-out",
+        checkInDescription: "From 2:00 PM",
+        checkOutDescription: "By 11:00 AM"
+
+    },
+
+    th: {
+
+        // Navigation
+        navHome: "หน้าแรก",
+        navGuide: "คู่มือการเข้าพัก",
+        navRooms: "ห้องพัก",
+        navResidents: "ข้อมูลผู้เช่า",
+        navServices: "บริการ",
+        navContact: "ติดต่อเรา",
+
+        // Welcome Section
+        welcomeLabel: "คู่มือการเข้าพัก",
+        welcomeTitle: "ยินดีต้อนรับสู่ที่พักของเรา",
+        welcomeDescription: "ข้อมูลสำคัญสำหรับการเข้าพักอย่างสะดวกสบายที่คอนวิเนียน รีสอร์ท",
+
+        // Check-in & Check-out
+        checkIn: "เช็กอิน",
+        checkOut: "เช็กเอาต์",
+        checkInDescription: "ตั้งแต่ 14.00 น.",
+        checkOutDescription: "ภายใน 11.00 น."
+
+    }
+
+};

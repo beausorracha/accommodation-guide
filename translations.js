@@ -58,9 +58,13 @@ const translations = {
         nearbyFoodDescription: "Discover local food",
 
         contactAssistance: "Contact & Assistance",
-        contactAssistanceDescription: "We're here to help"
+        contactAssistanceDescription: "We're here to help",
 
-
+        // Global Footer
+        footerLocation: "Lat Krabang, Bangkok, Thailand",
+        footerContact: "Contact Us",
+        footerDirections: "Get Directions",
+        footerCopyright: "All rights reserved."
 
     },
 
@@ -116,9 +120,13 @@ const translations = {
         nearbyFoodDescription: "แนะนำร้านอาหารใกล้ที่พัก",
 
         contactAssistance: "ติดต่อและขอความช่วยเหลือ",
-        contactAssistanceDescription: "ช่องทางติดต่อเจ้าหน้าที่"
+        contactAssistanceDescription: "ช่องทางติดต่อเจ้าหน้าที่",
 
-
+        // Global Footer
+        footerLocation: "ลาดกระบัง กรุงเทพมหานคร ประเทศไทย",
+        footerContact: "ติดต่อเรา",
+        footerDirections: "เส้นทางมายังที่พัก",
+        footerCopyright: "สงวนลิขสิทธิ์"
 
     }
 

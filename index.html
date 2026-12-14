@@ -18,16 +18,25 @@
 
 <body>
 
-    <!-- Header -->
-    <header class="site-header">
-        <div class="header-container">
-            <a href="index.html" class="brand">
-                <img 
-                src="assets/logos/logo-withoutTypo.svg" 
+
+<!-- Header -->
+<header class="site-header">
+
+    <div class="header-container">
+
+        <!-- Brand -->
+        <a href="index.html" class="brand">
+            <img
+                src="assets/logos/logo-withoutTypo.svg"
                 alt="Convenient Resort"
                 class="brand-logo"
-                >
-            </a>
+            >
+        </a>
+
+        <!-- Header Actions -->
+        <div class="header-actions">
+
+            <!-- Language Switch -->
             <div class="language-switch">
                 <button class="language-btn active" lang="en">
                     EN
@@ -36,15 +45,106 @@
                     TH
                 </button>
             </div>
-        </div>
-    </header>
 
+            <!-- Mobile Menu Button -->
+            <button
+                class="menu-toggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false"
+                aria-controls="main-navigation"
+            >
+                <i data-lucide="menu"></i>
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- Main Navigation -->
+    <nav class="site-nav" id="main-navigation" aria-label="Main navigation">
+        <div class="nav-container">
+
+            <span class="nav-link unavailable">Home</span>
+
+            <a href="index.html" class="nav-link active" aria-current="page">
+                Accommodation Guide
+            </a>
+
+            <span class="nav-link unavailable">Rooms</span>
+
+            <span class="nav-link unavailable">Residents</span>
+
+            <span class="nav-link unavailable">Services</span>
+
+            <span class="nav-link unavailable">Contact</span>
+
+        </div>
+    </nav>
+
+</header>
+
+
+    <!-- Main Content -->
     <main class="main-container">
+
+        <!-- Welcome Section -->
+        <section class="welcome-section">
+
+            <p class="section-label">
+                Accommodation Guide
+            </p>
+
+            <h1 class="welcome-title">
+                Welcome to your stay.
+            </h1>
+
+            <p class="welcome-description">
+                Everything you need for a comfortable
+                stay at Convenient Resort.
+            </p>
+
+        </section>
+
+        <!-- Check-in & Check-out -->
+        <section class="stay-times">
+
+            <!-- Check-in -->
+            <div class="time-card">
+                <i data-lucide="log-in" class="time-icon"></i>
+
+                <h2 class="time-label">Check-in</h2>
+
+                <p class="time-value">14:00</p>
+
+                <p class="time-description">
+                    From 2:00 PM
+                </p>
+            </div>
+
+            <!-- Check-out -->
+            <div class="time-card">
+                <i data-lucide="log-out" class="time-icon"></i>
+
+                <h2 class="time-label">Check-out</h2>
+
+                <p class="time-value">11:00</p>
+
+                <p class="time-description">
+                    By 11:00 AM
+                </p>
+            </div>
+
+        </section>
 
     </main>
 
+    <!-- Icon Library -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- JavaScript -->
     <script src="script.js"></script>
 
 </body>
 </html>
+
 

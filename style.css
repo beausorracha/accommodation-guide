@@ -78,6 +78,7 @@ img {
 
 .site-header {
     background-color: var(--color-background);
+    border-bottom: 1px solid var(--color-border);
 }
 
 .header-container {
@@ -90,7 +91,6 @@ img {
     justify-content: space-between;
     gap: 16px;
 
-    border-bottom: 1px solid var(--color-border);
 }
 
 /* Brand Logo */
@@ -159,4 +159,235 @@ img {
     .main-container {
         padding: 20px;
     }
+}
+
+/* ========================================
+   GLOBAL NAVIGATION
+   ======================================== */
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.nav-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 24px;
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.nav-link {
+    position: relative;
+    display: block;
+    padding: 16px 0;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--color-text-muted);
+    white-space: nowrap;
+    transition: color 0.2s ease;
+}
+
+.nav-link:hover {
+    color: var(--color-primary);
+}
+
+.nav-link.active {
+    color: var(--color-primary);
+    font-weight: 600;
+}
+
+.nav-link.active::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background-color: var(--color-primary);
+}
+
+.nav-link.unavailable {
+    opacity: 0.45;
+    cursor: default;
+}
+
+.menu-toggle {
+    display: none;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    border: none;
+    color: var(--color-primary);
+    padding: 8px;
+}
+
+.menu-toggle svg {
+    width: 24px;
+    height: 24px;
+}
+
+/* Navigation - Mobile */
+
+@media (max-width: 768px) {
+
+    .menu-toggle {
+        display: flex;
+    }
+
+    .site-nav {
+        display: none;
+    }
+
+    .site-nav.open {
+        display: block;
+    }
+
+    .nav-container {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 8px 20px 20px;
+    }
+
+    .nav-link {
+        padding: 14px 12px;
+        border-radius: var(--radius-sm);
+    }
+
+    .nav-link.active {
+        background-color: #E3E7DE;
+    }
+
+    .nav-link.active::after {
+        display: none;
+    }
+
+}
+
+
+/* ========================================
+   WELCOME SECTION
+   ======================================== */
+
+.welcome-section {
+    padding: 32px 0;
+}
+
+.section-label {
+    color: var(--color-text-muted);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.welcome-title {
+    color: var(--color-primary);
+    font-size: 40px;
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: -1px;
+    margin-bottom: 16px;
+}
+
+.welcome-description {
+    color: var(--color-text-muted);
+    font-size: 16px;
+    line-height: 1.6;
+    max-width: 500px;
+}
+
+/* Welcome Section - Mobile */
+
+@media (max-width: 600px) {
+
+    .welcome-section {
+        padding: 24px 0;
+    }
+
+    .welcome-title {
+        font-size: 32px;
+    }
+
+    .welcome-description {
+        font-size: 14px;
+    }
+
+}
+
+
+/* ========================================
+   CHECK-IN & CHECK-OUT
+   ======================================== */
+
+.stay-times {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin-bottom: 32px;
+}
+
+.time-card {
+    background-color: var(--color-surface);
+    border-radius: var(--radius-lg);
+    padding: 24px;
+}
+
+.time-icon {
+    width: 24px;
+    height: 24px;
+    color: var(--color-primary);
+    margin-bottom: 16px;
+}
+
+.time-label {
+    color: var(--color-text-muted);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+}
+
+.time-value {
+    color: var(--color-primary);
+    font-size: 36px;
+    font-weight: 600;
+    line-height: 1.2;
+    margin-bottom: 4px;
+}
+
+.time-description {
+    color: var(--color-text-muted);
+    font-size: 13px;
+}
+
+/* Stay Times - Mobile */
+
+@media (max-width: 600px) {
+
+    .stay-times {
+        gap: 12px;
+        margin-bottom: 24px;
+    }
+
+    .time-card {
+        padding: 16px;
+    }
+
+    .time-value {
+        font-size: 28px;
+    }
+
+    .time-icon {
+        width: 20px;
+        height: 20px;
+        margin-bottom: 12px;
+    }
+
 }

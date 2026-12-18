@@ -639,3 +639,13 @@ html[lang="th"] .nav-container {
     }
 
 }
+
+/* Main Content & Footer Spacing */
+
+.main-container > .guide-section:last-child {
+    margin-bottom: 0;
+}
+
+.site-footer {
+    margin-top: 24px;
+}

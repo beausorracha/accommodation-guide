@@ -1004,3 +1004,189 @@ html[lang="th"] .arrival-info-description {
     }
 
 }
+
+/* ========================================
+   GUEST ASSISTANCE
+   ======================================== */
+
+.assistance-section {
+    background-color: var(--color-surface);
+    border-radius: var(--radius-lg);
+    padding: 24px;
+    margin-bottom: 32px;
+}
+
+.assistance-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.assistance-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+
+    background-color: #E3E7DE;
+    border-radius: var(--radius-md);
+    color: var(--color-primary);
+}
+
+.assistance-icon svg {
+    width: 24px;
+    height: 24px;
+}
+
+.assistance-title {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--color-primary);
+}
+
+.assistance-description {
+    font-size: 14px;
+    color: var(--color-text-muted);
+}
+
+
+/* Assistance Contact Rows */
+
+.assistance-contacts {
+    margin-bottom: 16px;
+}
+
+.assistance-contact {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+
+    padding: 16px 8px;
+    border-top: 1px solid var(--color-border);
+
+    transition: background-color 0.2s ease;
+}
+
+.assistance-contact:hover {
+    background-color: #F0F2ED;
+}
+
+.assistance-contact:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+}
+
+.assistance-contact-icon {
+    width: 22px;
+    height: 22px;
+    color: var(--color-primary);
+    flex-shrink: 0;
+}
+
+.assistance-contact-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.assistance-contact-label {
+    font-size: 12px;
+    color: var(--color-text-muted);
+}
+
+.assistance-contact-value {
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--color-primary);
+    overflow-wrap: anywhere;
+}
+
+.assistance-arrow {
+    width: 16px;
+    height: 16px;
+    color: var(--color-secondary);
+    flex-shrink: 0;
+}
+
+
+/* Assistance Note */
+
+.assistance-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+
+    background-color: var(--color-background);
+    border-radius: var(--radius-sm);
+    padding: 12px;
+
+    font-size: 13px;
+    line-height: 1.6;
+    color: var(--color-primary);
+}
+
+.assistance-note svg {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+
+/* Guest Assistance - Thai */
+
+html[lang="th"] .assistance-note {
+    line-height: 1.8;
+}
+
+
+/* Guest Assistance - Mobile */
+
+@media (max-width: 600px) {
+
+    .assistance-section {
+        padding: 16px;
+        margin-bottom: 24px;
+    }
+
+    .assistance-header {
+        gap: 12px;
+        margin-bottom: 16px;
+    }
+
+    .assistance-icon {
+        width: 44px;
+        height: 44px;
+    }
+
+    .assistance-title {
+        font-size: 18px;
+    }
+
+    .assistance-description {
+        font-size: 13px;
+    }
+
+    .assistance-contact {
+        gap: 12px;
+        padding: 14px 4px;
+    }
+
+    .assistance-contact-icon {
+        width: 20px;
+        height: 20px;
+    }
+
+    .assistance-contact-value {
+        font-size: 14px;
+    }
+
+    .assistance-note {
+        font-size: 12px;
+        padding: 10px;
+    }
+
+}

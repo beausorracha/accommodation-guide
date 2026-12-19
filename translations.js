@@ -96,12 +96,16 @@ const translations = {
         keyCollectionNote: "If you cannot find your key or are unsure which key belongs to you, please contact us before taking another key.",
 
         // Self Check-in - Step 03
-        checkInStep03: "Step 03",
-        checkInStep03Title: "Find Your Room",
-        checkInStep03Description: "After collecting your key, use the property map and your assigned room number to locate the correct building and floor.",
+        mapStepLabel: "STEP 03",
+        mapStepTitle: "Find Your Room",
+        mapStepDescription: "After collecting your key, use the property maps and your assigned room number to locate the correct building and floor.",
 
-        findRoomAssistance: "If you have difficulty finding your room, please contact us for assistance.",
-        viewPropertyMap: "View Property Map",
+        mapOverall: "Overall Property Map",
+        mapMainBuilding: "Main Building",
+        mapLeftWing: "Left Wing",
+        mapRightWing1: "Right Wing - Floor 1",
+        mapRightWing2: "Right Wing - Floor 2",
+        mapHint: "Tap any map to enlarge.",
 
         // Self Check-in - Step 04
         checkInStep04: "Step 04",
@@ -207,13 +211,16 @@ const translations = {
         keyCollection03: "กรุณาหยิบเฉพาะกุญแจห้องพักของท่านเท่านั้น",
         keyCollectionNote: "หากไม่พบกุญแจหรือไม่แน่ใจว่ากุญแจดอกใดเป็นของท่าน กรุณาติดต่อเจ้าหน้าที่ก่อนหยิบกุญแจห้องอื่น",
 
-        // Self Check-in - Step 03
-        checkInStep03: "ขั้นตอนที่ 03",
-        checkInStep03Title: "ค้นหาห้องพัก",
-        checkInStep03Description: "หลังจากรับกุญแจแล้ว กรุณาตรวจสอบแผนผังที่พักและหมายเลขห้องพัก เพื่อค้นหาอาคารและชั้นที่ท่านเข้าพัก",
+        mapStepLabel: "ขั้นตอนที่ 03",
+        mapStepTitle: "ค้นหาห้องพัก",
+        mapStepDescription: "หลังจากรับกุญแจแล้ว กรุณาตรวจสอบแผนผังที่พักและหมายเลขห้องพัก เพื่อค้นหาอาคารและชั้นที่ท่านเข้าพัก",
 
-        findRoomAssistance: "หากไม่พบห้องพัก กรุณาติดต่อเจ้าหน้าที่เพื่อขอความช่วยเหลือ",
-        viewPropertyMap: "ดูแผนผังที่พัก",
+        mapOverall: "แผนผังที่พัก",
+        mapMainBuilding: "อาคารหลัก",
+        mapLeftWing: "อาคารฝั่งซ้าย",
+        mapRightWing1: "อาคารฝั่งขวา - ชั้น 1",
+        mapRightWing2: "อาคารฝั่งขวา - ชั้น 2",
+        mapHint: "แตะที่แผนผังเพื่อขยายภาพ",
 
         // Self Check-in - Step 04
         checkInStep04: "ขั้นตอนที่ 04",

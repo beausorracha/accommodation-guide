@@ -49,7 +49,7 @@ function setLanguage(language) {
 
     // Update document language
     document.documentElement.lang = language;
-    
+
     // Switch property map images
     document.querySelectorAll('img[data-map]').forEach((image) => {
         const mapName = image.dataset.map.replace('.webp', '');
@@ -129,4 +129,71 @@ const currentYear = document.getElementById('current-year');
 
 if (currentYear) {
     currentYear.textContent = new Date().getFullYear();
+}
+
+/* ========================================
+   IMAGE LIGHTBOX
+   ======================================== */
+
+const imageLightbox = document.getElementById('image-lightbox');
+const lightboxImage = document.getElementById('lightbox-image');
+const lightboxCaption = document.getElementById('lightbox-caption');
+const lightboxClose = document.querySelector('.lightbox-close');
+
+if (imageLightbox && lightboxImage && lightboxCaption && lightboxClose) {
+
+    // Open enlarged map
+    document.querySelectorAll('.map-item').forEach(button => {
+
+        button.addEventListener('click', () => {
+
+            const image = button.querySelector('img');
+            const caption = button.querySelector('.map-caption');
+
+            if (!image) return;
+
+            const captionText = caption
+                ? caption.textContent.trim()
+                : image.alt;
+
+            lightboxImage.src = image.src;
+            lightboxImage.alt = captionText;
+            lightboxCaption.textContent = captionText;
+
+            const isThai = document.documentElement.lang === 'th';
+
+            lightboxClose.setAttribute(
+                'aria-label',
+                isThai ? 'ปิดรูปภาพ' : 'Close image'
+            );
+
+            imageLightbox.setAttribute(
+                'aria-label',
+                isThai ? 'แผนผังที่พักแบบขยาย' : 'Enlarged property map'
+            );
+
+            imageLightbox.showModal();
+            document.body.classList.add('lightbox-open');
+
+        });
+
+    });
+
+    // Close using X button
+    lightboxClose.addEventListener('click', () => {
+        imageLightbox.close();
+    });
+
+    // Close by clicking outside the image
+    imageLightbox.addEventListener('click', event => {
+        if (event.target === imageLightbox) {
+            imageLightbox.close();
+        }
+    });
+
+    // Restore page scrolling after closing
+    imageLightbox.addEventListener('close', () => {
+        document.body.classList.remove('lightbox-open');
+    });
+
 }

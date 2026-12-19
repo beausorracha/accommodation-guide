@@ -1190,3 +1190,227 @@ html[lang="th"] .assistance-note {
     }
 
 }
+
+
+/* ========================================
+   PROPERTY MAP GALLERY
+======================================== */
+
+.map-step-card {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 24px;
+}
+
+.map-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.map-item {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+    padding: 0;
+    border: none;
+    background: transparent;
+    color: var(--color-primary);
+    text-align: center;
+    cursor: zoom-in;
+}
+
+.map-featured {
+    grid-column: 1 / -1;
+    width: 100%;
+    max-width: 600px;
+    justify-self: center;
+}
+
+.map-image-wrapper {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    border-radius: var(--radius-md);
+    background-color: var(--color-background);
+    border: 1px solid var(--color-border);
+}
+
+.map-image-wrapper img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    transition: transform 0.25s ease;
+}
+
+.map-item:hover img {
+    transform: scale(1.025);
+}
+
+.map-item:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 4px;
+    border-radius: var(--radius-md);
+}
+
+.map-expand {
+    position: absolute;
+    right: 10px;
+    bottom: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border-radius: var(--radius-sm);
+    background-color: var(--color-primary);
+    color: #FFFFFF;
+}
+
+.map-expand svg {
+    width: 16px;
+    height: 16px;
+}
+
+.map-caption {
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.map-hint {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    color: var(--color-text-muted);
+    font-size: 12px;
+}
+
+.map-hint svg {
+    width: 14px;
+    height: 14px;
+    flex-shrink: 0;
+}
+
+/* Property Map Gallery - Mobile */
+
+@media (max-width: 600px) {
+
+    .map-step-card {
+        gap: 20px;
+    }
+
+    .map-gallery {
+        gap: 12px;
+    }
+
+    .map-caption {
+        font-size: 11px;
+    }
+
+    .map-expand {
+        width: 26px;
+        height: 26px;
+        right: 6px;
+        bottom: 6px;
+    }
+
+    .map-expand svg {
+        width: 13px;
+        height: 13px;
+    }
+
+}
+
+/* Property Map Instruction Card */
+
+.map-step-card {
+    background-color: var(--color-surface);
+    border-radius: var(--radius-lg);
+    padding: 24px;
+}
+
+.map-step-card .step-content {
+    margin-bottom: 24px;
+}
+
+.map-step-card .map-hint {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 20px;
+    font-size: 13px;
+    color: var(--color-text-muted);
+}
+
+.map-hint svg {
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+}
+
+/* Mobile Map Card */
+
+@media (max-width: 600px) {
+    .map-step-card {
+        padding: 16px;
+    }
+
+    .map-step-card .step-content {
+        margin-bottom: 20px;
+    }
+}
+
+/* Map Step Typography */
+
+.map-step-card .step-content {
+    font-family: var(--font-primary);
+}
+
+.map-step-card .step-label {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: var(--color-text-muted);
+    margin-bottom: 8px;
+}
+
+.map-step-card h3 {
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1.4;
+    color: var(--color-primary);
+    margin-bottom: 8px;
+}
+
+.map-step-card .step-content p:not(.step-label) {
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--color-text-muted);
+}
+
+/* Thai Typography */
+
+html[lang="th"] .map-step-card .step-label {
+    letter-spacing: 0;
+}
+
+html[lang="th"] .map-step-card .step-content p {
+    line-height: 1.8;
+}
+
+/* Mobile Typography */
+
+@media (max-width: 600px) {
+    .map-step-card h3 {
+        font-size: 16px;
+    }
+
+    .map-step-card .step-content p:not(.step-label) {
+        font-size: 14px;
+    }
+}

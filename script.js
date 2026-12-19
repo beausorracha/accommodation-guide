@@ -49,6 +49,14 @@ function setLanguage(language) {
 
     // Update document language
     document.documentElement.lang = language;
+    
+    // Switch property map images
+    document.querySelectorAll('img[data-map]').forEach((image) => {
+        const mapName = image.dataset.map.replace('.webp', '');
+        const suffix = language === 'th' ? 'thai' : 'eng';
+
+    image.src = `../assets/images/maps/${language}/${mapName}-${suffix}.webp`;
+    });
 
     // Update translated content
     document.querySelectorAll('[data-i18n]').forEach(element => {

@@ -241,35 +241,129 @@
 
         </article>
 
-        <!-- Step 03 -->
-        <article class="instruction-card">
+ 
+        <!-- Step 03: Find Your Room -->
+        <div class="step-card map-step-card">
 
-            <div class="instruction-content">
+        <div class="step-content">
+            <p class="step-number" data-i18n="step03">
+                STEP 03
+            </p>
 
-                <p class="instruction-number" data-i18n="checkInStep03">
-                    Step 03
-                </p>
+            <h3 data-i18n="findYourRoom">
+                Find Your Room
+            </h3>
 
-                <h2 class="instruction-title" data-i18n="checkInStep03Title">
-                    Find Your Room
-                </h2>
+            <p data-i18n="findYourRoomDescription">
+                After collecting your key, use the property maps
+                and your assigned room number to locate the
+                correct building and floor.
+            </p>
+        </div>
 
-                <p class="instruction-description" data-i18n="checkInStep03Description">
-                    Use our property map to locate your building and floor.
-                </p>
+        <div class="map-gallery">
 
-            </div>
+            <!-- Overall Property Map -->
+            <button type="button" class="map-item map-featured">
+                <div class="map-image-wrapper">
+                    <img
+                        src="../assets/images/maps/en/overall-map-eng.webp"
+                        data-map="overall-map.webp"
+                        alt="Overall Property Map"
+                        loading="lazy"
+                    >
+                    <span class="map-expand">
+                        <i data-lucide="maximize-2"></i>
+                    </span>
+                </div>
+                    <span class="map-caption" data-i18n="mapOverall">
+                        Overall Property Map
+                    </span>
+            </button>
 
-            <div class="instruction-image">
-                <img
-                src="../assets/images/property/front-office.webp"
-                alt="Convenient Resort front office"
-                loading="lazy"
-                decoding="async"
-                >
-            </div>
+            <!-- Main Building -->
+            <button type="button" class="map-item">
+                <div class="map-image-wrapper">
+                    <img
+                        src="../assets/images/maps/en/main-building-eng.webp"
+                        data-map="main-building.webp"
+                        alt="Main Building"
+                        loading="lazy"
+                    >
+                    <span class="map-expand">
+                        <i data-lucide="maximize-2"></i>
+                    </span>
+                </div>
+                <span class="map-caption" data-i18n="mapMainBuilding">
+                    Main Building
+                </span>
+            </button>
 
-        </article>
+            <!-- Left Wing -->
+            <button type="button" class="map-item">
+                <div class="map-image-wrapper">
+                    <img
+                        src="../assets/images/maps/en/left-wing-eng.webp"
+                        data-map="left-wing.webp"
+                        alt="Left Wing"
+                        loading="lazy"
+                    >
+                    <span class="map-expand">
+                        <i data-lucide="maximize-2"></i>
+                    </span>
+                </div>
+                <span class="map-caption" data-i18n="mapLeftWing">
+                    Left Wing
+                </span>
+            </button>
+
+            <!-- Right Wing: Floor 1 -->
+            <button type="button" class="map-item">
+                <div class="map-image-wrapper">
+                    <img
+                        src="../assets/images/maps/en/right-wing-floor-1-eng.webp"
+                        data-map="right-wing-floor-1.webp"
+                        alt="Right Wing - Floor 1"
+                        loading="lazy"
+                    >
+                    <span class="map-expand">
+                        <i data-lucide="maximize-2"></i>
+                    </span>
+                </div>
+                <span class="map-caption" data-i18n="mapRightWingFloor1">
+                    Right Wing - Floor 1
+                </span>
+            </button>
+
+            <!-- Right Wing: Floor 2 -->
+            <button type="button" class="map-item">
+                <div class="map-image-wrapper">
+                    <img
+                        src="../assets/images/maps/en/right-wing-floor-2-eng.webp"
+                        data-map="right-wing-floor-2.webp"
+                        alt="Right Wing - Floor 2"
+                        loading="lazy"
+                    >
+                    <span class="map-expand">
+                        <i data-lucide="maximize-2"></i>
+                    </span>
+                </div>
+                <span class="map-caption" data-i18n="mapRightWingFloor2">
+                    Right Wing - Floor 2
+                </span>
+            </button>
+
+        </div>
+
+    <p class="map-hint">
+        <i data-lucide="maximize-2"></i>
+        <span data-i18n="mapEnlargeHint">
+            Tap any map to enlarge.
+        </span>
+    </p>
+
+</div>
+
 
     </section>
 

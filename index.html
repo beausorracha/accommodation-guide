@@ -18,8 +18,10 @@
 
 <body>
 
+    <!-- ========================================
+         GLOBAL HEADER
+         ======================================== -->
 
-    <!-- Header -->
     <header class="site-header">
 
         <div class="header-container">
@@ -40,22 +42,23 @@
                 <div class="language-switch">
 
                     <button
-                    class="language-btn active" 
-                    lang="en"
-                    data-lang="en"
-                    aria-pressed="true"
+                        class="language-btn active"
+                        lang="en"
+                        data-lang="en"
+                        aria-pressed="true"
                     >
                         EN
                     </button>
 
-                    <button 
-                    class="language-btn" 
-                    lang="th"
-                    data-lang="th"
-                    aria-pressed="false"
+                    <button
+                        class="language-btn"
+                        lang="th"
+                        data-lang="th"
+                        aria-pressed="false"
                     >
                         TH
                     </button>
+
                 </div>
 
                 <!-- Mobile Menu Button -->
@@ -72,11 +75,12 @@
 
         </div>
 
-
-
         <!-- Main Navigation -->
-
-        <nav class="site-nav" id="main-navigation" aria-label="Main navigation">
+        <nav
+            class="site-nav"
+            id="main-navigation"
+            aria-label="Main navigation"
+        >
 
             <div class="nav-container">
 
@@ -84,7 +88,12 @@
                     Home
                 </span>
 
-                <a href="index.html" class="nav-link active" aria-current="page" data-i18n="navGuide">
+                <a
+                    href="index.html"
+                    class="nav-link active"
+                    aria-current="page"
+                    data-i18n="navGuide"
+                >
                     Accommodation Guide
                 </a>
 
@@ -103,15 +112,18 @@
                 <span class="nav-link unavailable" data-i18n="navContact">
                     Contact
                 </span>
-            </div>
-        </nav>
 
+            </div>
+
+        </nav>
 
     </header>
 
 
+    <!-- ========================================
+         MAIN CONTENT
+         ======================================== -->
 
-    <!-- Main Content -->
     <main class="main-container">
 
         <!-- Welcome Section -->
@@ -132,11 +144,13 @@
 
         </section>
 
+
         <!-- Check-in & Check-out -->
         <section class="stay-times">
 
             <!-- Check-in -->
             <div class="time-card">
+
                 <i data-lucide="log-in" class="time-icon"></i>
 
                 <h2 class="time-label" data-i18n="checkIn">
@@ -148,10 +162,12 @@
                 <p class="time-description" data-i18n="checkInDescription">
                     From 2:00 PM
                 </p>
+
             </div>
 
             <!-- Check-out -->
             <div class="time-card">
+
                 <i data-lucide="log-out" class="time-icon"></i>
 
                 <h2 class="time-label" data-i18n="checkOut">
@@ -163,11 +179,16 @@
                 <p class="time-description" data-i18n="checkOutDescription">
                     By 11:00 AM
                 </p>
+
             </div>
 
         </section>
 
-        <!-- Your Stay -->
+
+        <!-- ========================================
+             YOUR STAY
+             ======================================== -->
+
         <section class="guide-section">
 
             <h2 class="guide-heading" data-i18n="yourStay">
@@ -177,24 +198,28 @@
             <div class="guide-grid">
 
                 <!-- Self Check-in -->
-                <div class="guide-card">
+                <a href="guide/self-check-in.html" class="guide-card">
 
                     <div class="guide-icon">
                         <i data-lucide="key-round"></i>
                     </div>
 
                     <div class="guide-content">
+
                         <h3 data-i18n="selfCheckIn">
                             Self Check-in
                         </h3>
+
                         <p data-i18n="selfCheckInDescription">
                             Access your room
                         </p>
+
                     </div>
 
                     <i data-lucide="chevron-right" class="guide-arrow"></i>
 
-                </div>
+                </a>
+
 
                 <!-- Property Map -->
                 <div class="guide-card">
@@ -204,17 +229,21 @@
                     </div>
 
                     <div class="guide-content">
+
                         <h3 data-i18n="propertyMap">
                             Property Map
                         </h3>
+
                         <p data-i18n="propertyMapDescription">
                             Find your room
                         </p>
+
                     </div>
 
                     <i data-lucide="chevron-right" class="guide-arrow"></i>
 
                 </div>
+
 
                 <!-- Wi-Fi Guide -->
                 <div class="guide-card">
@@ -224,17 +253,21 @@
                     </div>
 
                     <div class="guide-content">
+
                         <h3 data-i18n="wifiGuide">
                             Wi-Fi Guide
                         </h3>
+
                         <p data-i18n="wifiGuideDescription">
                             Connect to the internet
                         </p>
+
                     </div>
 
                     <i data-lucide="chevron-right" class="guide-arrow"></i>
 
                 </div>
+
 
                 <!-- Self Check-out -->
                 <div class="guide-card">
@@ -244,12 +277,15 @@
                     </div>
 
                     <div class="guide-content">
+
                         <h3 data-i18n="selfCheckOut">
                             Self Check-out
                         </h3>
+
                         <p data-i18n="selfCheckOutDescription">
                             Before you leave
                         </p>
+
                     </div>
 
                     <i data-lucide="chevron-right" class="guide-arrow"></i>
@@ -261,11 +297,14 @@
         </section>
 
 
-        <!-- Facilities & Services -->
+        <!-- ========================================
+             FACILITIES & SERVICES
+             ======================================== -->
+
         <section class="guide-section">
 
             <h2 class="guide-heading" data-i18n="facilitiesServices">
-                Facilities & Services
+                Facilities &amp; Services
             </h2>
 
             <div class="guide-grid">
@@ -278,17 +317,21 @@
                     </div>
 
                     <div class="guide-content">
+
                         <h3 data-i18n="facilities">
                             Facilities
                         </h3>
+
                         <p data-i18n="facilitiesDescription">
                             Explore our facilities
                         </p>
+
                     </div>
 
                     <i data-lucide="chevron-right" class="guide-arrow"></i>
 
                 </div>
+
 
                 <!-- Airport Transfer -->
                 <div class="guide-card">
@@ -298,12 +341,15 @@
                     </div>
 
                     <div class="guide-content">
+
                         <h3 data-i18n="airportTransfer">
                             Airport Transfer
                         </h3>
+
                         <p data-i18n="airportTransferDescription">
                             Travel to and from the airport
                         </p>
+
                     </div>
 
                     <i data-lucide="chevron-right" class="guide-arrow"></i>
@@ -315,11 +361,14 @@
         </section>
 
 
-        <!-- Explore & Assistance -->
+        <!-- ========================================
+             EXPLORE & ASSISTANCE
+             ======================================== -->
+
         <section class="guide-section">
 
             <h2 class="guide-heading" data-i18n="exploreAssistance">
-                Explore & Assistance
+                Explore &amp; Assistance
             </h2>
 
             <div class="guide-grid">
@@ -332,17 +381,21 @@
                     </div>
 
                     <div class="guide-content">
+
                         <h3 data-i18n="nearbyFood">
                             Nearby Food
                         </h3>
+
                         <p data-i18n="nearbyFoodDescription">
                             Discover local food
                         </p>
+
                     </div>
 
                     <i data-lucide="chevron-right" class="guide-arrow"></i>
 
                 </div>
+
 
                 <!-- Contact & Assistance -->
                 <div class="guide-card">
@@ -352,12 +405,15 @@
                     </div>
 
                     <div class="guide-content">
+
                         <h3 data-i18n="contactAssistance">
-                            Contact & Assistance
+                            Contact &amp; Assistance
                         </h3>
+
                         <p data-i18n="contactAssistanceDescription">
                             We're here to help
                         </p>
+
                     </div>
 
                     <i data-lucide="chevron-right" class="guide-arrow"></i>
@@ -371,7 +427,10 @@
     </main>
 
 
-    <!-- Global Footer -->
+    <!-- ========================================
+         GLOBAL FOOTER
+         ======================================== -->
+
     <footer class="site-footer">
 
         <div class="footer-container">
@@ -395,6 +454,7 @@
 
                 </div>
 
+
                 <!-- Contact Information -->
                 <div class="footer-contact">
 
@@ -402,17 +462,23 @@
                         Contact Us
                     </h3>
 
+                    <!-- Telephone -->
                     <a href="tel:+66815646952" class="footer-link">
+
                         <i data-lucide="phone"></i>
+
                         <span>081-564-6952</span>
+
                     </a>
 
+                    <!-- Google Maps -->
                     <a
-                        href="https://www.google.com/maps/search/?api=1&query=Convenient+Resort+Lat+Krabang+Bangkok"
+                        href="https://www.google.com/maps/search/?api=1&amp;query=Convenient+Resort+Lat+Krabang+Bangkok"
                         target="_blank"
                         rel="noopener noreferrer"
                         class="footer-link"
                     >
+
                         <i data-lucide="map-pin"></i>
 
                         <span data-i18n="footerDirections">
@@ -420,11 +486,13 @@
                         </span>
 
                         <i data-lucide="arrow-up-right" class="external-icon"></i>
+
                     </a>
 
                 </div>
 
             </div>
+
 
             <!-- Copyright -->
             <div class="footer-bottom">
@@ -444,6 +512,9 @@
     </footer>
 
 
+    <!-- ========================================
+         JAVASCRIPT
+         ======================================== -->
 
     <!-- Icon Library -->
     <script src="https://unpkg.com/lucide@latest"></script>
@@ -451,10 +522,8 @@
     <!-- Translations Dictionary -->
     <script src="translations.js"></script>
 
-    <!-- JavaScript -->
+    <!-- Global JavaScript -->
     <script src="script.js"></script>
 
 </body>
 </html>
-
-

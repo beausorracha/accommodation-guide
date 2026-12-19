@@ -649,3 +649,135 @@ html[lang="th"] .nav-container {
 .site-footer {
     margin-top: 24px;
 }
+
+
+/* ========================================
+   INDIVIDUAL GUIDE PAGE
+   ======================================== */
+
+.guide-page {
+    min-height: 60vh;
+}
+
+.back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    font-size: 14px;
+    color: var(--color-text-muted);
+    margin-bottom: 32px;
+}
+
+.back-link svg {
+    width: 18px;
+    height: 18px;
+}
+
+.back-link:hover {
+    color: var(--color-primary);
+}
+
+.page-intro {
+    margin-bottom: 32px;
+}
+
+.page-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 64px;
+    height: 64px;
+
+    background-color: #E3E7DE;
+    color: var(--color-primary);
+    border-radius: var(--radius-lg);
+
+    margin-bottom: 24px;
+}
+
+.page-icon svg {
+    width: 30px;
+    height: 30px;
+}
+
+.page-title {
+    font-size: 36px;
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: -0.8px;
+
+    color: var(--color-primary);
+    margin-bottom: 12px;
+}
+
+.page-description {
+    max-width: 600px;
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--color-text-muted);
+}
+
+
+/* Individual Guide Page - Thai */
+
+html[lang="th"] .page-title {
+    letter-spacing: 0;
+    line-height: 1.4;
+}
+
+html[lang="th"] .page-description {
+    line-height: 1.8;
+}
+
+
+/* Individual Guide Page - Mobile */
+
+@media (max-width: 600px) {
+
+    .back-link {
+        font-size: 13px;
+        margin-bottom: 24px;
+    }
+
+    .page-icon {
+        width: 56px;
+        height: 56px;
+        margin-bottom: 20px;
+    }
+
+    .page-icon svg {
+        width: 26px;
+        height: 26px;
+    }
+
+    .page-title {
+        font-size: 30px;
+    }
+
+    .page-description {
+        font-size: 14px;
+    }
+
+    .page-intro {
+        margin-bottom: 24px;
+    }
+
+}
+
+/* Interactive Guide Cards */
+
+a.guide-card {
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+a.guide-card:hover {
+    background-color: #E3E7DE;
+}
+
+a.guide-card:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 3px;
+}

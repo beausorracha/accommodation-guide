@@ -1,0 +1,239 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Convenient Resort | Self Check-in</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body data-page-title="selfCheckIn">
+
+
+    <!-- Header -->
+    <header class="site-header">
+
+        <div class="header-container">
+
+            <!-- Brand -->
+            <a href="../index.html" class="brand">
+                <img
+                    src="../assets/logos/logo-withoutTypo.svg"
+                    alt="Convenient Resort"
+                    class="brand-logo"
+                >
+            </a>
+
+            <!-- Header Actions -->
+            <div class="header-actions">
+
+                <!-- Language Switch -->
+                <div class="language-switch">
+
+                    <button
+                    class="language-btn active" 
+                    lang="en"
+                    data-lang="en"
+                    aria-pressed="true"
+                    >
+                        EN
+                    </button>
+
+                    <button 
+                    class="language-btn" 
+                    lang="th"
+                    data-lang="th"
+                    aria-pressed="false"
+                    >
+                        TH
+                    </button>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button
+                    class="menu-toggle"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false"
+                    aria-controls="main-navigation"
+                >
+                    <i data-lucide="menu"></i>
+                </button>
+
+            </div>
+
+        </div>
+
+
+
+    <!-- Main Navigation -->
+
+    <nav class="site-nav" id="main-navigation" aria-label="Main navigation">
+
+        <div class="nav-container">
+
+            <span class="nav-link unavailable" data-i18n="navHome">
+                Home
+            </span>
+            <a href="../index.html" class="nav-link active" data-i18n="navGuide">
+                Accommodation Guide
+            </a>
+
+            <span class="nav-link unavailable" data-i18n="navRooms">
+                Rooms
+            </span>
+
+            <span class="nav-link unavailable" data-i18n="navResidents">
+                Residents
+            </span>
+
+            <span class="nav-link unavailable" data-i18n="navServices">
+                Services
+            </span>
+
+            <span class="nav-link unavailable" data-i18n="navContact">
+                Contact
+            </span>
+        </div>
+    </nav>
+
+
+</header>
+
+
+
+<!-- Individual Guide Content -->
+<main class="main-container guide-page">
+
+    <!-- Back Navigation -->
+    <a href="../index.html" class="back-link">
+
+        <i data-lucide="arrow-left"></i>
+
+        <span data-i18n="navGuide">
+            Accommodation Guide
+        </span>
+
+    </a>
+
+    <!-- Page Introduction -->
+    <section class="page-intro">
+
+        <div class="page-icon">
+            <i data-lucide="key-round"></i>
+        </div>
+
+        <p class="section-label" data-i18n="yourStay">
+            Your Stay
+        </p>
+
+        <h1 class="page-title" data-i18n="selfCheckIn">
+            Self Check-in
+        </h1>
+
+        <p class="page-description" data-i18n="selfCheckInIntro">
+            A step-by-step guide to checking in at
+            Convenient Resort.
+        </p>
+
+    </section>
+
+</main>
+
+
+
+    <!-- Global Footer -->
+    <footer class="site-footer">
+
+        <div class="footer-container">
+
+            <div class="footer-main">
+
+                <!-- Brand Information -->
+                <div class="footer-brand">
+
+                    <h2 class="footer-brand-name">
+                        Convenient Resort
+                    </h2>
+
+                    <p class="footer-tagline">
+                        REST · RELAX · RECHARGE
+                    </p>
+
+                    <p class="footer-location" data-i18n="footerLocation">
+                        Lat Krabang, Bangkok, Thailand
+                    </p>
+
+                </div>
+
+                <!-- Contact Information -->
+                <div class="footer-contact">
+
+                    <h3 class="footer-heading" data-i18n="footerContact">
+                        Contact Us
+                    </h3>
+
+                    <a href="tel:+66815646952" class="footer-link">
+                        <i data-lucide="phone"></i>
+                        <span>081-564-6952</span>
+                    </a>
+
+                    <a
+                        href="https://www.google.com/maps/search/?api=1&query=Convenient+Resort+Lat+Krabang+Bangkok"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="footer-link"
+                    >
+                        <i data-lucide="map-pin"></i>
+
+                        <span data-i18n="footerDirections">
+                            Get Directions
+                        </span>
+
+                        <i data-lucide="arrow-up-right" class="external-icon"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- Copyright -->
+            <div class="footer-bottom">
+
+                <p>
+                    &copy; <span id="current-year">2026</span>
+                    Convenient Resort.
+                    <span data-i18n="footerCopyright">
+                        All rights reserved.
+                    </span>
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- Icon Library -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Translations Dictionary -->
+    <script src="../translations.js"></script>
+
+    <!-- JavaScript -->
+    <script src="../script.js"></script>
+
+</body>
+</html>
+
+

@@ -72,9 +72,15 @@ function setLanguage(language) {
 
     });
 
+
     // Update browser tab title
+    const pageTitleKey = document.body.dataset.pageTitle || 'navGuide';
+
     document.title =
-        'Convenient Resort | ' + translations[language].navGuide;
+        'Convenient Resort | ' +
+        (translations[language][pageTitleKey] ||
+        translations[language].navGuide);
+
 
     // Remember selected language
     try {

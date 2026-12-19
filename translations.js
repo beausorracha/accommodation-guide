@@ -64,7 +64,10 @@ const translations = {
         footerLocation: "Lat Krabang, Bangkok, Thailand",
         footerContact: "Contact Us",
         footerDirections: "Get Directions",
-        footerCopyright: "All rights reserved."
+        footerCopyright: "All rights reserved.",
+
+        // Self Check-in Page
+        selfCheckInIntro: "A step-by-step guide to checking in at Convenient Resort."
 
     },
 
@@ -126,7 +129,10 @@ const translations = {
         footerLocation: "ลาดกระบัง กรุงเทพมหานคร ประเทศไทย",
         footerContact: "ติดต่อเรา",
         footerDirections: "เส้นทางมายังที่พัก",
-        footerCopyright: "สงวนลิขสิทธิ์"
+        footerCopyright: "สงวนลิขสิทธิ์",
+
+        // Self Check-in Page
+        selfCheckInIntro: "ขั้นตอนการเช็กอินด้วยตนเองที่คอนวิเนียน รีสอร์ท"
 
     }
 

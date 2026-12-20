@@ -1513,6 +1513,7 @@ body.lightbox-open {
    SHARED COMPONENT LAYOUT
 ======================================== */
 
-[data-component="map-gallery"] {
+[data-component="map-gallery"],
+[data-component="assistance"] {
     display: contents;
 }

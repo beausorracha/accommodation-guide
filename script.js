@@ -185,7 +185,7 @@ if (imageLightbox && lightboxImage && lightboxCaption && lightboxClose) {
 
             imageLightbox.setAttribute(
                 'aria-label',
-                isThai ? 'แผนผังที่พักแบบขยาย' : 'Enlarged property map'
+                isThai ? 'แผนผังที่พักแบบขยาย' : 'Enlarged map'
             );
 
             imageLightbox.showModal();

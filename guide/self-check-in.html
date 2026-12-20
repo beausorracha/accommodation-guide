@@ -1,6 +1,6 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="components-loading">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -14,6 +14,22 @@
 
     <!-- Stylesheet -->
     <link rel="stylesheet" href="../style.css?v=2">
+
+    <script>
+        window.setTimeout(() => {
+        document.documentElement.classList.remove(
+            "components-loading"
+        );
+        }, 2500);
+    </script>
+
+    <noscript>
+        <style>
+            html.components-loading body {
+                visibility: visible;
+            }
+        </style>
+    </noscript>
 </head>
 
 <body data-page-title="selfCheckIn">
@@ -175,6 +191,8 @@
         </div>
 
         <div data-component="map-gallery"></div>
+        
+        </div>
 
     </section>
 

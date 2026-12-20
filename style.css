@@ -1517,3 +1517,31 @@ body.lightbox-open {
 [data-component="assistance"] {
     display: contents;
 }
+
+/* ========================================
+   COMPONENT LOADING
+======================================== */
+
+html.components-loading body {
+    visibility: hidden;
+}
+
+html.components-ready body {
+    visibility: visible;
+}
+
+/* Reserve space for the shared header */
+
+[data-component="header"] {
+    min-height: 178px;
+}
+
+@media (max-width: 768px) {
+    [data-component="header"] {
+        min-height: 88px;
+    }
+}
+
+html.components-ready [data-component="header"] {
+    min-height: 0;
+}

@@ -219,4 +219,16 @@ if (imageLightbox && lightboxImage && lightboxCaption && lightboxClose) {
 
 }
 
-initializeWebsite();
+initializeWebsite()
+    .catch(error => {
+        console.error("Website initialization failed:", error);
+    })
+    .finally(() => {
+        document.documentElement.classList.remove(
+            "components-loading"
+        );
+
+        document.documentElement.classList.add(
+            "components-ready"
+        );
+    });

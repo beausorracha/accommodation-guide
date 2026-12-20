@@ -4,6 +4,22 @@
    Global JavaScript
    ======================================== */
 
+async function initializeWebsite() {
+
+    if (typeof loadComponents === "function") {
+        await loadComponents();
+    }
+
+    // Set the current navigation page
+    const guideNavLink = document.querySelector(
+        '.site-nav [data-i18n="navGuide"]'
+    );
+
+    if (guideNavLink && !document.body.dataset.pageTitle) {
+        guideNavLink.setAttribute("aria-current", "page");
+    }
+
+
 // Initialize Lucide Icons
 if (typeof lucide !== 'undefined') {
     lucide.createIcons();
@@ -197,3 +213,7 @@ if (imageLightbox && lightboxImage && lightboxCaption && lightboxClose) {
     });
 
 }
+
+}
+
+initializeWebsite();

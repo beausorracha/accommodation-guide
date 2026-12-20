@@ -71,7 +71,10 @@ function setLanguage(language) {
         const mapName = image.dataset.map.replace('.webp', '');
         const suffix = language === 'th' ? 'thai' : 'eng';
 
-    image.src = `../assets/images/maps/${language}/${mapName}-${suffix}.webp`;
+        image.src = new URL(
+            `assets/images/maps/${language}/${mapName}-${suffix}.webp`,
+            siteRoot
+        ).href;
     });
 
     // Update translated content

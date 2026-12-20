@@ -1508,3 +1508,11 @@ body.lightbox-open {
         font-size: 13px;
     }
 }
+
+/* ========================================
+   SHARED COMPONENT LAYOUT
+======================================== */
+
+[data-component="map-gallery"] {
+    display: contents;
+}

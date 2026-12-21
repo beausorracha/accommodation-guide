@@ -155,7 +155,11 @@ const translations = {
 
         // Access Types
         accessKeyCard: "Key card required",
-        accessDirect: "Direct access"
+        accessDirect: "Direct access", 
+
+        // Room Assignment Information
+        roomAssignmentTitle: "Don't have your room number yet?",
+        roomAssignmentDescription: "Your room number will be provided once your room has been assigned. Please check your booking messages or contact our staff for assistance.",
 
     },
 
@@ -307,7 +311,11 @@ const translations = {
 
         // Access Types
         accessKeyCard: "ใช้คีย์การ์ด",
-        accessDirect: "เข้าอาคารได้โดยตรง"
+        accessDirect: "เข้าอาคารได้โดยตรง", 
+
+        // Room Assignment Information
+        roomAssignmentTitle: "ยังไม่ได้รับหมายเลขห้องพัก?",
+        roomAssignmentDescription: "ท่านจะได้รับหมายเลขห้องพักเมื่อทางที่พักจัดสรรห้องพักเรียบร้อยแล้ว กรุณาตรวจสอบข้อความการจองหรือติดต่อเจ้าหน้าที่เพื่อขอความช่วยเหลือ",
 
     }
 

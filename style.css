@@ -1819,3 +1819,51 @@ html[lang="th"] .room-finder-description {
     }
 
 }
+
+/* ========================================
+   PROPERTY MAP — ROOM ASSIGNMENT INFO
+======================================== */
+
+.room-assignment-info {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 20px;
+    margin-bottom: 24px;
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+}
+
+.room-assignment-icon {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+    color: var(--color-primary);
+    margin-top: 2px;
+}
+
+.room-assignment-content h3 {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--color-primary);
+    margin-bottom: 6px;
+}
+
+.room-assignment-content p {
+    font-size: 13px;
+    line-height: 1.6;
+    color: var(--color-text-muted);
+}
+
+html[lang="th"] .room-assignment-content p {
+    line-height: 1.8;
+}
+
+@media (max-width: 600px) {
+
+    .room-assignment-info {
+        padding: 16px;
+    }
+
+}

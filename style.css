@@ -1545,3 +1545,277 @@ html.components-ready body {
 html.components-ready [data-component="header"] {
     min-height: 0;
 }
+
+/* ========================================
+   PROPERTY MAP — ROOM FINDER
+======================================== */
+
+.room-finder {
+    background-color: var(--color-primary);
+    color: var(--color-surface);
+    border-radius: var(--radius-lg);
+    padding: 24px;
+    margin-bottom: 24px;
+}
+
+.room-finder-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.room-finder-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
+    background-color: rgba(255, 255, 255, 0.12);
+    border-radius: var(--radius-md);
+}
+
+.room-finder-icon svg {
+    width: 22px;
+    height: 22px;
+}
+
+.room-finder-header h2 {
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.room-finder-description {
+    color: #DADDD5;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 24px;
+}
+
+.room-finder-form label {
+    display: block;
+    font-size: 13px;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.room-finder-input-group {
+    display: flex;
+    align-items: stretch;
+    gap: 12px;
+}
+
+.room-finder-input-group input {
+    flex: 1;
+    min-width: 0;
+    width: 100%;
+    padding: 14px 16px;
+    background-color: var(--color-surface);
+    color: var(--color-primary);
+    border: 1px solid transparent;
+    border-radius: var(--radius-md);
+    font-family: var(--font-primary);
+    font-size: 16px;
+}
+
+.room-finder-input-group input::placeholder {
+    color: var(--color-text-muted);
+}
+
+.room-finder-input-group input:focus-visible {
+    outline: 2px solid #DADDD5;
+    outline-offset: 3px;
+}
+
+.room-finder-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 14px 20px;
+    border: none;
+    border-radius: var(--radius-md);
+    background-color: #E3E7DE;
+    color: var(--color-primary);
+    font-size: 14px;
+    font-weight: 600;
+    white-space: nowrap;
+    transition: background-color 0.2s ease;
+}
+
+.room-finder-button:hover {
+    background-color: #D2D9CD;
+}
+
+.room-finder-button svg {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+}
+
+.room-finder-error {
+    color: #FFD5D5;
+    font-size: 13px;
+    margin-top: 12px;
+}
+
+/* ========================================
+   PROPERTY MAP — ROOM RESULT
+======================================== */
+
+.room-result {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: 24px;
+    margin-bottom: 32px;
+}
+
+.room-result[hidden],
+.room-finder-error[hidden] {
+    display: none;
+}
+
+.room-result-label {
+    color: var(--color-text-muted);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+
+.room-result-title {
+    color: var(--color-primary);
+    font-size: 32px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.room-result-details {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    border-top: 1px solid var(--color-border);
+    padding-top: 24px;
+    margin-bottom: 24px;
+}
+
+.room-result-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.room-result-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
+    background-color: #F0F2ED;
+    color: var(--color-primary);
+    border-radius: var(--radius-md);
+}
+
+.room-result-icon svg {
+    width: 22px;
+    height: 22px;
+}
+
+.room-result-item-label {
+    color: var(--color-text-muted);
+    font-size: 12px;
+    margin-bottom: 2px;
+}
+
+.room-result-value {
+    color: var(--color-primary);
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.room-result-map-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    padding: 14px 20px;
+    background-color: #E3E7DE;
+    color: var(--color-primary);
+    border: none;
+    border-radius: var(--radius-md);
+    font-size: 14px;
+    font-weight: 600;
+    transition: background-color 0.2s ease;
+}
+
+.room-result-map-button:hover {
+    background-color: #D2D9CD;
+}
+
+.room-result-map-button svg {
+    width: 18px;
+    height: 18px;
+}
+
+.room-finder-button:focus-visible,
+.room-result-map-button:focus-visible {
+    outline: 2px solid var(--color-secondary);
+    outline-offset: 3px;
+}
+
+/* ========================================
+   ROOM FINDER — THAI TYPOGRAPHY
+======================================== */
+
+html[lang="th"] .room-result-label {
+    letter-spacing: 0;
+}
+
+html[lang="th"] .room-finder-description {
+    line-height: 1.8;
+}
+
+
+/* ========================================
+   ROOM FINDER — MOBILE
+======================================== */
+
+@media (max-width: 600px) {
+
+    .room-finder,
+    .room-result {
+        padding: 20px;
+    }
+
+    .room-finder-header h2 {
+        font-size: 20px;
+    }
+
+    .room-finder-description {
+        margin-bottom: 20px;
+    }
+
+    .room-finder-input-group {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .room-finder-button {
+        width: 100%;
+    }
+
+    .room-result-title {
+        font-size: 28px;
+    }
+
+    .room-result-details {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+}

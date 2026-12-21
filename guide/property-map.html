@@ -87,6 +87,167 @@
         </section>
 
         <!-- Room Finder -->
+        <section class="room-finder">
+
+            <div class="room-finder-header">
+
+                <div class="room-finder-icon">
+                    <i data-lucide="search"></i>
+                </div>
+
+                <h2 data-i18n="roomFinderTitle">
+                    Find Your Room
+                </h2>
+
+            </div>
+
+            <p class="room-finder-description"
+            data-i18n="roomFinderDescription">
+                Enter your assigned room number to find
+                your building and floor.
+            </p>
+
+            <form id="room-finder-form"
+                class="room-finder-form"
+                novalidate>
+
+                <label for="room-number"
+                    data-i18n="roomFinderLabel">
+                    Room Number
+                </label>
+
+                <div class="room-finder-input-group">
+
+                    <input
+                        type="text"
+                        id="room-number"
+                        name="room-number"
+                        inputmode="numeric"
+                        maxlength="3"
+                        autocomplete="off"
+                        placeholder="e.g. 307"
+                        data-i18n-placeholder="roomFinderPlaceholder"
+                        required
+                    >
+
+                    <button type="submit"
+                            class="room-finder-button">
+
+                        <i data-lucide="search"></i>
+
+                        <span data-i18n="roomFinderButton">
+                            Find My Room
+                        </span>
+
+                    </button>
+
+                </div>
+
+                <p id="room-finder-error"
+                class="room-finder-error"
+                role="alert"
+                hidden>
+                </p>
+
+            </form>
+
+        </section>
+
+        <!-- Room Finder Result -->
+        <section id="room-finder-result"
+                class="room-result"
+                aria-live="polite"
+                hidden>
+
+            <p class="room-result-label"
+            data-i18n="roomFinderResult">
+                Your Room Location
+            </p>
+
+            <h2 class="room-result-title">
+
+                <span data-i18n="roomInfoNumber">
+                    Room
+                </span>
+
+                <span id="result-room-number"></span>
+
+            </h2>
+
+            <div class="room-result-details">
+
+                <!-- Building -->
+                <div class="room-result-item">
+
+                    <div class="room-result-icon">
+                        <i data-lucide="building-2"></i>
+                    </div>
+
+                    <div>
+                        <p class="room-result-item-label"
+                        data-i18n="roomInfoBuilding">
+                            Building
+                        </p>
+
+                        <p class="room-result-value"
+                        id="result-building"></p>
+                    </div>
+
+                </div>
+
+                <!-- Floor -->
+                <div class="room-result-item">
+
+                    <div class="room-result-icon">
+                        <i data-lucide="layers"></i>
+                    </div>
+
+                    <div>
+                        <p class="room-result-item-label"
+                        data-i18n="roomInfoFloor">
+                            Floor
+                        </p>
+
+                        <p class="room-result-value"
+                        id="result-floor"></p>
+                    </div>
+
+                </div>
+
+                <!-- Building Access -->
+                <div class="room-result-item">
+
+                    <div class="room-result-icon">
+                        <i data-lucide="key-round"></i>
+                    </div>
+
+                    <div>
+                        <p class="room-result-item-label"
+                        data-i18n="roomInfoAccess">
+                            Building Access
+                        </p>
+
+                        <p class="room-result-value"
+                        id="result-access"></p>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <button type="button"
+                    id="view-room-map"
+                    class="room-result-map-button">
+
+                <i data-lucide="map"></i>
+
+                <span data-i18n="roomInfoViewMap">
+                    View Building Map
+                </span>
+
+            </button>
+
+        </section>
 
         <!-- Property Maps -->
 

@@ -10,6 +10,17 @@ async function initializeWebsite() {
         await loadComponents();
     }
 
+    // Room Finder — temporary form handling
+    const roomFinderForm = document.getElementById(
+        "room-finder-form"
+    );
+
+    if (roomFinderForm) {
+        roomFinderForm.addEventListener("submit", event => {
+        event.preventDefault();
+        });
+    }
+
     // Set the current navigation page
     const guideNavLink = document.querySelector(
         '.site-nav [data-i18n="navGuide"]'
@@ -85,6 +96,19 @@ function setLanguage(language) {
 
         if (typeof translation === 'string') {
             element.textContent = translation;
+        }
+
+    });
+
+    // Translate input placeholders
+    document.querySelectorAll("[data-i18n-placeholder]")
+    .forEach(element => {
+
+        const key = element.dataset.i18nPlaceholder;
+        const translation = translations[language][key];
+
+        if (typeof translation === "string") {
+            element.placeholder = translation;
         }
 
     });

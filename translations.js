@@ -163,6 +163,8 @@ const translations = {
 
         mapRightWing: "Right Wing",
 
+        yourBuilding: "Your Building",
+
     },
 
     th: {
@@ -320,6 +322,8 @@ const translations = {
         roomAssignmentDescription: "ท่านจะได้รับหมายเลขห้องพักเมื่อทางที่พักจัดสรรห้องพักเรียบร้อยแล้ว กรุณาตรวจสอบข้อความการจองหรือติดต่อเจ้าหน้าที่เพื่อขอความช่วยเหลือ",
 
         mapRightWing: "อาคารฝั่งขวา",
+
+        yourBuilding: "อาคารที่ท่านเข้าพัก",
     }
 
 };

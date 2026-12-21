@@ -45,6 +45,53 @@ function initializeRoomFinder() {
 
     }
 
+    /* Display Relevant Building Map */
+
+    function updateBuildingMaps(mapName = null) {
+
+        const mapSection = document.getElementById(
+            "property-maps"
+        );
+
+        if (!mapSection) {
+            return;
+        }
+
+        const mapItems = mapSection.querySelectorAll(
+            ".map-item"
+        );
+
+        const heading = mapSection.querySelector(
+            ".map-directory-heading"
+        );
+
+        let hasSelectedMap = false;
+
+        mapItems.forEach(item => {
+
+            const image = item.querySelector("img");
+
+            const isSelected =
+                Boolean(mapName) &&
+                image?.dataset.map === `${mapName}.webp`;
+
+            item.classList.toggle(
+                "map-selected",
+                isSelected
+            );
+
+            if (isSelected) {
+                hasSelectedMap = true;
+            }
+
+        });
+
+        if (heading) {
+            heading.hidden = !hasSelectedMap;
+        }
+
+    }
+
 
     /* Display Search Result */
 
@@ -70,6 +117,8 @@ function initializeRoomFinder() {
         mapButton.dataset.roomMap = room.map;
 
         result.hidden = false;
+
+        updateBuildingMaps(room.map);
 
     }
 
@@ -108,6 +157,8 @@ function initializeRoomFinder() {
         input.removeAttribute("aria-invalid");
 
         delete mapButton.dataset.roomMap;
+
+        updateBuildingMaps();
 
     }
 

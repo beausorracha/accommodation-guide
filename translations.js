@@ -161,6 +161,8 @@ const translations = {
         roomAssignmentTitle: "Don't have your room number yet?",
         roomAssignmentDescription: "Your room number will be provided once your room has been assigned. Please check your booking messages or contact our staff for assistance.",
 
+        mapRightWing: "Right Wing",
+
     },
 
     th: {
@@ -317,6 +319,7 @@ const translations = {
         roomAssignmentTitle: "ยังไม่ได้รับหมายเลขห้องพัก?",
         roomAssignmentDescription: "ท่านจะได้รับหมายเลขห้องพักเมื่อทางที่พักจัดสรรห้องพักเรียบร้อยแล้ว กรุณาตรวจสอบข้อความการจองหรือติดต่อเจ้าหน้าที่เพื่อขอความช่วยเหลือ",
 
+        mapRightWing: "อาคารฝั่งขวา",
     }
 
 };

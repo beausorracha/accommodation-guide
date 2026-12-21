@@ -10,15 +10,9 @@ async function initializeWebsite() {
         await loadComponents();
     }
 
-    // Room Finder — temporary form handling
-    const roomFinderForm = document.getElementById(
-        "room-finder-form"
-    );
-
-    if (roomFinderForm) {
-        roomFinderForm.addEventListener("submit", event => {
-        event.preventDefault();
-        });
+    // Initialize Room Finder
+    if (typeof initializeRoomFinder === "function") {
+        initializeRoomFinder();
     }
 
     // Set the current navigation page
@@ -139,6 +133,13 @@ function setLanguage(language) {
     } catch (error) {
         // Language switching still works without storage
     }
+
+    // Notify other components of language changes
+    document.dispatchEvent(
+        new CustomEvent("languageChanged", {
+            detail: { language }
+        })
+    );
 
 }
 

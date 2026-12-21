@@ -1867,3 +1867,28 @@ html[lang="th"] .room-assignment-content p {
     }
 
 }
+
+/* ========================================
+   ROOM FINDER — INTERACTION STATES
+======================================== */
+
+.room-finder-input-group input[aria-invalid="true"] {
+    border-color: #D97777;
+}
+
+.room-finder-input-group input[aria-invalid="true"]:focus-visible {
+    outline-color: #FFD5D5;
+}
+
+.room-result-map-button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.room-result-map-button:disabled:hover {
+    background-color: #E3E7DE;
+}
+
+.room-result {
+    scroll-margin-top: 24px;
+}

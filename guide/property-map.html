@@ -127,6 +127,7 @@
                         autocomplete="off"
                         placeholder="e.g. 307"
                         data-i18n-placeholder="roomFinderPlaceholder"
+                        aria-describedby="room-finder-error"
                         required
                     >
 
@@ -260,7 +261,8 @@
 
             <button type="button"
                     id="view-room-map"
-                    class="room-result-map-button">
+                    class="room-result-map-button"
+                    disabled>
 
                 <i data-lucide="map"></i>
 
@@ -298,6 +300,9 @@
 
     <!-- Room Finder Script -->
     <script src="../rooms.js?v=1"></script>
+
+    <!-- Room Finder Initialization -->
+    <script src="../room-finder.js?v=1"></script>
 
     <!-- JavaScript -->
     <script src="../script.js?v=5"></script>

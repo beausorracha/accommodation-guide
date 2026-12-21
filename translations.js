@@ -118,7 +118,44 @@ const translations = {
         assistanceTitle: "Need Assistance?",
         assistanceDescription: "We're here to help.",
         contactTelephone: "Telephone",
-        assistanceUrgentNote: "For urgent matters, we recommend calling us directly."
+        assistanceUrgentNote: "For urgent matters, we recommend calling us directly.",
+
+        // ========================================
+        // PROPERTY MAP PAGE
+        // ========================================
+
+        propertyMapIntro: "Find your building, floor and room with ease.",
+
+        // Room Finder
+        roomFinderTitle: "Find Your Room",
+        roomFinderDescription: "Enter your assigned room number to find your building and floor.",
+        roomFinderLabel: "Room Number",
+        roomFinderPlaceholder: "e.g. 307",
+        roomFinderButton: "Find My Room",
+        roomFinderResult: "Your Room Location",
+        roomFinderInvalid: "Room number not found. Please check your room number and try again.",
+        roomFinderEmpty: "Please enter your room number.",
+
+        // Room Information
+        roomInfoNumber: "Room",
+        roomInfoBuilding: "Building",
+        roomInfoFloor: "Floor",
+        roomInfoAccess: "Building Access",
+        roomInfoViewMap: "View Building Map",
+
+        // Property Maps
+        propertyOverview: "Property Overview",
+        buildingDirectory: "Building Directory",
+
+        // Building Access
+        buildingAccessTitle: "Building Access",
+        buildingAccessMain: "Use your key card to enter the Main Building through the entrance on Floor 1.",
+        buildingAccessWings: "The Left and Right Wings can be accessed directly without a key card.",
+        buildingAccessWingsTitle: "Left & Right Wings",
+
+        // Access Types
+        accessKeyCard: "Key card required",
+        accessDirect: "Direct access"
 
     },
 
@@ -233,7 +270,44 @@ const translations = {
         assistanceTitle: "ต้องการความช่วยเหลือ?",
         assistanceDescription: "เราพร้อมให้ความช่วยเหลือท่าน",
         contactTelephone: "โทรศัพท์",
-        assistanceUrgentNote: "หากมีเรื่องเร่งด่วน แนะนำให้ติดต่อทางโทรศัพท์โดยตรง"
+        assistanceUrgentNote: "หากมีเรื่องเร่งด่วน แนะนำให้ติดต่อทางโทรศัพท์โดยตรง",
+
+        // ========================================
+        // PROPERTY MAP PAGE
+        // ========================================
+
+        propertyMapIntro: "ค้นหาอาคาร ชั้น และห้องพักของท่านได้อย่างง่ายดาย",
+
+        // Room Finder
+        roomFinderTitle: "ค้นหาห้องพัก",
+        roomFinderDescription: "กรอกหมายเลขห้องพักของท่านเพื่อค้นหาอาคารและชั้นที่เข้าพัก",
+        roomFinderLabel: "หมายเลขห้องพัก",
+        roomFinderPlaceholder: "เช่น 307",
+        roomFinderButton: "ค้นหาห้องพัก",
+        roomFinderResult: "ตำแหน่งห้องพักของท่าน",
+        roomFinderInvalid: "ไม่พบหมายเลขห้องพัก กรุณาตรวจสอบหมายเลขห้องพักและลองอีกครั้ง",
+        roomFinderEmpty: "กรุณากรอกหมายเลขห้องพัก",
+
+        // Room Information
+        roomInfoNumber: "ห้องพัก",
+        roomInfoBuilding: "อาคาร",
+        roomInfoFloor: "ชั้น",
+        roomInfoAccess: "การเข้าอาคาร",
+        roomInfoViewMap: "ดูแผนผังอาคาร",
+
+        // Property Maps
+        propertyOverview: "แผนผังโดยรวม",
+        buildingDirectory: "แผนผังแยกตามอาคาร",
+
+        // Building Access
+        buildingAccessTitle: "การเข้าอาคาร",
+        buildingAccessMain: "กรุณาใช้คีย์การ์ดเพื่อเข้าอาคารหลักผ่านประตูทางเข้าบริเวณชั้น 1",
+        buildingAccessWings: "สามารถเข้าอาคารฝั่งซ้ายและฝั่งขวาได้โดยไม่ต้องใช้คีย์การ์ด",
+        buildingAccessWingsTitle: "อาคารฝั่งซ้ายและฝั่งขวา",
+
+        // Access Types
+        accessKeyCard: "ใช้คีย์การ์ด",
+        accessDirect: "เข้าอาคารได้โดยตรง"
 
     }
 

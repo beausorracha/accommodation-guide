@@ -14,12 +14,20 @@ function initializeRoomFinder() {
     const resultBuilding = document.getElementById("result-building");
     const resultFloor = document.getElementById("result-floor");
     const resultAccess = document.getElementById("result-access");
+    const resultAccessDescription = document.getElementById(
+    "result-access-description"
+);
 
-    const mapButton = document.getElementById("view-room-map");
 
-    if (!form || !input || !error || !result ||
-        !resultRoom || !resultBuilding || !resultFloor ||
-        !resultAccess || !mapButton) {
+    if (!form || 
+        !input || 
+        !error || 
+        !result ||
+        !resultRoom || 
+        !resultBuilding || 
+        !resultFloor ||
+        !resultAccess
+        ) {
         return;
     }
 
@@ -114,7 +122,17 @@ function initializeRoomFinder() {
         resultAccess.textContent =
             translations[language][room.accessKey];
 
-        mapButton.dataset.roomMap = room.map;
+        if (resultAccessDescription) {
+
+            const accessDescriptionKey =
+                room.building === "main"
+                    ? "buildingAccessMain"
+                    : "buildingAccessDirect";
+
+            resultAccessDescription.textContent =
+                translations[language][accessDescriptionKey];
+
+        }
 
         result.hidden = false;
 
@@ -155,8 +173,6 @@ function initializeRoomFinder() {
         error.textContent = "";
 
         input.removeAttribute("aria-invalid");
-
-        delete mapButton.dataset.roomMap;
 
         updateBuildingMaps();
 

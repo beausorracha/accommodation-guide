@@ -141,20 +141,17 @@ const translations = {
         roomInfoBuilding: "Building",
         roomInfoFloor: "Floor",
         roomInfoAccess: "Building Access",
-        roomInfoViewMap: "View Building Map",
 
         // Property Maps
         propertyOverview: "Property Overview",
         buildingDirectory: "Building Directory",
 
         // Building Access
-        buildingAccessTitle: "Building Access",
-        buildingAccessMain: "Use your key card to enter the Main Building through the entrance on Floor 1.",
-        buildingAccessWings: "The Left and Right Wings can be accessed directly without a key card.",
-        buildingAccessWingsTitle: "Left & Right Wings",
+        buildingAccessMain: "Use your key to enter the Main Building through the entrance on Floor 1.",
+        buildingAccessDirect: "You can access your building directly without a key.",
 
         // Access Types
-        accessKeyCard: "Key card required",
+        accessKeyRequired: "Key required",
         accessDirect: "Direct access", 
 
         // Room Assignment Information
@@ -301,20 +298,17 @@ const translations = {
         roomInfoBuilding: "อาคาร",
         roomInfoFloor: "ชั้น",
         roomInfoAccess: "การเข้าอาคาร",
-        roomInfoViewMap: "ดูแผนผังอาคาร",
 
         // Property Maps
         propertyOverview: "แผนผังโดยรวม",
         buildingDirectory: "แผนผังแยกตามอาคาร",
 
         // Building Access
-        buildingAccessTitle: "การเข้าอาคาร",
-        buildingAccessMain: "กรุณาใช้คีย์การ์ดเพื่อเข้าอาคารหลักผ่านประตูทางเข้าบริเวณชั้น 1",
-        buildingAccessWings: "สามารถเข้าอาคารฝั่งซ้ายและฝั่งขวาได้โดยไม่ต้องใช้คีย์การ์ด",
-        buildingAccessWingsTitle: "อาคารฝั่งซ้ายและฝั่งขวา",
+        buildingAccessMain: "กรุณาใช้กุญแจเพื่อเข้าอาคารหลักผ่านประตูทางเข้าบริเวณชั้น 1",
+        buildingAccessDirect: "สามารถเข้าอาคารได้โดยตรงโดยไม่ต้องใช้กุญแจ",
 
         // Access Types
-        accessKeyCard: "ใช้คีย์การ์ด",
+        accessKeyRequired: "ใช้กุญแจ",
         accessDirect: "เข้าอาคารได้โดยตรง", 
 
         // Room Assignment Information

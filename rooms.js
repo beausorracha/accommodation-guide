@@ -9,7 +9,7 @@ const buildingDirectory = {
 
     main: {
         nameKey: "mapMainBuilding",
-        accessKey: "accessKeyCard"
+        accessKey: "accessKeyRequired"
     },
 
     left: {

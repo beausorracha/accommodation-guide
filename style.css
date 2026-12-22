@@ -1737,36 +1737,6 @@ html.components-ready [data-component="header"] {
     font-weight: 600;
 }
 
-.room-result-map-button {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
-    width: 100%;
-    padding: 14px 20px;
-    background-color: #E3E7DE;
-    color: var(--color-primary);
-    border: none;
-    border-radius: var(--radius-md);
-    font-size: 14px;
-    font-weight: 600;
-    transition: background-color 0.2s ease;
-}
-
-.room-result-map-button:hover {
-    background-color: #D2D9CD;
-}
-
-.room-result-map-button svg {
-    width: 18px;
-    height: 18px;
-}
-
-.room-finder-button:focus-visible,
-.room-result-map-button:focus-visible {
-    outline: 2px solid var(--color-secondary);
-    outline-offset: 3px;
-}
 
 /* ========================================
    ROOM FINDER — THAI TYPOGRAPHY
@@ -1880,15 +1850,6 @@ html[lang="th"] .room-assignment-content p {
     outline-color: #FFD5D5;
 }
 
-.room-result-map-button:disabled {
-    opacity: 0.5;
-    cursor: not-allowed;
-}
-
-.room-result-map-button:disabled:hover {
-    background-color: #E3E7DE;
-}
-
 .room-result {
     scroll-margin-top: 24px;
 }
@@ -1966,8 +1927,4 @@ html[lang="th"] .room-assignment-content p {
         font-size: 20px;
     }
 
-}
-
-.room-result-map-button {
-    display: none;
 }

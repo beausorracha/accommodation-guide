@@ -162,6 +162,26 @@ const translations = {
 
         yourBuilding: "Your Building",
 
+        // Self Check-out Guide
+        selfCheckOutIntro: "Follow these simple steps to complete your check-out before leaving Convenient Resort.",
+
+        checkOutTimeNote: "Please check out by 11:00 AM.",
+
+        checkOutStep1Label: "STEP 01",
+        checkOutStep1Title: "Before Leaving Your Room",
+        checkOutBelongings: "Collect all your personal belongings.",
+        checkOutAirConditioning: "Turn off the air conditioning.",
+        checkOutLights: "Turn off all lights.",
+
+        checkOutStep2Label: "STEP 02",
+        checkOutStep2Title: "Return Your Room Key",
+        checkOutStep2Description: "Place your room key in the designated Check-out Basket at the Info Desk.",
+        checkOutBasketCaption: "Check-out Basket",
+        checkOutStaffNote: "There is no need to wait for staff.",
+
+        checkOutCompleteTitle: "Check-out Complete",
+        checkOutCompleteDescription: "Thank you for staying with us. We wish you a safe and pleasant journey.",
+
     },
 
     th: {
@@ -318,6 +338,26 @@ const translations = {
         mapRightWing: "อาคารฝั่งขวา",
 
         yourBuilding: "อาคารที่ท่านเข้าพัก",
+
+        // Self Check-out Guide
+        selfCheckOutIntro: "กรุณาปฏิบัติตามขั้นตอนต่อไปนี้เพื่อเช็กเอาต์ก่อนออกจากคอนวิเนียนรีสอร์ท",
+
+        checkOutTimeNote: "กรุณาเช็กเอาต์ภายในเวลา 11:00 น.",
+
+        checkOutStep1Label: "ขั้นตอนที่ 01",
+        checkOutStep1Title: "ก่อนออกจากห้องพัก",
+        checkOutBelongings: "ตรวจสอบและเก็บสัมภาระส่วนตัวให้ครบถ้วน",
+        checkOutAirConditioning: "ปิดเครื่องปรับอากาศ",
+        checkOutLights: "ปิดไฟทุกดวง",
+
+        checkOutStep2Label: "ขั้นตอนที่ 02",
+        checkOutStep2Title: "คืนกุญแจห้องพัก",
+        checkOutStep2Description: "กรุณาวางกุญแจห้องพักลงในตะกร้าคืนกุญแจ (Check-out Basket) บริเวณจุดติดต่อห้องพัก",
+        checkOutBasketCaption: "ตะกร้าคืนกุญแจ",
+        checkOutStaffNote: "สามารถเช็กเอาต์ได้ด้วยตนเองโดยไม่ต้องรอเจ้าหน้าที่",
+
+        checkOutCompleteTitle: "เช็กเอาต์เรียบร้อย",
+        checkOutCompleteDescription: "ขอบคุณที่เลือกพักกับเรา ขอให้ท่านเดินทางโดยสวัสดิภาพ",
     }
 
 };

@@ -1,0 +1,220 @@
+
+<!DOCTYPE html>
+<html lang="en" class="components-loading">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Self Check-out | Convenient Resort</title>
+
+    <link rel="icon" type="image/svg+xml"
+        href="../assets/logos/logo-withoutTypo.svg">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Thai:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="../style.css">
+
+    <script>
+        setTimeout(() => {
+            document.documentElement.classList.remove("components-loading");
+        }, 2500);
+    </script>
+
+    <noscript>
+        <style>
+            html.components-loading body {
+                visibility: visible;
+            }
+        </style>
+    </noscript>
+</head>
+
+<body data-page-title="selfCheckOut">
+
+    <!-- Shared Header -->
+    <div data-component="header"></div>
+
+    <main class="main-container guide-page">
+
+        <!-- Back Navigation -->
+        <a href="../index.html" class="back-link">
+            <i data-lucide="arrow-left"></i>
+            <span data-i18n="navGuide">Accommodation Guide</span>
+        </a>
+
+        <!-- Page Introduction -->
+        <section class="page-intro">
+
+            <div class="page-icon">
+                <i data-lucide="log-out"></i>
+            </div>
+
+            <p class="section-label" data-i18n="yourStay">
+                Your Stay
+            </p>
+
+            <h1 class="page-title" data-i18n="selfCheckOut">
+                Self Check-out
+            </h1>
+
+            <p class="page-description" data-i18n="selfCheckOutIntro">
+                Follow these simple steps to complete your
+                check-out before leaving Convenient Resort.
+            </p>
+
+        </section>
+
+        <!-- Check-out Time -->
+         <section class="checkout-time-card">
+
+            <div class="checkout-time-header">
+                <i data-lucide="clock"></i>
+
+                <span data-i18n="checkOut">
+                    Check-out Time
+                </span>
+            </div>
+
+            <p class="checkout-time-value">11:00 AM</p>
+
+            <p class="checkout-time-note" data-i18n="checkOutTimeNote">
+                Please check out by 11:00 AM.
+            </p>
+
+        </section>
+
+
+        <!-- Check-out Instructions -->
+        
+        <section class="checkout-steps">
+
+            <!-- Step 01 -->
+            <div class="checkout-step-card">
+
+                <p class="step-label" data-i18n="checkOutStep1Label">
+                    STEP 01
+                </p>
+
+                <h2 data-i18n="checkOutStep1Title">
+                    Before Leaving Your Room
+                </h2>
+
+                <ul class="checkout-task-list">
+
+                    <li class="checkout-task">
+                        <div class="checkout-task-icon">
+                            <i data-lucide="luggage"></i>
+                        </div>
+
+                        <span data-i18n="checkOutBelongings">
+                            Collect all your personal belongings.
+                        </span>
+                    </li>
+
+                    <li class="checkout-task">
+                        <div class="checkout-task-icon">
+                            <i data-lucide="air-vent"></i>
+                        </div>
+
+                        <span data-i18n="checkOutAirConditioning">
+                            Turn off the air conditioning.
+                        </span>
+                    </li>
+
+                    <li class="checkout-task">
+                        <div class="checkout-task-icon">
+                            <i data-lucide="lightbulb"></i>
+                        </div>
+
+                        <span data-i18n="checkOutLights">
+                            Turn off all lights.
+                        </span>
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <!-- Step 02 -->
+            <div class="checkout-step-card">
+
+                <p class="step-label" data-i18n="checkOutStep2Label">
+                    STEP 02
+                </p>
+
+                <h2 data-i18n="checkOutStep2Title">
+                    Return Your Room Key
+                </h2>
+
+                <p class="checkout-step-description"
+                    data-i18n="checkOutStep2Description">
+                    Place your room key in the designated
+                    Check-out Basket at the Info Desk.
+                </p>
+
+                <figure class="checkout-photo">
+                    <img
+                        src="../assets/images/self-check-out/drop-key-check-out.webp"
+                        alt="Key collection and return baskets at the Info Desk"
+                        loading="lazy"
+                    >
+
+                    <figcaption data-i18n="checkOutBasketCaption">
+                        Check-out Basket
+                    </figcaption>
+                </figure>
+
+                <div class="checkout-info-note">
+                    <i data-lucide="info"></i>
+
+                    <p data-i18n="checkOutStaffNote">
+                        There is no need to wait for staff.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Check-out Completion -->
+        <section class="checkout-complete-card">
+
+            <div class="checkout-complete-icon">
+                <i data-lucide="circle-check"></i>
+            </div>
+
+            <h2 data-i18n="checkOutCompleteTitle">
+                Check-out Complete
+            </h2>
+
+            <p data-i18n="checkOutCompleteDescription">
+                Thank you for staying with us.
+                We wish you a safe and pleasant journey.
+            </p>
+
+        </section>
+
+
+        <!-- Shared Assistance -->
+        <div data-component="assistance"></div>
+
+    </main>
+
+    <!-- Shared Footer -->
+    <div data-component="footer"></div>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="../translations.js"></script>
+    <script src="../components.js"></script>
+    <script src="../script.js"></script>
+
+</body>
+
+</html>

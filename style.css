@@ -713,7 +713,7 @@ html[lang="th"] .nav-container {
 }
 
 .page-description {
-    max-width: 600px;
+    max-width: 100%;
     font-size: 16px;
     line-height: 1.6;
     color: var(--color-text-muted);
@@ -1925,6 +1925,322 @@ html[lang="th"] .room-assignment-content p {
     .property-maps-header h2,
     .property-maps-section .map-directory-heading {
         font-size: 20px;
+    }
+
+}
+
+/* ========================================
+   SELF CHECK-OUT
+======================================== */
+
+/* Check-out Time Card */
+
+.checkout-time-card {
+    background-color: var(--color-primary);
+    color: var(--color-surface);
+    border-radius: var(--radius-lg);
+    padding: 24px;
+    margin-bottom: 32px;
+}
+
+.checkout-time-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.checkout-time-header svg {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+}
+
+.checkout-time-value {
+    font-size: 36px;
+    font-weight: 600;
+    line-height: 1.3;
+    margin: 12px 0 8px;
+}
+
+.checkout-time-note {
+    font-size: 14px;
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.85);
+    margin: 0;
+}
+
+/* Thai Typography */
+
+html[lang="th"] .checkout-time-note {
+    line-height: 1.8;
+}
+
+/* Mobile Layout */
+
+@media (max-width: 600px) {
+
+    .checkout-time-card {
+        padding: 20px;
+        margin-bottom: 24px;
+    }
+
+    .checkout-time-value {
+        font-size: 32px;
+    }
+
+    .checkout-time-note {
+        font-size: 13px;
+    }
+
+}
+
+
+/* Check-out Instructions */
+
+.checkout-steps {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    margin-bottom: 32px;
+}
+
+.checkout-step-card {
+    background-color: var(--color-surface);
+    border-radius: var(--radius-lg);
+    padding: 24px;
+}
+
+.checkout-step-card .step-label {
+    margin-bottom: 8px;
+}
+
+.checkout-step-card h2 {
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 1.4;
+    margin: 0 0 16px;
+    color: var(--color-primary);
+}
+
+/* Room Preparation Tasks */
+
+.checkout-task-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.checkout-task {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.checkout-task-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
+    background-color: #F0F2ED;
+    border-radius: var(--radius-md);
+    color: var(--color-primary);
+}
+
+.checkout-task-icon svg {
+    width: 22px;
+    height: 22px;
+}
+
+.checkout-task span {
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* Key Return Instructions */
+
+.checkout-step-description {
+    font-size: 15px;
+    line-height: 1.6;
+    color: var(--color-text-muted);
+    margin: 0 0 20px;
+}
+
+/* Check-out Photograph */
+
+.checkout-photo {
+    margin: 0 0 20px;
+}
+
+.checkout-photo img {
+    display: block;
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    margin: 0 auto;
+    border-radius: var(--radius-md);
+}
+
+.checkout-photo figcaption {
+    font-size: 13px;
+    text-align: center;
+    color: var(--color-text-muted);
+    margin-top: 8px;
+}
+
+/* Information Note */
+
+.checkout-info-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 16px;
+    background-color: #F0F2ED;
+    border-radius: var(--radius-md);
+    color: var(--color-primary);
+}
+
+.checkout-info-note svg {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+}
+
+.checkout-info-note p {
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* Thai Typography */
+
+html[lang="th"] .checkout-task span,
+html[lang="th"] .checkout-step-description,
+html[lang="th"] .checkout-info-note p {
+    line-height: 1.8;
+}
+
+/* Mobile Layout */
+
+@media (max-width: 600px) {
+
+    .checkout-steps {
+        gap: 16px;
+        margin-bottom: 24px;
+    }
+
+    .checkout-step-card {
+        padding: 16px;
+    }
+
+    .checkout-step-card h2 {
+        font-size: 20px;
+    }
+
+    .checkout-task-list {
+        gap: 12px;
+    }
+
+    .checkout-task {
+        gap: 12px;
+    }
+
+    .checkout-task-icon {
+        width: 40px;
+        height: 40px;
+    }
+
+    .checkout-task-icon svg {
+        width: 20px;
+        height: 20px;
+    }
+
+    .checkout-task span,
+    .checkout-step-description {
+        font-size: 14px;
+    }
+
+    .checkout-info-note {
+        padding: 12px;
+    }
+
+    .checkout-info-note p {
+        font-size: 13px;
+    }
+
+}
+
+/* Check-out Completion */
+
+.checkout-complete-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    background-color: #E3E7DE;
+    border-radius: var(--radius-lg);
+    padding: 32px 24px;
+    margin-bottom: 32px;
+}
+
+.checkout-complete-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 56px;
+    height: 56px;
+    background-color: var(--color-surface);
+    color: var(--color-primary);
+    border-radius: 50%;
+    margin-bottom: 16px;
+}
+
+.checkout-complete-icon svg {
+    width: 28px;
+    height: 28px;
+}
+
+.checkout-complete-card h2 {
+    font-size: 22px;
+    font-weight: 600;
+    color: var(--color-primary);
+    margin: 0 0 8px;
+}
+
+.checkout-complete-card p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: var(--color-text-muted);
+    margin: 0;
+}
+
+/* Thai Typography */
+
+html[lang="th"] .checkout-complete-card p {
+    line-height: 1.8;
+}
+
+/* Mobile Layout */
+
+@media (max-width: 600px) {
+
+    .checkout-complete-card {
+        padding: 24px 16px;
+        margin-bottom: 24px;
+    }
+
+    .checkout-complete-card h2 {
+        font-size: 20px;
+    }
+
+    .checkout-complete-card p {
+        font-size: 14px;
     }
 
 }

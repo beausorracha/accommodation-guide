@@ -1,0 +1,221 @@
+
+<!DOCTYPE html>
+<html lang="en" class="components-loading">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Facilities | Convenient Resort</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="../assets/logos/logo-withoutTypo.svg">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="../style.css">
+
+    <!-- Loading Fallback -->
+    <script>
+        setTimeout(() => {
+            document.documentElement.classList.remove("components-loading");
+        }, 2500);
+    </script>
+
+    <noscript>
+        <style>
+            html.components-loading body {
+                visibility: visible;
+            }
+        </style>
+    </noscript>
+
+</head>
+
+<body data-page-title="facilities">
+
+    <!-- Shared Header -->
+    <div data-component="header"></div>
+
+    <main class="main-container guide-page">
+
+        <!-- Back Navigation -->
+        <a href="../index.html" class="back-link">
+            <i data-lucide="arrow-left"></i>
+            <span data-i18n="navGuide">
+                Accommodation Guide
+            </span>
+        </a>
+
+        <!-- Page Introduction -->
+        <section class="page-intro">
+
+            <div class="page-icon">
+                <i data-lucide="concierge-bell"></i>
+            </div>
+
+            <p class="section-label" data-i18n="facilitiesServices">
+                Facilities & Services
+            </p>
+
+            <h1 class="page-title" data-i18n="facilities">
+                Facilities
+            </h1>
+
+            <p class="page-description" data-i18n="facilitiesIntro">
+                Explore the facilities available in our common area
+                during your stay at Convenient Resort.
+            </p>
+
+        </section>
+
+        <!-- Common Area Overview -->
+        <section class="facilities-overview">
+
+            <div class="facilities-overview-icon">
+                <i data-lucide="layout-grid"></i>
+            </div>
+
+            <h2 data-i18n="commonAreaTitle">
+                Common Area
+            </h2>
+
+            <p data-i18n="commonAreaDescription">
+                Our common area provides convenient facilities
+                and services for guests during their stay.
+            </p>
+
+        </section>
+
+        
+        <!-- Facilities Sections -->
+        <div class="facilities-list">
+
+            <!-- Laundry Facilities -->
+            <section class="facility-card" id="laundry">
+
+                <div class="facility-header">
+
+                    <div class="facility-icon">
+                        <i data-lucide="washing-machine"></i>
+                    </div>
+
+                    <h2 data-i18n="laundryTitle">
+                        Laundry Facilities
+                    </h2>
+
+                </div>
+
+                <p class="facility-description"
+                data-i18n="laundryDescription">
+                    Washing and drying facilities are available
+                    in the common area.
+                </p>
+
+                <!-- Laundry Details -->
+
+            </section>
+
+
+            <!-- Parking -->
+            <section class="facility-card" id="parking">
+
+                <div class="facility-header">
+
+                    <div class="facility-icon">
+                        <i data-lucide="car-front"></i>
+                    </div>
+
+                    <h2 data-i18n="parkingTitle">
+                        Parking
+                    </h2>
+
+                </div>
+
+                <p class="facility-description"
+                data-i18n="parkingDescription">
+                    Car and motorcycle parking areas are
+                    available at Convenient Resort.
+                </p>
+
+                <!-- Parking Details -->
+
+            </section>
+
+
+            <!-- Common Seating Area -->
+            <section class="facility-card" id="seating-area">
+
+                <div class="facility-header">
+
+                    <div class="facility-icon">
+                        <i data-lucide="armchair"></i>
+                    </div>
+
+                    <h2 data-i18n="seatingAreaTitle">
+                        Common Seating Area
+                    </h2>
+
+                </div>
+
+                <p class="facility-description"
+                data-i18n="seatingAreaDescription">
+                    A shared seating area is available
+                    for guests to sit and relax.
+                </p>
+
+                <!-- Seating Area Details -->
+
+            </section>
+
+
+            <!-- Front Office -->
+            <section class="facility-card" id="front-office">
+
+                <div class="facility-header">
+
+                    <div class="facility-icon">
+                        <i data-lucide="concierge-bell"></i>
+                    </div>
+
+                    <h2 data-i18n="frontOfficeTitle">
+                        Front Office
+                    </h2>
+
+                </div>
+
+                <p class="facility-description"
+                data-i18n="frontOfficeDescription">
+                    Visit our front office for information
+                    and assistance during office hours.
+                </p>
+
+                <!-- Front Office Details -->
+
+            </section>
+
+        </div>
+
+
+        <!-- Shared Assistance -->
+        <div data-component="assistance"></div>
+
+    </main>
+
+    <!-- Shared Footer -->
+    <div data-component="footer"></div>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="../translations.js"></script>
+    <script src="../components.js"></script>
+    <script src="../script.js"></script>
+
+</body>
+
+</html>

@@ -2244,3 +2244,165 @@ html[lang="th"] .checkout-complete-card p {
     }
 
 }
+
+
+/* ========================================
+   FACILITIES
+======================================== */
+
+/* Common Area Overview */
+
+.facilities-overview {
+    background-color: var(--color-primary);
+    color: var(--color-surface);
+    border-radius: var(--radius-lg);
+    padding: 24px;
+    margin-bottom: 32px;
+}
+
+.facilities-overview-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    background-color: rgba(255, 255, 255, 0.12);
+    border-radius: var(--radius-md);
+    margin-bottom: 16px;
+}
+
+.facilities-overview-icon svg {
+    width: 24px;
+    height: 24px;
+}
+
+.facilities-overview h2 {
+    font-size: 22px;
+    font-weight: 600;
+    margin: 0 0 8px;
+}
+
+.facilities-overview p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.85);
+    margin: 0;
+}
+
+
+/* Facilities List */
+
+.facilities-list {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    margin-bottom: 32px;
+}
+
+
+/* Facility Card */
+
+.facility-card {
+    background-color: var(--color-surface);
+    border-radius: var(--radius-lg);
+    padding: 24px;
+}
+
+.facility-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+.facility-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    background-color: #F0F2ED;
+    color: var(--color-primary);
+    border-radius: var(--radius-md);
+}
+
+.facility-icon svg {
+    width: 24px;
+    height: 24px;
+}
+
+.facility-header h2 {
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 1.4;
+    color: var(--color-primary);
+    margin: 0;
+}
+
+.facility-description {
+    font-size: 15px;
+    line-height: 1.6;
+    color: var(--color-text-muted);
+    margin: 0;
+}
+
+
+/* Thai Typography */
+
+html[lang="th"] .facilities-overview p,
+html[lang="th"] .facility-description {
+    line-height: 1.8;
+}
+
+
+/* Mobile Layout */
+
+@media (max-width: 600px) {
+
+    .facilities-overview {
+        padding: 20px;
+        margin-bottom: 24px;
+    }
+
+    .facilities-overview h2 {
+        font-size: 20px;
+    }
+
+    .facilities-overview p {
+        font-size: 14px;
+    }
+
+    .facilities-list {
+        gap: 16px;
+        margin-bottom: 24px;
+    }
+
+    .facility-card {
+        padding: 16px;
+    }
+
+    .facility-header {
+        gap: 12px;
+        margin-bottom: 12px;
+    }
+
+    .facility-icon {
+        width: 40px;
+        height: 40px;
+    }
+
+    .facility-icon svg {
+        width: 20px;
+        height: 20px;
+    }
+
+    .facility-header h2 {
+        font-size: 20px;
+    }
+
+    .facility-description {
+        font-size: 14px;
+    }
+
+}

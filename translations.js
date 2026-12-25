@@ -182,6 +182,44 @@ const translations = {
         checkOutCompleteTitle: "Check-out Complete",
         checkOutCompleteDescription: "Thank you for staying with us. We wish you a safe and pleasant journey.",
 
+        // Facilities Page
+
+        facilitiesIntro: "Explore the facilities available in our common area during your stay at Convenient Resort.",
+
+        // Common Area Overview
+
+        commonAreaTitle: "Common Area",
+        commonAreaDescription: "Our common area provides convenient facilities and services for guests during their stay.",
+
+        // Laundry Facilities
+
+        laundryTitle: "Laundry Facilities",
+        laundryDescription: "Washing and drying facilities are available in the common area.",
+        washingMachine: "Washing Machine",
+        washerDryer: "Washer & Dryer",
+        laundryOperatingHours: "Operating Hours",
+        laundryPrices: "Prices",
+        laundryInstructions: "How to Use",
+
+        // Parking
+
+        parkingTitle: "Parking",
+        parkingDescription: "Car and motorcycle parking areas are available at Convenient Resort.",
+        carParking: "Car Parking",
+        motorcycleParking: "Motorcycle Parking",
+        parkingRules: "Parking Guidelines",
+
+        // Common Seating Area
+
+        seatingAreaTitle: "Common Seating Area",
+        seatingAreaDescription: "A shared seating area is available for guests to sit and relax.",
+
+        // Front Office
+
+        frontOfficeTitle: "Front Office",
+        frontOfficeDescription: "Visit our front office for information and assistance during office hours.",
+        officeHours: "Office Hours",
+
     },
 
     th: {
@@ -358,6 +396,44 @@ const translations = {
 
         checkOutCompleteTitle: "เช็กเอาต์เรียบร้อย",
         checkOutCompleteDescription: "ขอบคุณที่เลือกพักกับเรา ขอให้ท่านเดินทางโดยสวัสดิภาพ",
+
+        // Facilities Page
+
+        facilitiesIntro: "ทำความรู้จักกับสิ่งอำนวยความสะดวกบริเวณพื้นที่ส่วนกลางของคอนวิเนียนรีสอร์ท",
+
+        // Common Area Overview
+
+        commonAreaTitle: "พื้นที่ส่วนกลาง",
+        commonAreaDescription: "พื้นที่ส่วนกลางมีสิ่งอำนวยความสะดวกและบริการสำหรับผู้เข้าพัก",
+
+        // Laundry Facilities
+
+        laundryTitle: "บริการซักและอบผ้า",
+        laundryDescription: "มีเครื่องซักผ้าและเครื่องซักอบผ้าให้บริการบริเวณพื้นที่ส่วนกลาง",
+        washingMachine: "เครื่องซักผ้า",
+        washerDryer: "เครื่องซักและอบผ้า",
+        laundryOperatingHours: "เวลาให้บริการ",
+        laundryPrices: "อัตราค่าบริการ",
+        laundryInstructions: "วิธีใช้งาน",
+
+        // Parking
+
+        parkingTitle: "ที่จอดรถ",
+        parkingDescription: "คอนวิเนียนรีสอร์ทมีพื้นที่จอดรถยนต์และรถจักรยานยนต์สำหรับผู้เข้าพัก",
+        carParking: "ที่จอดรถยนต์",
+        motorcycleParking: "ที่จอดรถจักรยานยนต์",
+        parkingRules: "ข้อกำหนดการจอดรถ",
+
+        // Common Seating Area
+
+        seatingAreaTitle: "พื้นที่นั่งพักส่วนกลาง",
+        seatingAreaDescription: "ผู้เข้าพักสามารถใช้พื้นที่นั่งพักส่วนกลางเพื่อพักผ่อน",
+
+        // Front Office
+
+        frontOfficeTitle: "จุดติดต่อห้องพัก",
+        frontOfficeDescription: "ผู้เข้าพักสามารถสอบถามข้อมูลและขอความช่วยเหลือได้ที่จุดติดต่อห้องพักในเวลาทำการ",
+        officeHours: "เวลาทำการ",
     }
 
 };

@@ -1,0 +1,583 @@
+
+<!DOCTYPE html>
+<html lang="en" class="components-loading">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Airport transfer services between Convenient Resort and Suvarnabhumi Airport, including rates and transportation information.">
+
+    <title>Airport Transfer | Convenient Resort</title>
+
+    <!-- Favicon -->
+    <link rel="icon"
+          type="image/svg+xml"
+          href="../assets/logos/logo-withoutTypo.svg">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Thai:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="../style.css">
+
+    <!-- Component Loading Fallback -->
+    <script>
+        setTimeout(() => {
+            document.documentElement.classList.remove(
+                "components-loading"
+            );
+        }, 2500);
+    </script>
+
+    <noscript>
+        <style>
+            html.components-loading body {
+                visibility: visible;
+                opacity: 1;
+            }
+        </style>
+    </noscript>
+
+</head>
+
+
+<body data-page-title="airportTransfer">
+
+    <!-- Shared Header -->
+    <div data-component="header"></div>
+
+
+    <!-- Main Content -->
+    <main class="main-container guide-page">
+
+        <!-- Back Navigation -->
+        <a href="../index.html" class="back-link">
+
+            <i data-lucide="arrow-left"></i>
+
+            <span data-i18n="navGuide">
+                Accommodation Guide
+            </span>
+
+        </a>
+
+
+        <!-- Page Introduction -->
+        <section class="page-intro">
+
+            <div class="page-icon">
+                <i data-lucide="car-front"></i>
+            </div>
+
+            <p class="section-label"
+               data-i18n="facilitiesServices">
+
+                Facilities &amp; Services
+
+            </p>
+
+            <h1 data-i18n="airportTransfer">
+                Airport Transfer
+            </h1>
+
+            <p class="page-description"
+               data-i18n="airportTransferIntro">
+
+                Transportation between Convenient Resort
+                and Suvarnabhumi Airport (BKK).
+
+            </p>
+
+        </section>
+
+        
+        <!-- Airport Transfer Overview -->
+        <section class="transfer-overview">
+
+            <!-- Transfer Route -->
+            <div class="transfer-route">
+
+                <!-- Airport -->
+                <div class="transfer-route-location">
+
+                    <div class="transfer-route-icon">
+                        <i data-lucide="plane"></i>
+                    </div>
+
+                    <h2 data-i18n="transferAirportName">
+                        Suvarnabhumi Airport
+                    </h2>
+
+                    <span class="transfer-route-subtitle">
+                        BKK
+                    </span>
+
+                </div>
+
+
+                <!-- Direction -->
+                <div class="transfer-route-direction"
+                    aria-hidden="true">
+
+                    <i data-lucide="arrow-left-right"></i>
+
+                </div>
+
+
+                <!-- Hotel -->
+                <div class="transfer-route-location">
+
+                    <div class="transfer-route-icon">
+                        <i data-lucide="hotel"></i>
+                    </div>
+
+                    <h2 data-i18n="transferHotelName">
+                        Convenient Resort
+                    </h2>
+
+                    <span class="transfer-route-subtitle"
+                        data-i18n="transferHotelArea">
+
+                        Lat Krabang
+
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <!-- Availability Notice -->
+            <div class="transfer-availability">
+
+                <i data-lucide="calendar-clock"
+                aria-hidden="true"></i>
+
+                <div class="transfer-availability-content">
+
+                    <strong data-i18n="transferAvailabilityTitle">
+                        Subject to Availability
+                    </strong>
+
+                    <p data-i18n="transferAvailabilityDescription">
+                        Please contact our staff to check
+                        availability in advance.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        
+        <!-- Transfer Rates -->
+        <section class="transfer-section transfer-rates">
+
+            <!-- Section Header -->
+            <div class="transfer-section-header">
+
+                <div class="transfer-section-icon">
+                    <i data-lucide="wallet"></i>
+                </div>
+
+                <h2 data-i18n="transferRatesTitle">
+                    Transfer Rates
+                </h2>
+
+            </div>
+
+
+            <!-- Transfer Price List -->
+            <div class="transfer-rate-list">
+
+                <!-- Airport Pick-up -->
+                <div class="transfer-rate-item">
+
+                    <div class="transfer-rate-icon">
+                        <i data-lucide="plane-landing"></i>
+                    </div>
+
+                    <div class="transfer-rate-content">
+
+                        <h3 data-i18n="transferPickup">
+                            Airport Pick-up
+                        </h3>
+
+                        <p data-i18n="transferPerTrip">
+                            Per trip
+                        </p>
+
+                    </div>
+
+                    <strong class="transfer-rate-price">
+                        ฿300
+                    </strong>
+
+                </div>
+
+
+                <!-- Airport Drop-off -->
+                <div class="transfer-rate-item">
+
+                    <div class="transfer-rate-icon">
+                        <i data-lucide="plane-takeoff"></i>
+                    </div>
+
+                    <div class="transfer-rate-content">
+
+                        <h3 data-i18n="transferDropoff">
+                            Airport Drop-off
+                        </h3>
+
+                        <p data-i18n="transferPerTrip">
+                            Per trip
+                        </p>
+
+                    </div>
+
+                    <strong class="transfer-rate-price">
+                        ฿300
+                    </strong>
+
+                </div>
+
+
+                <!-- Round Trip -->
+                <div class="transfer-rate-item">
+
+                    <div class="transfer-rate-icon">
+                        <i data-lucide="arrow-left-right"></i>
+                    </div>
+
+                    <div class="transfer-rate-content">
+
+                        <h3 data-i18n="transferRoundTrip">
+                            Round Trip
+                        </h3>
+
+                        <p data-i18n="transferRoundTripUnit">
+                            Round trip
+                        </p>
+
+                    </div>
+
+                    <strong class="transfer-rate-price">
+                        ฿600
+                    </strong>
+
+                </div>
+
+            </div>
+
+        </section>
+                
+        <!-- How to Arrange a Transfer -->
+        <section class="transfer-section transfer-booking">
+
+            <!-- Section Header -->
+            <div class="transfer-section-header">
+
+                <div class="transfer-section-icon">
+                    <i data-lucide="calendar-check"></i>
+                </div>
+
+                <h2 data-i18n="transferBookingTitle">
+                    How to Arrange a Transfer
+                </h2>
+
+            </div>
+
+
+            <!-- Booking Instructions -->
+            <ol class="transfer-booking-steps">
+
+                <!-- Step 1 -->
+                <li class="transfer-booking-step">
+
+                    <span class="transfer-step-number"
+                        aria-hidden="true">
+                        1
+                    </span>
+
+                    <p data-i18n="transferBookingStep1">
+                        Contact our staff to check availability.
+                    </p>
+
+                </li>
+
+
+                <!-- Step 2 -->
+                <li class="transfer-booking-step">
+
+                    <span class="transfer-step-number"
+                        aria-hidden="true">
+                        2
+                    </span>
+
+                    <p data-i18n="transferBookingStep2">
+                        Provide your flight details and
+                        preferred transfer time.
+                    </p>
+
+                </li>
+
+
+                <!-- Step 3 -->
+                <li class="transfer-booking-step">
+
+                    <span class="transfer-step-number"
+                        aria-hidden="true">
+                        3
+                    </span>
+
+                    <p data-i18n="transferBookingStep3">
+                        Wait for confirmation from our staff.
+                    </p>
+
+                </li>
+
+            </ol>
+
+
+            <!-- Booking Confirmation Notice -->
+            <div class="transfer-note">
+
+                <i data-lucide="info"
+                aria-hidden="true"></i>
+
+                <div class="transfer-note-content">
+
+                    <strong data-i18n="transferConfirmationTitle">
+                        Booking Confirmation
+                    </strong>
+
+                    <p data-i18n="transferConfirmationDescription">
+                        Your transfer is not confirmed until
+                        you receive confirmation from our staff.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Alternative Transportation -->
+        <section class="transfer-section transfer-alternatives">
+
+            <!-- Section Header -->
+            <div class="transfer-section-header">
+
+                <div class="transfer-section-icon">
+                    <i data-lucide="car-front"></i>
+                </div>
+
+                <h2 data-i18n="transferAlternativesTitle">
+                    Alternative Transportation
+                </h2>
+
+            </div>
+
+            <!-- Section Description -->
+            <p class="transfer-alternatives-description"
+            data-i18n="transferAlternativesDescription">
+
+                Guests may arrange their own transportation
+                using the following services.
+
+            </p>
+
+
+            <!-- Transportation Options -->
+            <div class="transfer-alternative-list">
+
+                <!-- Grab -->
+                <div class="transfer-alternative-item">
+
+                    <div class="transfer-alternative-icon">
+                        <i data-lucide="smartphone"></i>
+                    </div>
+
+                    <div class="transfer-alternative-content">
+
+                        <h3 data-i18n="transferGrab">
+                            Grab
+                        </h3>
+
+                        <p data-i18n="transferRideHailing">
+                            Ride-hailing app
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Bolt -->
+                <div class="transfer-alternative-item">
+
+                    <div class="transfer-alternative-icon">
+                        <i data-lucide="smartphone"></i>
+                    </div>
+
+                    <div class="transfer-alternative-content">
+
+                        <h3 data-i18n="transferBolt">
+                            Bolt
+                        </h3>
+
+                        <p data-i18n="transferRideHailing">
+                            Ride-hailing app
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Public Taxi -->
+                <div class="transfer-alternative-item">
+
+                    <div class="transfer-alternative-icon">
+                        <i data-lucide="car-taxi-front"></i>
+                    </div>
+
+                    <div class="transfer-alternative-content">
+
+                        <h3 data-i18n="transferPublicTaxi">
+                            Public Taxi
+                        </h3>
+
+                        <p data-i18n="transferTaxiDescription">
+                            Independent taxi service
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Independent Booking Notice -->
+            <div class="transfer-note">
+
+                <i data-lucide="info"
+                aria-hidden="true"></i>
+
+                <div class="transfer-note-content">
+
+                    <p data-i18n="transferIndependentBooking">
+                        These services must be booked independently
+                        by guests. Fares and availability are
+                        determined by each service provider.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+                
+        <!-- Hotel Location -->
+        <section class="transfer-section transfer-location">
+
+            <!-- Section Header -->
+            <div class="transfer-section-header">
+
+                <div class="transfer-section-icon">
+                    <i data-lucide="map-pin"></i>
+                </div>
+
+                <h2 data-i18n="transferLocationTitle">
+                    Hotel Location
+                </h2>
+
+            </div>
+
+
+            <!-- Hotel Information -->
+            <div class="transfer-location-details">
+
+                <div class="transfer-location-icon">
+                    <i data-lucide="hotel"></i>
+                </div>
+
+                <div class="transfer-location-content">
+
+                    <h3 data-i18n="transferHotelName">
+                        Convenient Resort
+                    </h3>
+
+                    <p data-i18n="transferLocationAddress">
+                        Lat Krabang, Bangkok, Thailand
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- Google Maps Link -->
+            <a class="transfer-maps-button"
+            href="https://www.google.com/maps/search/?api=1&amp;query=Convenient+Resort+Lat+Krabang+Bangkok"
+            target="_blank"
+            rel="noopener noreferrer">
+
+                <i data-lucide="map-pin"
+                aria-hidden="true"></i>
+
+                <span data-i18n="transferOpenMaps">
+                    Open in Google Maps
+                </span>
+
+                <i data-lucide="external-link"
+                class="transfer-maps-external"
+                aria-hidden="true"></i>
+
+            </a>
+
+        </section>
+
+
+
+        <!-- Shared Assistance -->
+        <div data-component="assistance"></div>
+
+    </main>
+
+
+    <!-- Shared Footer -->
+    <div data-component="footer"></div>
+
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Translations -->
+    <script src="../translations.js"></script>
+
+    <!-- Shared Components -->
+    <script src="../components.js"></script>
+
+    <!-- Main JavaScript -->
+    <script src="../script.js"></script>
+
+</body>
+
+</html>

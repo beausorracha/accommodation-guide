@@ -266,6 +266,50 @@ const translations = {
         facilitiesStaffHours: "Staff-assisted services are available during office hours (09:00 AM – 05:00 PM).",
         facilitiesContactStaff: "Please contact our staff if you need assistance with any facility.",
 
+        // ========================================
+        // AIRPORT TRANSFER
+        // ========================================
+
+        // Page Introduction
+        airportTransferIntro: "Transportation between Convenient Resort and Suvarnabhumi Airport (BKK).",
+
+        // Transfer Overview
+        transferAirportName: "Suvarnabhumi Airport",
+        transferHotelName: "Convenient Resort",
+        transferHotelArea: "Lat Krabang",
+        transferAvailabilityTitle: "Subject to Availability",
+        transferAvailabilityDescription: "Please contact our staff to check availability in advance.",
+
+        // Transfer Rates
+        transferRatesTitle: "Transfer Rates",
+        transferPickup: "Airport Pick-up",
+        transferDropoff: "Airport Drop-off",
+        transferRoundTrip: "Round Trip",
+        transferPerTrip: "Per trip",
+        transferRoundTripUnit: "Round trip",
+
+        // Reservation Instructions
+        transferBookingTitle: "How to Arrange a Transfer",
+        transferBookingStep1: "Contact our staff to check availability.",
+        transferBookingStep2: "Provide your flight details and preferred transfer time.",
+        transferBookingStep3: "Wait for confirmation from our staff.",
+        transferConfirmationTitle: "Booking Confirmation",
+        transferConfirmationDescription: "Your transfer is not confirmed until you receive confirmation from our staff.",
+
+        // Alternative Transportation
+        transferAlternativesTitle: "Alternative Transportation",
+        transferAlternativesDescription: "Guests may arrange their own transportation using the following services.",
+        transferGrab: "Grab",
+        transferBolt: "Bolt",
+        transferPublicTaxi: "Public Taxi",
+        transferRideHailing: "Ride-hailing app",
+        transferTaxiDescription: "Independent taxi service",
+        transferIndependentBooking: "These services must be booked independently by guests. Fares and availability are determined by each service provider.",
+
+        // Hotel Location
+        transferLocationTitle: "Hotel Location",
+        transferLocationAddress: "Lat Krabang, Bangkok, Thailand",
+        transferOpenMaps: "Open in Google Maps",
 
 
     },
@@ -312,7 +356,7 @@ const translations = {
         facilities: "สิ่งอำนวยความสะดวก",
         facilitiesDescription: "ข้อมูลสิ่งอำนวยความสะดวก",
 
-        airportTransfer: "บริการรับส่งสนามบิน",
+        airportTransfer: "บริการรับ-ส่งสนามบิน",
         airportTransferDescription: "การเดินทางไปและกลับสนามบิน",
 
         // Explore & Assistance
@@ -537,6 +581,51 @@ const translations = {
         facilitiesStaffHours: "บริการที่ต้องใช้เจ้าหน้าที่เปิดให้บริการเฉพาะเวลาทำการ (09:00–17:00 น.)",
         facilitiesContactStaff: "หากต้องการความช่วยเหลือในการใช้สิ่งอำนวยความสะดวก กรุณาติดต่อเจ้าหน้าที่",
 
+
+        // ========================================
+        // AIRPORT TRANSFER
+        // ========================================
+
+        // Page Introduction
+        airportTransferIntro: "บริการเดินทางระหว่างคอนวิเนียนรีสอร์ทและสนามบินสุวรรณภูมิ (BKK)",
+
+        // Transfer Overview
+        transferAirportName: "สนามบินสุวรรณภูมิ",
+        transferHotelName: "คอนวิเนียนรีสอร์ท",
+        transferHotelArea: "ลาดกระบัง",
+        transferAvailabilityTitle: "ขึ้นอยู่กับคิวรถที่ว่าง",
+        transferAvailabilityDescription: "กรุณาติดต่อเจ้าหน้าที่เพื่อตรวจสอบคิวรถล่วงหน้า",
+
+        // Transfer Rates
+        transferRatesTitle: "อัตราค่าบริการ",
+        transferPickup: "รับจากสนามบิน",
+        transferDropoff: "ส่งสนามบิน",
+        transferRoundTrip: "รับ–ส่งสนามบิน",
+        transferPerTrip: "ต่อเที่ยว",
+        transferRoundTripUnit: "ไป–กลับ",
+
+        // Reservation Instructions
+        transferBookingTitle: "วิธีจองบริการรับ–ส่งสนามบิน",
+        transferBookingStep1: "ติดต่อเจ้าหน้าที่เพื่อตรวจสอบคิวรถ",
+        transferBookingStep2: "แจ้งรายละเอียดเที่ยวบินและเวลาที่ต้องการใช้บริการ",
+        transferBookingStep3: "รอการยืนยันจากเจ้าหน้าที่",
+        transferConfirmationTitle: "การยืนยันการจอง",
+        transferConfirmationDescription: "การจองบริการจะสมบูรณ์เมื่อได้รับการยืนยันจากเจ้าหน้าที่เท่านั้น",
+
+        // Alternative Transportation
+        transferAlternativesTitle: "ทางเลือกในการเดินทาง",
+        transferAlternativesDescription: "ผู้เข้าพักสามารถเรียกใช้บริการเดินทางด้วยตนเองผ่านช่องทางต่อไปนี้",
+        transferGrab: "Grab",
+        transferBolt: "Bolt",
+        transferPublicTaxi: "รถแท็กซี่",
+        transferRideHailing: "แอปพลิเคชันเรียกรถ",
+        transferTaxiDescription: "บริการรถแท็กซี่ทั่วไป",
+        transferIndependentBooking: "ผู้เข้าพักต้องเรียกใช้บริการด้วยตนเอง โดยราคาและความพร้อมให้บริการขึ้นอยู่กับผู้ให้บริการแต่ละราย",
+
+        // Hotel Location
+        transferLocationTitle: "ที่ตั้งของที่พัก",
+        transferLocationAddress: "ลาดกระบัง กรุงเทพมหานคร",
+        transferOpenMaps: "เปิดใน Google Maps",
 
     }
 

@@ -3436,3 +3436,830 @@ html[lang="th"] .facilities-important-list li {
     }
 
 }
+
+
+/* ========================================
+   AIRPORT TRANSFER
+======================================== */
+
+
+/* Airport Transfer Overview */
+
+.transfer-overview {
+    background-color: var(--color-primary);
+    color: var(--color-surface);
+    border-radius: var(--radius-lg);
+    padding: 24px;
+    margin-bottom: 32px;
+}
+
+
+/* Transfer Route */
+
+.transfer-route {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    align-items: start;
+    gap: 24px;
+}
+
+.transfer-route-location {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 8px;
+    min-width: 0;
+}
+
+.transfer-route-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 56px;
+    height: 56px;
+    background-color: rgba(255, 255, 255, 0.12);
+    border-radius: var(--radius-md);
+    margin-bottom: 4px;
+}
+
+.transfer-route-icon svg {
+    width: 28px;
+    height: 28px;
+}
+
+.transfer-route-location h2 {
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.4;
+    margin: 0;
+    color: var(--color-surface);
+    overflow-wrap: anywhere;
+}
+
+.transfer-route-subtitle {
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.75);
+}
+
+.transfer-route-direction {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 56px;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.transfer-route-direction svg {
+    width: 28px;
+    height: 28px;
+}
+
+
+/* Availability Notice */
+
+.transfer-availability {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding-top: 20px;
+    margin-top: 24px;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.transfer-availability > svg {
+    width: 22px;
+    height: 22px;
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+.transfer-availability-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.transfer-availability-content strong {
+    display: block;
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.transfer-availability-content p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.85);
+    margin: 0;
+}
+
+
+/* Thai Typography */
+
+html[lang="th"] .transfer-route-location h2 {
+    line-height: 1.6;
+}
+
+html[lang="th"] .transfer-availability-content p {
+    line-height: 1.8;
+}
+
+
+/* Mobile Layout */
+
+@media (max-width: 600px) {
+
+    .transfer-overview {
+        padding: 20px;
+        margin-bottom: 24px;
+    }
+
+    .transfer-route {
+        gap: 12px;
+    }
+
+    .transfer-route-icon {
+        width: 48px;
+        height: 48px;
+    }
+
+    .transfer-route-icon svg {
+        width: 24px;
+        height: 24px;
+    }
+
+    .transfer-route-location h2 {
+        font-size: 15px;
+    }
+
+    .transfer-route-subtitle {
+        font-size: 12px;
+    }
+
+    .transfer-route-direction {
+        height: 48px;
+    }
+
+    .transfer-route-direction svg {
+        width: 22px;
+        height: 22px;
+    }
+
+    .transfer-availability {
+        margin-top: 20px;
+        padding-top: 16px;
+        gap: 10px;
+    }
+
+    .transfer-availability > svg {
+        width: 20px;
+        height: 20px;
+    }
+
+    .transfer-availability-content strong {
+        font-size: 15px;
+    }
+
+    .transfer-availability-content p {
+        font-size: 14px;
+    }
+
+}
+
+
+/* ========================================
+   AIRPORT TRANSFER — CONTENT SECTIONS
+======================================== */
+
+
+/* Shared Transfer Section */
+
+.transfer-section {
+    background-color: var(--color-surface);
+    border-radius: var(--radius-lg);
+    padding: 24px;
+    margin-bottom: 32px;
+}
+
+
+/* Shared Section Header */
+
+.transfer-section-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.transfer-section-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    background-color: #F0F2ED;
+    color: var(--color-primary);
+    border-radius: var(--radius-md);
+}
+
+.transfer-section-icon svg {
+    width: 24px;
+    height: 24px;
+}
+
+.transfer-section-header h2 {
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 1.4;
+    color: var(--color-primary);
+    margin: 0;
+}
+
+
+/* ========================================
+   TRANSFER RATES
+======================================== */
+
+.transfer-rate-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.transfer-rate-item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 16px;
+    background-color: #F5F7F3;
+    border-radius: var(--radius-md);
+}
+
+
+/* Rate Icons */
+
+.transfer-rate-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    background-color: #E3E7DE;
+    color: var(--color-primary);
+    border-radius: var(--radius-sm);
+}
+
+.transfer-rate-icon svg {
+    width: 24px;
+    height: 24px;
+}
+
+
+/* Rate Information */
+
+.transfer-rate-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.transfer-rate-content h3 {
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.4;
+    color: var(--color-primary);
+    margin: 0 0 4px;
+}
+
+.transfer-rate-content p {
+    font-size: 13px;
+    line-height: 1.5;
+    color: var(--color-text-muted);
+    margin: 0;
+}
+
+
+/* Rate Prices */
+
+.transfer-rate-price {
+    flex-shrink: 0;
+    font-size: 26px;
+    font-weight: 600;
+    line-height: 1.4;
+    color: var(--color-primary);
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+}
+
+
+/* Thai Typography */
+
+html[lang="th"] .transfer-section-header h2,
+html[lang="th"] .transfer-rate-content h3 {
+    line-height: 1.6;
+}
+
+
+/* Mobile Layout */
+
+@media (max-width: 600px) {
+
+    .transfer-section {
+        padding: 16px;
+        margin-bottom: 24px;
+    }
+
+    .transfer-section-header {
+        gap: 12px;
+        margin-bottom: 20px;
+    }
+
+    .transfer-section-icon {
+        width: 40px;
+        height: 40px;
+    }
+
+    .transfer-section-icon svg {
+        width: 20px;
+        height: 20px;
+    }
+
+    .transfer-section-header h2 {
+        font-size: 18px;
+    }
+
+    .transfer-rate-list {
+        gap: 10px;
+    }
+
+    .transfer-rate-item {
+        gap: 10px;
+        padding: 12px;
+    }
+
+    .transfer-rate-icon {
+        width: 40px;
+        height: 40px;
+    }
+
+    .transfer-rate-icon svg {
+        width: 20px;
+        height: 20px;
+    }
+
+    .transfer-rate-content h3 {
+        font-size: 14px;
+    }
+
+    .transfer-rate-content p {
+        font-size: 12px;
+    }
+
+    .transfer-rate-price {
+        font-size: 22px;
+    }
+
+}
+
+
+/* ========================================
+   AIRPORT TRANSFER — BOOKING INSTRUCTIONS
+======================================== */
+
+
+/* Booking Steps */
+
+.transfer-booking-steps {
+    display: flex;
+    flex-direction: column;
+    list-style: none;
+    padding: 0;
+    margin: 0 0 24px;
+}
+
+.transfer-booking-step {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 16px 0;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.transfer-booking-step:first-child {
+    padding-top: 0;
+}
+
+.transfer-booking-step:last-child {
+    padding-bottom: 0;
+    border-bottom: none;
+}
+
+
+/* Step Numbers */
+
+.transfer-step-number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    flex-shrink: 0;
+    background-color: var(--color-primary);
+    color: var(--color-surface);
+    border-radius: 50%;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+
+/* Step Description */
+
+.transfer-booking-step p {
+    flex: 1;
+    min-width: 0;
+    font-size: 15px;
+    line-height: 1.6;
+    color: var(--color-text);
+    margin: 0;
+    padding-top: 6px;
+}
+
+
+/* Shared Transfer Information Note */
+
+.transfer-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 16px;
+    background-color: #F0F2ED;
+    border-radius: var(--radius-md);
+}
+
+.transfer-note > svg {
+    width: 22px;
+    height: 22px;
+    flex-shrink: 0;
+    color: var(--color-primary);
+    margin-top: 2px;
+}
+
+.transfer-note-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.transfer-note-content strong {
+    display: block;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--color-primary);
+    margin-bottom: 6px;
+}
+
+.transfer-note-content p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--color-text-muted);
+    margin: 0;
+}
+
+
+/* Thai Typography */
+
+html[lang="th"] .transfer-booking-step p,
+html[lang="th"] .transfer-note-content p {
+    line-height: 1.8;
+}
+
+
+/* Mobile Layout */
+
+@media (max-width: 600px) {
+
+    .transfer-booking-steps {
+        margin-bottom: 20px;
+    }
+
+    .transfer-booking-step {
+        gap: 12px;
+        padding: 14px 0;
+    }
+
+    .transfer-step-number {
+        width: 30px;
+        height: 30px;
+        font-size: 13px;
+    }
+
+    .transfer-booking-step p {
+        font-size: 14px;
+        padding-top: 4px;
+    }
+
+    .transfer-note {
+        padding: 12px;
+        gap: 10px;
+    }
+
+    .transfer-note > svg {
+        width: 20px;
+        height: 20px;
+    }
+
+    .transfer-note-content strong {
+        font-size: 14px;
+    }
+
+    .transfer-note-content p {
+        font-size: 13px;
+    }
+
+}
+
+/* ========================================
+   AIRPORT TRANSFER — ALTERNATIVE TRANSPORTATION
+======================================== */
+
+/* Section Description */
+
+.transfer-alternatives-description {
+    font-size: 15px;
+    line-height: 1.6;
+    color: var(--color-text-muted);
+    margin: 0 0 20px;
+}
+
+
+/* Transportation List */
+
+.transfer-alternative-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.transfer-alternative-item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 16px;
+    background-color: #F5F7F3;
+    border-radius: var(--radius-md);
+}
+
+
+/* Transportation Icons */
+
+.transfer-alternative-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    background-color: #E3E7DE;
+    color: var(--color-primary);
+    border-radius: var(--radius-sm);
+}
+
+.transfer-alternative-icon svg {
+    width: 24px;
+    height: 24px;
+}
+
+
+/* Transportation Information */
+
+.transfer-alternative-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.transfer-alternative-content h3 {
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.4;
+    color: var(--color-primary);
+    margin: 0 0 4px;
+}
+
+.transfer-alternative-content p {
+    font-size: 13px;
+    line-height: 1.5;
+    color: var(--color-text-muted);
+    margin: 0;
+}
+
+
+/* Thai Typography */
+
+html[lang="th"] .transfer-alternatives-description,
+html[lang="th"] .transfer-alternative-content p {
+    line-height: 1.8;
+}
+
+html[lang="th"] .transfer-alternative-content h3 {
+    line-height: 1.6;
+}
+
+
+/* Mobile Layout */
+
+@media (max-width: 600px) {
+
+    .transfer-alternatives-description {
+        font-size: 14px;
+        margin-bottom: 16px;
+    }
+
+    .transfer-alternative-list {
+        gap: 10px;
+        margin-bottom: 20px;
+    }
+
+    .transfer-alternative-item {
+        gap: 10px;
+        padding: 12px;
+    }
+
+    .transfer-alternative-icon {
+        width: 40px;
+        height: 40px;
+    }
+
+    .transfer-alternative-icon svg {
+        width: 20px;
+        height: 20px;
+    }
+
+    .transfer-alternative-content h3 {
+        font-size: 14px;
+    }
+
+    .transfer-alternative-content p {
+        font-size: 12px;
+    }
+
+}
+
+
+/* ========================================
+   AIRPORT TRANSFER — HOTEL LOCATION
+======================================== */
+
+
+/* Hotel Information */
+
+.transfer-location-details {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 20px;
+    background-color: #F5F7F3;
+    border-radius: var(--radius-md);
+    margin-bottom: 16px;
+}
+
+
+/* Hotel Icon */
+
+.transfer-location-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    background-color: #E3E7DE;
+    color: var(--color-primary);
+    border-radius: var(--radius-md);
+}
+
+.transfer-location-icon svg {
+    width: 24px;
+    height: 24px;
+}
+
+
+/* Hotel Details */
+
+.transfer-location-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.transfer-location-content h3 {
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.4;
+    color: var(--color-primary);
+    margin: 0 0 6px;
+}
+
+.transfer-location-content p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--color-text-muted);
+    margin: 0;
+}
+
+
+/* Google Maps Button */
+
+.transfer-maps-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 14px 20px;
+    background-color: var(--color-primary);
+    color: var(--color-surface);
+    border-radius: var(--radius-md);
+    text-decoration: none;
+    text-align: center;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1.5;
+    transition: background-color 0.2s ease;
+}
+
+.transfer-maps-button:hover {
+    background-color: #465B50;
+    color: var(--color-surface);
+}
+
+.transfer-maps-button:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 4px;
+}
+
+.transfer-maps-button svg {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+}
+
+.transfer-maps-button .transfer-maps-external {
+    width: 16px;
+    height: 16px;
+}
+
+
+/* Thai Typography */
+
+html[lang="th"] .transfer-location-content h3,
+html[lang="th"] .transfer-location-content p {
+    line-height: 1.8;
+}
+
+
+/* Mobile Layout */
+
+@media (max-width: 600px) {
+
+    .transfer-location-details {
+        gap: 12px;
+        padding: 16px;
+        margin-bottom: 12px;
+    }
+
+    .transfer-location-icon {
+        width: 40px;
+        height: 40px;
+    }
+
+    .transfer-location-icon svg {
+        width: 20px;
+        height: 20px;
+    }
+
+    .transfer-location-content h3 {
+        font-size: 15px;
+    }
+
+    .transfer-location-content p {
+        font-size: 13px;
+    }
+
+    .transfer-maps-button {
+        font-size: 14px;
+        padding: 12px 16px;
+        gap: 8px;
+    }
+
+    .transfer-maps-button svg {
+        width: 18px;
+        height: 18px;
+    }
+
+    .transfer-maps-button .transfer-maps-external {
+        width: 14px;
+        height: 14px;
+    }
+
+}

@@ -93,122 +93,868 @@
         </section>
 
         
+        
         <!-- Facilities Sections -->
         <div class="facilities-list">
 
+            
             <!-- Laundry Facilities -->
-            <section class="facility-card" id="laundry">
+            <details class="facility-card" id="laundry">
 
-                <div class="facility-header">
+                <summary class="facility-summary">
 
                     <div class="facility-icon">
                         <i data-lucide="washing-machine"></i>
                     </div>
 
-                    <h2 data-i18n="laundryTitle">
-                        Laundry Facilities
-                    </h2>
+                    <div class="facility-summary-content">
+
+                        <h2 data-i18n="laundryTitle">
+                            Laundry Facilities
+                        </h2>
+
+                        <p class="facility-description"
+                        data-i18n="laundryDescription">
+                            Machines, prices and usage instructions.
+                        </p>
+
+                    </div>
+
+                    <i data-lucide="chevron-down"
+                    class="facility-chevron"></i>
+
+                </summary>
+
+
+                <div class="facility-details">
+
+                    <!-- Self-service Machines -->
+                    <section class="facility-group">
+
+                        <h3 data-i18n="laundrySelfService">
+                            Self-service Machines
+                        </h3>
+
+                        <div class="facility-availability">
+
+                            <i data-lucide="clock"></i>
+
+                            <span data-i18n="laundryAvailable24Hours">
+                                Available 24 hours
+                            </span>
+
+                        </div>
+
+
+                        <!-- Self-service Machine Prices -->
+                        <div class="laundry-machine-list">
+
+                            <!-- 9 kg Washer -->
+                            <div class="laundry-machine">
+
+                                <div class="machine-capacity">
+                                    <strong>9</strong>
+                                    <span>kg</span>
+                                </div>
+
+                                <div class="machine-info">
+
+                                    <h4 data-i18n="laundryFrontLoad">
+                                        Front Load Washer
+                                    </h4>
+
+                                    <p data-i18n="laundryPerCycle">
+                                        Per cycle
+                                    </p>
+
+                                </div>
+
+                                <div class="machine-price">
+                                    ฿60
+                                </div>
+
+                            </div>
+
+
+                            <!-- 15 kg Washer -->
+                            <div class="laundry-machine">
+
+                                <div class="machine-capacity">
+                                    <strong>15</strong>
+                                    <span>kg</span>
+                                </div>
+
+                                <div class="machine-info">
+
+                                    <h4 data-i18n="laundryFrontLoad">
+                                        Front Load Washer
+                                    </h4>
+
+                                    <p data-i18n="laundryPerCycle">
+                                        Per cycle
+                                    </p>
+
+                                </div>
+
+                                <div class="machine-price">
+                                    ฿80
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Self-service Instructions -->
+                        <details class="facility-instructions">
+
+                            <summary class="facility-instructions-summary">
+
+                                <i data-lucide="list-ordered"></i>
+
+                                <span data-i18n="laundryInstructions">
+                                    How to Use
+                                </span>
+
+                                <i data-lucide="chevron-down"
+                                class="instructions-chevron"></i>
+
+                            </summary>
+
+                            <ol class="facility-instruction-list">
+
+                                <li data-i18n="laundryStepPayment">
+                                    Pay by QR code.
+                                </li>
+
+                                <li data-i18n="laundryStepSendSlip">
+                                    Send payment slip via LINE.
+                                </li>
+
+                                <li data-i18n="laundryStepPlugIn">
+                                    Plug in the machine.
+                                </li>
+
+                                <li data-i18n="laundryStepLoadClothes">
+                                    Add clothes and detergent.
+                                </li>
+
+                                <li data-i18n="laundryStepStart">
+                                    Press START.
+                                </li>
+
+                                <li data-i18n="laundryStepFinish">
+                                    Wait until the cycle finishes.
+                                </li>
+
+                            </ol>
+
+                            <!-- Self-service Instruction Poster -->
+                            <figure class="facility-photo laundry-guide-poster">
+
+                                <button
+                                    type="button"
+                                    class="laundry-poster-button"
+                                    data-lightbox-trigger
+                                    aria-labelledby="self-service-poster-caption">
+
+                                    <img
+                                        src="../assets/images/facilities/laundry-self-service-guide.webp"
+                                        alt="Self-service laundry instructions for 9 kg and 15 kg washing machines"
+                                        width="1024"
+                                        height="1449"
+                                        loading="lazy">
+
+                                    <span class="laundry-poster-expand"
+                                        aria-hidden="true">
+
+                                        <i data-lucide="maximize-2"></i>
+
+                                    </span>
+
+                                </button>
+
+                                <figcaption
+                                    id="self-service-poster-caption"
+                                    data-i18n="laundrySelfServicePoster">
+
+                                    Self-service machine instruction guide
+
+                                </figcaption>
+
+                                <span class="laundry-poster-hint">
+
+                                    <i data-lucide="maximize-2"
+                                    aria-hidden="true"></i>
+
+                                    <span data-i18n="laundryPosterHint">
+                                        Tap to enlarge
+                                    </span>
+
+                                </span>
+
+                            </figure>
+
+
+                        </details>
+
+                    </section>
+
+
+                    <!-- Staff-assisted Machines -->
+                    <section class="facility-group">
+
+                        <h3 data-i18n="laundryStaffAssisted">
+                            Staff-assisted Machines
+                        </h3>
+
+                        <div class="facility-availability">
+
+                            <i data-lucide="clock"></i>
+
+                            <span data-i18n="laundryOfficeHoursOnly">
+                                Available during office hours only
+                            </span>
+
+                        </div>
+
+
+                        <!-- Staff-assisted Machine Prices -->
+                        <div class="laundry-machine-list">
+
+                            <!-- 12 kg Washer -->
+                            <div class="laundry-machine">
+
+                                <div class="machine-capacity">
+                                    <strong>12</strong>
+                                    <span>kg</span>
+                                </div>
+
+                                <div class="machine-info">
+
+                                    <h4 data-i18n="laundryTopLoad">
+                                        Top Load Washer
+                                    </h4>
+
+                                    <p data-i18n="laundryPerCycle">
+                                        Per cycle
+                                    </p>
+
+                                </div>
+
+                                <div class="machine-price">
+                                    ฿40
+                                </div>
+
+                            </div>
+
+
+                            <!-- 13 kg Washer & Dryer -->
+                            <div class="laundry-machine">
+
+                                <div class="machine-capacity">
+                                    <strong>13</strong>
+                                    <span>kg</span>
+                                </div>
+
+                                <div class="machine-info">
+
+                                    <h4 data-i18n="laundryFrontLoadDryer">
+                                        Front Load Washer & Dryer
+                                    </h4>
+
+                                    <p data-i18n="laundryPerCycle">
+                                        Per cycle
+                                    </p>
+
+                                </div>
+
+                                <div class="machine-price">
+                                    ฿140
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Wash & Dry Duration -->
+                        <div class="facility-note">
+
+                            <i data-lucide="clock"></i>
+
+                            <div class="facility-note-content">
+
+                                <p data-i18n="laundryWashDryDuration">
+                                    Wash & dry cycle:
+                                    Approximately 4 hours.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Staff-assisted Instructions -->
+                        <details class="facility-instructions">
+
+                            <summary class="facility-instructions-summary">
+
+                                <i data-lucide="list-ordered"></i>
+
+                                <span data-i18n="laundryInstructions">
+                                    How to Use
+                                </span>
+
+                                <i data-lucide="chevron-down"
+                                class="instructions-chevron"></i>
+
+                            </summary>
+
+                            <ol class="facility-instruction-list">
+
+                                <li data-i18n="laundryStepPayment">
+                                    Pay by QR code.
+                                </li>
+
+                                <li data-i18n="laundryStepSendSlip">
+                                    Send payment slip via LINE.
+                                </li>
+
+                                <li data-i18n="laundryStepStaffActivate">
+                                    Wait for staff to activate the machine.
+                                </li>
+
+                                <li data-i18n="laundryStepLoadClothes">
+                                    Add clothes and detergent.
+                                </li>
+
+                                <li data-i18n="laundryStepStart">
+                                    Press START.
+                                </li>
+
+                                <li data-i18n="laundryStepFinish">
+                                    Wait until the cycle finishes.
+                                </li>
+
+                            </ol>
+
+                            <!-- Staff-assisted Instruction Poster -->
+                            <figure class="facility-photo laundry-guide-poster">
+
+                                <button
+                                    type="button"
+                                    class="laundry-poster-button"
+                                    data-lightbox-trigger
+                                    aria-labelledby="staff-assisted-poster-caption">
+
+                                    <img
+                                        src="../assets/images/facilities/laundry-staff-assisted-guide.webp"
+                                        alt="Staff-assisted laundry instructions for 12 kg washer and 13 kg washer and dryer"
+                                        width="1024"
+                                        height="1449"
+                                        loading="lazy">
+
+                                    <span class="laundry-poster-expand"
+                                        aria-hidden="true">
+
+                                        <i data-lucide="maximize-2"></i>
+
+                                    </span>
+
+                                </button>
+
+                                <figcaption
+                                    id="staff-assisted-poster-caption"
+                                    data-i18n="laundryStaffAssistedPoster">
+
+                                    Staff-assisted machine instruction guide
+
+                                </figcaption>
+
+                                <span class="laundry-poster-hint">
+
+                                    <i data-lucide="maximize-2"
+                                    aria-hidden="true"></i>
+
+                                    <span data-i18n="laundryPosterHint">
+                                        Tap to enlarge
+                                    </span>
+
+                                </span>
+
+                            </figure>
+
+
+                        </details>
+
+                    </section>
 
                 </div>
 
-                <p class="facility-description"
-                data-i18n="laundryDescription">
-                    Washing and drying facilities are available
-                    in the common area.
-                </p>
+            </details>
 
-                <!-- Laundry Details -->
-
-            </section>
 
 
             <!-- Parking -->
-            <section class="facility-card" id="parking">
+            <details class="facility-card" id="parking">
 
-                <div class="facility-header">
+                <summary class="facility-summary">
 
                     <div class="facility-icon">
                         <i data-lucide="car-front"></i>
                     </div>
 
-                    <h2 data-i18n="parkingTitle">
-                        Parking
-                    </h2>
+                    <div class="facility-summary-content">
+
+                        <h2 data-i18n="parkingTitle">
+                            Parking
+                        </h2>
+
+                        <p class="facility-description"
+                        data-i18n="parkingDescription">
+                            Car and motorcycle parking areas
+                            are available at Convenient Resort.
+                        </p>
+
+                    </div>
+
+                    <i data-lucide="chevron-down"
+                    class="facility-chevron"></i>
+
+                </summary>
+
+                
+                <div class="facility-details">
+
+                    <!-- Hotel Guests -->
+                    <div class="facility-info-row">
+
+                        <i data-lucide="bed-double"></i>
+
+                        <div class="facility-info-content">
+
+                            <h3 data-i18n="parkingHotelGuests">
+                                Hotel Guests
+                            </h3>
+
+                            <p data-i18n="parkingHotelDescription">
+                                Complimentary parking is reserved for
+                                hotel guests, regardless of booking channel.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <hr class="facility-divider">
+
+                    <!-- Residential Tenants -->
+                    <div class="facility-info-row">
+
+                        <i data-lucide="building"></i>
+
+                        <div class="facility-info-content">
+
+                            <h3 data-i18n="parkingResidentialTenants">
+                                Residential Tenants
+                            </h3>
+
+                            <p data-i18n="parkingResidentialDescription">
+                                Residential tenants must reserve a parking
+                                space in advance before parking.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Parking Guidelines -->
+                    <div class="facility-note">
+
+                        <i data-lucide="info"></i>
+
+                        <div class="facility-note-content">
+
+                            <strong data-i18n="parkingRules">
+                                Parking Guidelines
+                            </strong>
+
+                            <p data-i18n="parkingDesignatedAreas">
+                                Please park only in designated parking areas.
+                            </p>
+
+                        </div>
+
+                    </div>
 
                 </div>
 
-                <p class="facility-description"
-                data-i18n="parkingDescription">
-                    Car and motorcycle parking areas are
-                    available at Convenient Resort.
-                </p>
 
-                <!-- Parking Details -->
-
-            </section>
+            </details>
 
 
+            
             <!-- Common Seating Area -->
-            <section class="facility-card" id="seating-area">
+            <details class="facility-card" id="seating-area">
 
-                <div class="facility-header">
+                <summary class="facility-summary">
 
                     <div class="facility-icon">
                         <i data-lucide="armchair"></i>
                     </div>
 
-                    <h2 data-i18n="seatingAreaTitle">
-                        Common Seating Area
-                    </h2>
+                    <div class="facility-summary-content">
+
+                        <h2 data-i18n="seatingAreaTitle">
+                            Common Seating Area
+                        </h2>
+
+                        <p class="facility-description"
+                        data-i18n="seatingAreaDescription">
+                            A shared outdoor space to sit and relax.
+                        </p>
+
+                    </div>
+
+                    <i data-lucide="chevron-down"
+                    class="facility-chevron"></i>
+
+                </summary>
+
+
+                <div class="facility-details">
+
+                    <!-- Seating Area Photograph -->
+                    <figure class="facility-photo seating-area-photo">
+
+                        <button
+                            type="button"
+                            class="laundry-poster-button"
+                            data-lightbox-trigger
+                            aria-labelledby="seating-area-caption">
+
+                            <img
+                                src="../assets/images/facilities/seating-area.webp"
+                                alt="Covered outdoor seating area at Convenient Resort"
+                                loading="lazy">
+
+                            <span class="laundry-poster-expand"
+                                aria-hidden="true">
+
+                                <i data-lucide="maximize-2"></i>
+
+                            </span>
+
+                        </button>
+
+                        <figcaption
+                            id="seating-area-caption"
+                            data-i18n="seatingAreaPhotoCaption">
+
+                            Common Seating Area
+
+                        </figcaption>
+
+                        <span class="laundry-poster-hint">
+
+                            <i data-lucide="maximize-2"
+                            aria-hidden="true"></i>
+
+                            <span data-i18n="laundryPosterHint">
+                                Tap to enlarge
+                            </span>
+
+                        </span>
+
+                    </figure>
+
+
+                    <!-- Seating Area Description -->
+                    <p class="facility-description"
+                    data-i18n="seatingAreaDetails">
+
+                        Enjoy our covered outdoor seating area,
+                        a comfortable space to unwind during your stay.
+
+                    </p>
+
+
+                    <!-- Shared Space Guidelines -->
+                    <div class="facility-note">
+
+                        <i data-lucide="info"></i>
+
+                        <div class="facility-note-content">
+
+                            <strong data-i18n="seatingAreaGuidelines">
+                                Shared Space Guidelines
+                            </strong>
+
+                            <p data-i18n="seatingAreaGuidelinesDescription">
+                                Please keep the area clean and be
+                                considerate of other guests.
+                            </p>
+
+                        </div>
+
+                    </div>
 
                 </div>
 
-                <p class="facility-description"
-                data-i18n="seatingAreaDescription">
-                    A shared seating area is available
-                    for guests to sit and relax.
-                </p>
-
-                <!-- Seating Area Details -->
-
-            </section>
+            </details>
 
 
+
+                        
             <!-- Front Office -->
-            <section class="facility-card" id="front-office">
+            <details class="facility-card" id="front-office">
 
-                <div class="facility-header">
+                <summary class="facility-summary">
 
                     <div class="facility-icon">
                         <i data-lucide="concierge-bell"></i>
                     </div>
 
-                    <h2 data-i18n="frontOfficeTitle">
-                        Front Office
-                    </h2>
+                    <div class="facility-summary-content">
+
+                        <h2 data-i18n="frontOfficeTitle">
+                            Front Office
+                        </h2>
+
+                        <p class="facility-description"
+                        data-i18n="frontOfficeDescription">
+                            Office hours, information and guest assistance.
+                        </p>
+
+                    </div>
+
+                    <i data-lucide="chevron-down"
+                    class="facility-chevron"></i>
+
+                </summary>
+
+
+                <div class="facility-details">
+
+                    <!-- Office Hours -->
+                    <div class="front-office-hours">
+
+                        <div class="front-office-hours-label">
+
+                            <i data-lucide="clock"></i>
+
+                            <span data-i18n="officeHours">
+                                Office Hours
+                            </span>
+
+                        </div>
+
+                        <strong data-i18n="frontOfficeHours">
+                            09:00 – 17:00
+                        </strong>
+
+                    </div>
+
+
+                    <!-- Front Office Photograph -->
+                    <figure class="facility-photo front-office-photo">
+
+                        <button
+                            type="button"
+                            class="laundry-poster-button"
+                            data-lightbox-trigger
+                            aria-labelledby="front-office-caption">
+
+                            <img
+                                src="../assets/images/property/front-office.webp"
+                                alt="Front Office at Convenient Resort"
+                                loading="lazy">
+
+                            <span class="laundry-poster-expand"
+                                aria-hidden="true">
+
+                                <i data-lucide="maximize-2"></i>
+
+                            </span>
+
+                        </button>
+
+                        <figcaption
+                            id="front-office-caption"
+                            data-i18n="frontOfficePhotoCaption">
+
+                            Front Office
+
+                        </figcaption>
+
+                        <span class="laundry-poster-hint">
+
+                            <i data-lucide="maximize-2"
+                            aria-hidden="true"></i>
+
+                            <span data-i18n="laundryPosterHint">
+                                Tap to enlarge
+                            </span>
+
+                        </span>
+
+                    </figure>
+
+
+                    <!-- Available Services -->
+                    <section class="facility-group">
+
+                        <h3 data-i18n="frontOfficeServices">
+                            Available Services
+                        </h3>
+
+                        <div class="front-office-services">
+
+                            <div class="front-office-service">
+
+                                <i data-lucide="info"></i>
+
+                                <span data-i18n="frontOfficeGuestAssistance">
+                                    General information and guest assistance
+                                </span>
+
+                            </div>
+
+                            <div class="front-office-service">
+
+                                <i data-lucide="bed-double"></i>
+
+                                <span data-i18n="frontOfficeRoomInquiries">
+                                    Room inquiries
+                                </span>
+
+                            </div>
+
+                            <div class="front-office-service">
+
+                                <i data-lucide="washing-machine"></i>
+
+                                <span data-i18n="frontOfficeLaundryService">
+                                    Staff-assisted laundry services
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </section>
+
+
+                    <!-- Outside Office Hours -->
+                    <div class="facility-note">
+
+                        <i data-lucide="info"></i>
+
+                        <div class="facility-note-content">
+
+                            <strong data-i18n="frontOfficeOutsideHours">
+                                Outside Office Hours
+                            </strong>
+
+                            <p data-i18n="frontOfficeOutsideHoursDescription">
+                                Please refer to our self check-in and
+                                self check-out instructions in the
+                                Accommodation Guide.
+                            </p>
+
+                        </div>
+
+                    </div>
 
                 </div>
 
-                <p class="facility-description"
-                data-i18n="frontOfficeDescription">
-                    Visit our front office for information
-                    and assistance during office hours.
-                </p>
+            </details>
 
-                <!-- Front Office Details -->
-
-            </section>
 
         </div>
+
+
+
+        
+        <!-- Important Information -->
+        <section class="facilities-important">
+
+            <div class="facilities-important-header">
+
+                <div class="facility-icon">
+                    <i data-lucide="info"></i>
+                </div>
+
+                <h2 data-i18n="facilitiesImportantTitle">
+                    Important Information
+                </h2>
+
+            </div>
+
+
+            <ul class="facilities-important-list">
+
+                <li>
+
+                    <i data-lucide="sparkles"></i>
+
+                    <span data-i18n="facilitiesKeepClean">
+                        Please keep all shared facilities
+                        clean and tidy.
+                    </span>
+
+                </li>
+
+                <li>
+
+                    <i data-lucide="volume-2"></i>
+
+                    <span data-i18n="facilitiesConsiderOthers">
+                        Please be considerate of other guests
+                        when using shared facilities.
+                    </span>
+
+                </li>
+
+                <li>
+
+                    <i data-lucide="clock"></i>
+
+                    <span data-i18n="facilitiesStaffHours">
+                        Staff-assisted services are available
+                        during office hours (09:00–17:00).
+                    </span>
+
+                </li>
+
+                <li>
+
+                    <i data-lucide="message-circle"></i>
+
+                    <span data-i18n="facilitiesContactStaff">
+                        Please contact our staff if you need
+                        assistance with any facility.
+                    </span>
+
+                </li>
+
+            </ul>
+
+        </section>
 
 
         <!-- Shared Assistance -->
         <div data-component="assistance"></div>
 
+
     </main>
 
     <!-- Shared Footer -->
     <div data-component="footer"></div>
+
+    <!-- Shared Image Lightbox -->
+    <div data-component="lightbox"></div>
 
     <!-- Scripts -->
     <script src="https://unpkg.com/lucide@latest"></script>

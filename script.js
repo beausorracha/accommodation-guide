@@ -186,13 +186,15 @@ const lightboxClose = document.querySelector('.lightbox-close');
 
 if (imageLightbox && lightboxImage && lightboxCaption && lightboxClose) {
 
-    // Open enlarged map
-    document.querySelectorAll('.map-item').forEach(button => {
+    // Open enlarged image
+    document.querySelectorAll('.map-item, [data-lightbox-trigger]').forEach(button => {
 
         button.addEventListener('click', () => {
 
             const image = button.querySelector('img');
-            const caption = button.querySelector('.map-caption');
+            const caption =
+                button.querySelector('.map-caption') ||
+                button.closest('figure')?.querySelector('figcaption');
 
             if (!image) return;
 
@@ -213,7 +215,7 @@ if (imageLightbox && lightboxImage && lightboxCaption && lightboxClose) {
 
             imageLightbox.setAttribute(
                 'aria-label',
-                isThai ? 'แผนผังที่พักแบบขยาย' : 'Enlarged map'
+                isThai ? 'ภาพขยาย' : 'Enlarged image'
             );
 
             imageLightbox.showModal();

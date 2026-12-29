@@ -2246,6 +2246,7 @@ html[lang="th"] .checkout-complete-card p {
 }
 
 
+
 /* ========================================
    FACILITIES
 ======================================== */
@@ -2289,31 +2290,62 @@ html[lang="th"] .checkout-complete-card p {
     margin: 0;
 }
 
+.facilities-overview .facility-photo {
+    margin-top: 20px;
+}
+
 
 /* Facilities List */
 
 .facilities-list {
     display: flex;
     flex-direction: column;
-    gap: 24px;
+    gap: 16px;
     margin-bottom: 32px;
 }
 
 
-/* Facility Card */
+/* Expandable Facility Card */
 
 .facility-card {
     background-color: var(--color-surface);
     border-radius: var(--radius-lg);
-    padding: 24px;
+    overflow: hidden;
 }
 
-.facility-header {
+
+/* Clickable Summary */
+
+.facility-summary {
     display: flex;
-    align-items: center;
+    align-items: flex-start;
     gap: 16px;
-    margin-bottom: 16px;
+    padding: 24px;
+    cursor: pointer;
+    list-style: none;
+    transition: background-color 0.2s ease;
 }
+
+.facility-summary::-webkit-details-marker {
+    display: none;
+}
+
+.facility-summary::marker {
+    content: "";
+}
+
+.facility-summary:hover {
+    background-color: #F8F9F6;
+}
+
+.facility-summary:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: -4px;
+    border-radius: var(--radius-lg);
+}
+
+
+/* Facility Icon */
 
 .facility-icon {
     display: flex;
@@ -2332,12 +2364,20 @@ html[lang="th"] .checkout-complete-card p {
     height: 24px;
 }
 
-.facility-header h2 {
+
+/* Facility Title and Description */
+
+.facility-summary-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.facility-summary-content h2 {
     font-size: 22px;
     font-weight: 600;
     line-height: 1.4;
     color: var(--color-primary);
-    margin: 0;
+    margin: 0 0 4px;
 }
 
 .facility-description {
@@ -2348,13 +2388,566 @@ html[lang="th"] .checkout-complete-card p {
 }
 
 
+/* Dropdown Chevron */
+
+.facility-chevron {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+    margin-top: 4px;
+    color: var(--color-primary);
+    transition: transform 0.2s ease;
+}
+
+.facility-card[open] > .facility-summary .facility-chevron {
+    transform: rotate(180deg);
+}
+
+
+/* Expanded Content */
+
+.facility-details {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin: 0 24px;
+    padding: 24px 0;
+    border-top: 1px solid var(--color-border);
+}
+
+.facility-card:not([open]) > .facility-details {
+    display: none;
+}
+
+.facility-details h3 {
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.4;
+    color: var(--color-primary);
+    margin: 0;
+}
+
+.facility-details p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: var(--color-text-muted);
+    margin: 0;
+}
+
+
+/* Facility Content Groups */
+
+.facility-group {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.facility-group + .facility-group {
+    border-top: 1px solid var(--color-border);
+    padding-top: 20px;
+}
+
+
+/* Facility Photographs */
+
+.facility-photo {
+    margin: 0;
+    overflow: hidden;
+    border-radius: var(--radius-md);
+}
+
+.facility-photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.facility-photo figcaption {
+    font-size: 13px;
+    line-height: 1.5;
+    color: var(--color-text-muted);
+    text-align: center;
+    padding: 8px 0 0;
+}
+
+.facilities-overview .facility-photo figcaption {
+    color: rgba(255, 255, 255, 0.85);
+}
+
+
+/* Facility Photo Grid */
+
+.facility-photo-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.facility-photo-grid img {
+    aspect-ratio: 4 / 3;
+    object-fit: contain;
+    background-color: #F0F2ED;
+    border-radius: var(--radius-md);
+}
+
+
+/* Information Rows */
+
+.facility-info-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.facility-info-row > svg {
+    width: 22px;
+    height: 22px;
+    flex-shrink: 0;
+    color: var(--color-primary);
+    margin-top: 2px;
+}
+
+.facility-info-content {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    flex: 1;
+    min-width: 0;
+}
+
+.facility-info-content h3,
+.facility-info-content h4 {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--color-primary);
+    margin: 0;
+}
+
+
+/* Information Divider */
+
+.facility-divider {
+    width: 100%;
+    height: 1px;
+    border: 0;
+    background-color: var(--color-border);
+    margin: 0;
+}
+
+
+/* Important Information Box */
+
+.facility-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 16px;
+    background-color: #F0F2ED;
+    border-radius: var(--radius-md);
+}
+
+.facility-note > svg {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+    color: var(--color-primary);
+    margin-top: 2px;
+}
+
+.facility-note-content {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    flex: 1;
+    min-width: 0;
+}
+
+.facility-note strong {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--color-primary);
+}
+
+.facility-note p {
+    font-size: 14px;
+    color: var(--color-text-muted);
+}
+
+
+/* Availability and Operating Hours */
+
+.facility-availability {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.5;
+    color: var(--color-primary);
+}
+
+.facility-availability svg {
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+}
+
+
+/* Laundry Machine List */
+
+.laundry-machine-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.laundry-machine {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    background-color: #F8F9F6;
+    border-radius: var(--radius-md);
+}
+
+
+/* Machine Capacity */
+
+.machine-capacity {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    flex-shrink: 0;
+    background-color: #E3E7DE;
+    color: var(--color-primary);
+    border-radius: var(--radius-sm);
+}
+
+.machine-capacity strong {
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+.machine-capacity span {
+    font-size: 11px;
+    line-height: 1.4;
+}
+
+
+/* Machine Information */
+
+.machine-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    flex: 1;
+    min-width: 0;
+}
+
+.machine-info h4 {
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.4;
+    color: var(--color-primary);
+    margin: 0;
+}
+
+.machine-info p {
+    font-size: 12px;
+    color: var(--color-text-muted);
+}
+
+
+/* Machine Price */
+
+.machine-price {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--color-primary);
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+
+/* Nested Usage Instructions */
+
+.facility-instructions {
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+}
+
+.facility-instructions-summary {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 16px;
+    cursor: pointer;
+    list-style: none;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--color-primary);
+    transition: background-color 0.2s ease;
+}
+
+.facility-instructions-summary::-webkit-details-marker {
+    display: none;
+}
+
+.facility-instructions-summary::marker {
+    content: "";
+}
+
+.facility-instructions-summary:hover {
+    background-color: #F8F9F6;
+}
+
+.facility-instructions-summary:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: -3px;
+    border-radius: var(--radius-md);
+}
+
+.facility-instructions-summary > svg {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+}
+
+.facility-instructions-summary > span {
+    flex: 1;
+}
+
+.instructions-chevron {
+    transition: transform 0.2s ease;
+}
+
+.facility-instructions[open]
+> .facility-instructions-summary
+.instructions-chevron {
+    transform: rotate(180deg);
+}
+
+
+/* Instruction Steps */
+
+.facility-instruction-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: 16px;
+    margin: 0;
+    list-style: none;
+    counter-reset: facility-step;
+    border-top: 1px solid var(--color-border);
+}
+
+.facility-instruction-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    counter-increment: facility-step;
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--color-text-muted);
+}
+
+.facility-instruction-list li::before {
+    content: counter(facility-step);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    flex-shrink: 0;
+    background-color: #E3E7DE;
+    color: var(--color-primary);
+    border-radius: 50%;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* Thai Typography */
+
+html[lang="th"] .facilities-overview p,
+html[lang="th"] .facility-description,
+html[lang="th"] .facility-details,
+html[lang="th"] .facility-details p,
+html[lang="th"] .facility-instruction-list li {
+    line-height: 1.8;
+}
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .facility-summary,
+    .facility-chevron,
+    .facility-instructions-summary,
+    .instructions-chevron {
+        transition: none;
+    }
+
+}
+
+/* Mobile Layout */
+
+@media (max-width: 600px) {
+
+    .facilities-overview {
+        padding: 20px;
+        margin-bottom: 24px;
+    }
+
+    .facilities-overview h2 {
+        font-size: 20px;
+    }
+
+    .facilities-overview p {
+        font-size: 14px;
+    }
+
+    .facilities-list {
+        gap: 12px;
+        margin-bottom: 24px;
+    }
+
+    .facility-summary {
+        gap: 12px;
+        padding: 16px;
+    }
+
+    .facility-icon {
+        width: 40px;
+        height: 40px;
+    }
+
+    .facility-icon svg {
+        width: 20px;
+        height: 20px;
+    }
+
+    .facility-summary-content h2 {
+        font-size: 18px;
+    }
+
+    .facility-description {
+        font-size: 14px;
+    }
+
+    .facility-chevron {
+        width: 18px;
+        height: 18px;
+    }
+
+    .facility-details {
+        margin: 0 16px;
+        padding: 16px 0;
+        gap: 16px;
+    }
+
+    .facility-details h3 {
+        font-size: 16px;
+    }
+
+    .facility-details p {
+        font-size: 14px;
+    }
+
+    .facility-group {
+        gap: 12px;
+    }
+
+    .facility-group + .facility-group {
+        padding-top: 16px;
+    }
+
+    .facility-photo-grid {
+        gap: 12px;
+    }
+
+    .facility-info-row {
+        gap: 10px;
+    }
+
+    .facility-info-content h3,
+    .facility-info-content h4 {
+        font-size: 15px;
+    }
+
+    .facility-note {
+        padding: 12px;
+        gap: 10px;
+    }
+
+    .facility-note p {
+        font-size: 13px;
+    }
+
+    .laundry-machine {
+        padding: 10px;
+        gap: 10px;
+    }
+
+    .machine-capacity {
+        width: 44px;
+        height: 44px;
+    }
+
+    .machine-capacity strong {
+        font-size: 18px;
+    }
+
+    .machine-info h4 {
+        font-size: 14px;
+    }
+
+    .machine-info p {
+        font-size: 11px;
+    }
+
+    .machine-price {
+        font-size: 18px;
+    }
+
+    .facility-instructions-summary {
+        padding: 12px;
+        font-size: 14px;
+    }
+
+    .facility-instruction-list {
+        padding: 12px;
+        gap: 12px;
+    }
+
+}
+
+/* Small Mobile Layout */
+
+@media (max-width: 360px) {
+
+    .facility-photo-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .machine-price {
+        font-size: 16px;
+    }
+
+}
+
+
 /* Thai Typography */
 
 html[lang="th"] .facilities-overview p,
 html[lang="th"] .facility-description {
     line-height: 1.8;
 }
-
 
 /* Mobile Layout */
 
@@ -2403,6 +2996,443 @@ html[lang="th"] .facility-description {
 
     .facility-description {
         font-size: 14px;
+    }
+
+}
+
+/* ========================================
+   LAUNDRY INSTRUCTION POSTERS
+======================================== */
+
+.facility-photo.laundry-guide-poster {
+    width: 100%;
+    max-width: 320px;
+    margin: 0 auto;
+    padding: 8px 12px 20px;
+    box-sizing: border-box;
+}
+
+
+/* Clickable Poster */
+
+.laundry-poster-button {
+    display: block;
+    position: relative;
+    width: 100%;
+    padding: 0;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    background-color: var(--color-surface);
+    overflow: hidden;
+    cursor: zoom-in;
+}
+
+.laundry-poster-button img {
+    display: block;
+    width: 100%;
+    height: auto;
+    transition: transform 0.2s ease;
+}
+
+.laundry-poster-button:hover img {
+    transform: scale(1.025);
+}
+
+.laundry-poster-button:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 4px;
+}
+
+/* Expand Icon */
+
+.laundry-poster-expand {
+    position: absolute;
+    right: 10px;
+    bottom: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    background-color: var(--color-primary);
+    color: var(--color-surface);
+    border-radius: var(--radius-sm);
+}
+
+.laundry-poster-expand svg {
+    width: 18px;
+    height: 18px;
+}
+
+/* Poster Caption */
+
+.laundry-guide-poster figcaption {
+    padding-top: 10px;
+    font-size: 12px;
+    line-height: 1.5;
+    text-align: center;
+    color: var(--color-text-muted);
+}
+
+.laundry-poster-hint {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    margin-top: 6px;
+    font-size: 12px;
+    color: var(--color-text-muted);
+}
+
+.laundry-poster-hint svg {
+    width: 14px;
+    height: 14px;
+    flex-shrink: 0;
+}
+
+/* Hide Nested Content When Collapsed */
+
+.facility-instructions:not([open])
+> :not(summary) {
+    display: none;
+}
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .laundry-poster-button img {
+        transition: none;
+    }
+
+}
+
+/* Mobile Layout */
+
+@media (max-width: 600px) {
+
+    .facility-photo.laundry-guide-poster {
+        max-width: 260px;
+        padding: 8px 12px 16px;
+    }
+
+    .laundry-poster-expand {
+        width: 30px;
+        height: 30px;
+        right: 8px;
+        bottom: 8px;
+    }
+
+    .laundry-poster-expand svg {
+        width: 16px;
+        height: 16px;
+    }
+
+    .laundry-guide-poster figcaption,
+    .laundry-poster-hint {
+        font-size: 11px;
+    }
+
+}
+
+/* ========================================
+   COMMON SEATING AREA
+======================================== */
+
+.facility-photo.seating-area-photo {
+    display: block;
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* Seating Area Image Button */
+
+.seating-area-photo .laundry-poster-button {
+    display: block;
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+
+/* Seating Area Photograph */
+
+.seating-area-photo .laundry-poster-button img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    aspect-ratio: auto;
+    object-fit: contain;
+    border-radius: var(--radius-md);
+}
+
+
+/* Photograph Caption */
+
+.seating-area-photo figcaption {
+    margin-top: 10px;
+    font-size: 12px;
+    line-height: 1.5;
+    text-align: center;
+    color: var(--color-text-muted);
+}
+
+
+/* Mobile Layout */
+
+@media (max-width: 600px) {
+
+    .facility-photo.seating-area-photo,
+    .seating-area-photo .laundry-poster-button {
+        max-width: 280px;
+    }
+
+    .seating-area-photo figcaption {
+        font-size: 11px;
+    }
+
+}
+
+/* ========================================
+   FRONT OFFICE
+======================================== */
+
+/* Office Hours */
+
+.front-office-hours {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 20px;
+    background-color: #F0F2ED;
+    border-radius: var(--radius-md);
+    color: var(--color-primary);
+}
+
+.front-office-hours-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.front-office-hours-label svg {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+}
+
+.front-office-hours strong {
+    font-size: 28px;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+
+/* Front Office Photograph */
+
+.facility-photo.front-office-photo {
+    display: block;
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.front-office-photo .laundry-poster-button {
+    display: block;
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+.front-office-photo .laundry-poster-button img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    aspect-ratio: auto;
+    object-fit: contain;
+    border-radius: var(--radius-md);
+}
+
+.front-office-photo figcaption {
+    margin-top: 10px;
+    font-size: 12px;
+    line-height: 1.5;
+    text-align: center;
+    color: var(--color-text-muted);
+}
+
+
+/* Available Services */
+
+.front-office-services {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.front-office-service {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    font-size: 15px;
+    line-height: 1.6;
+    color: var(--color-text-muted);
+}
+
+.front-office-service svg {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+    margin-top: 2px;
+    color: var(--color-primary);
+}
+
+
+/* Thai Typography */
+
+html[lang="th"] .front-office-service {
+    line-height: 1.8;
+}
+
+
+/* Mobile Layout */
+
+@media (max-width: 600px) {
+
+    .front-office-hours {
+        padding: 16px;
+    }
+
+    .front-office-hours strong {
+        font-size: 24px;
+    }
+
+    .facility-photo.front-office-photo,
+    .front-office-photo .laundry-poster-button {
+        max-width: 280px;
+    }
+
+    .front-office-photo figcaption {
+        font-size: 11px;
+    }
+
+    .front-office-services {
+        gap: 12px;
+    }
+
+    .front-office-service {
+        font-size: 14px;
+    }
+
+}
+
+
+/* ========================================
+   FACILITIES IMPORTANT INFORMATION
+======================================== */
+
+.facilities-important {
+    background-color: var(--color-surface);
+    border-radius: var(--radius-lg);
+    padding: 24px;
+    margin-bottom: 32px;
+}
+
+
+/* Section Header */
+
+.facilities-important-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.facilities-important-header h2 {
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 1.4;
+    color: var(--color-primary);
+    margin: 0;
+}
+
+
+/* Information List */
+
+.facilities-important-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.facilities-important-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    font-size: 15px;
+    line-height: 1.6;
+    color: var(--color-text-muted);
+}
+
+.facilities-important-list li svg {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+    margin-top: 2px;
+    color: var(--color-primary);
+}
+
+
+/* Thai Typography */
+
+html[lang="th"] .facilities-important-list li {
+    line-height: 1.8;
+}
+
+
+/* Mobile Layout */
+
+@media (max-width: 600px) {
+
+    .facilities-important {
+        padding: 16px;
+        margin-bottom: 24px;
+    }
+
+    .facilities-important-header {
+        gap: 12px;
+        margin-bottom: 20px;
+    }
+
+    .facilities-important-header h2 {
+        font-size: 18px;
+    }
+
+    .facilities-important-list {
+        gap: 14px;
+    }
+
+    .facilities-important-list li {
+        font-size: 14px;
+        gap: 10px;
+    }
+
+    .facilities-important-list li svg {
+        width: 18px;
+        height: 18px;
     }
 
 }

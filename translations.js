@@ -183,42 +183,90 @@ const translations = {
         checkOutCompleteDescription: "Thank you for staying with us. We wish you a safe and pleasant journey.",
 
         // Facilities Page
-
         facilitiesIntro: "Explore the facilities available in our common area during your stay at Convenient Resort.",
 
         // Common Area Overview
-
         commonAreaTitle: "Common Area",
         commonAreaDescription: "Our common area provides convenient facilities and services for guests during their stay.",
 
         // Laundry Facilities
-
         laundryTitle: "Laundry Facilities",
-        laundryDescription: "Washing and drying facilities are available in the common area.",
+        laundryDescription: "Machines, prices and usage instructions.",
+
         washingMachine: "Washing Machine",
         washerDryer: "Washer & Dryer",
         laundryOperatingHours: "Operating Hours",
         laundryPrices: "Prices",
         laundryInstructions: "How to Use",
 
-        // Parking
+        // Machine Categories
+        laundrySelfService: "Self-service Machines",
+        laundryStaffAssisted: "Staff-assisted Machines",
+        laundryAvailable24Hours: "Available 24 hours",
+        laundryOfficeHoursOnly: "Available during office hours only (09:00 AM – 05:00 PM)",
 
+        // Machine Types
+        laundryFrontLoad: "Front Load Washer",
+        laundryTopLoad: "Top Load Washer",
+        laundryFrontLoadDryer: "Front Load Washer & Dryer",
+        laundryPerCycle: "Per cycle",
+        laundryWashDryDuration: "Wash & dry cycle: Approximately 4 hours.",
+
+        // Usage Instructions
+        laundryStepPayment: "Pay by QR code.",
+        laundryStepSendSlip: "Send payment slip via LINE.",
+        laundryStepPlugIn: "Plug in the machine.",
+        laundryStepStaffActivate: "Wait for staff to activate the machine.",
+        laundryStepLoadClothes: "Add clothes and detergent.",
+        laundryStepStart: "Press START.",
+        laundryStepFinish: "Wait until the cycle finishes.",
+
+        // Instruction Posters
+        laundrySelfServicePoster: "Self-service machine instruction guide",
+        laundryStaffAssistedPoster: "Staff-assisted machine instruction guide",
+        laundryPosterHint: "Tap to enlarge",
+
+        // Parking
         parkingTitle: "Parking",
-        parkingDescription: "Car and motorcycle parking areas are available at Convenient Resort.",
+        parkingDescription: "Car and motorcycle parking information.",
         carParking: "Car Parking",
         motorcycleParking: "Motorcycle Parking",
         parkingRules: "Parking Guidelines",
+        parkingHotelGuests: "Hotel Guests",
+        parkingHotelDescription: "Complimentary parking is reserved for hotel guests, regardless of booking channel.",
+        parkingResidentialTenants: "Residential Tenants",
+        parkingResidentialDescription: "Residential tenants must reserve a parking space in advance.",
+        parkingDesignatedAreas: "Please park only in designated parking areas.",
 
         // Common Seating Area
-
         seatingAreaTitle: "Common Seating Area",
-        seatingAreaDescription: "A shared seating area is available for guests to sit and relax.",
+        seatingAreaDescription: "A shared outdoor space to sit and relax.",
+        seatingAreaDetails: "Enjoy our covered outdoor seating area, a comfortable space to unwind during your stay.",
+        seatingAreaPhotoCaption: "Common Seating Area",
+        seatingAreaGuidelines: "Shared Space Guidelines",
+        seatingAreaGuidelinesDescription: "Please keep the area clean and be considerate of other guests.",
 
         // Front Office
-
         frontOfficeTitle: "Front Office",
-        frontOfficeDescription: "Visit our front office for information and assistance during office hours.",
+        frontOfficeDescription: "Office hours, information and guest assistance.",
         officeHours: "Office Hours",
+        frontOfficeHours: "09:00 – 17:00",
+        frontOfficePhotoCaption: "Front Office",
+        frontOfficeServices: "Available Services",
+        frontOfficeGuestAssistance: "General information and guest assistance",
+        frontOfficeRoomInquiries: "Room inquiries",
+        frontOfficeLaundryService: "Staff-assisted laundry services",
+        frontOfficeOutsideHours: "Outside Office Hours",
+        frontOfficeOutsideHoursDescription: "Please refer to our self check-in and self check-out instructions in the Accommodation Guide.",
+
+        // Facilities Important Information
+        facilitiesImportantTitle: "Important Information",
+        facilitiesKeepClean: "Please keep all shared facilities clean and tidy.",
+        facilitiesConsiderOthers: "Please be considerate of other guests when using shared facilities.",
+        facilitiesStaffHours: "Staff-assisted services are available during office hours (09:00 AM – 05:00 PM).",
+        facilitiesContactStaff: "Please contact our staff if you need assistance with any facility.",
+
+
 
     },
 
@@ -406,34 +454,90 @@ const translations = {
         commonAreaTitle: "พื้นที่ส่วนกลาง",
         commonAreaDescription: "พื้นที่ส่วนกลางมีสิ่งอำนวยความสะดวกและบริการสำหรับผู้เข้าพัก",
 
+        
         // Laundry Facilities
-
         laundryTitle: "บริการซักและอบผ้า",
-        laundryDescription: "มีเครื่องซักผ้าและเครื่องซักอบผ้าให้บริการบริเวณพื้นที่ส่วนกลาง",
+        laundryDescription: "เครื่องซักผ้า อัตราค่าบริการ และวิธีใช้งาน",
+
         washingMachine: "เครื่องซักผ้า",
         washerDryer: "เครื่องซักและอบผ้า",
         laundryOperatingHours: "เวลาให้บริการ",
         laundryPrices: "อัตราค่าบริการ",
         laundryInstructions: "วิธีใช้งาน",
 
-        // Parking
+        // Machine Categories
+        laundrySelfService: "เครื่องซักผ้าแบบบริการตนเอง",
+        laundryStaffAssisted: "เครื่องซักผ้าที่ต้องให้เจ้าหน้าที่เปิดเครื่อง",
+        laundryAvailable24Hours: "เปิดให้บริการตลอด 24 ชั่วโมง",
+        laundryOfficeHoursOnly: "เปิดให้บริการเฉพาะเวลาทำการ (09:00–17:00 น.)",
 
+        // Machine Types
+        laundryFrontLoad: "เครื่องซักผ้าฝาหน้า",
+        laundryTopLoad: "เครื่องซักผ้าฝาบน",
+        laundryFrontLoadDryer: "เครื่องซักอบผ้าฝาหน้า",
+        laundryPerCycle: "ต่อครั้ง",
+        laundryWashDryDuration: "ระยะเวลาซักและอบประมาณ 4 ชั่วโมง",
+
+        // Usage Instructions
+        laundryStepPayment: "ชำระเงินผ่าน QR Code",
+        laundryStepSendSlip: "ส่งสลิปแจ้งพนักงานผ่าน LINE",
+        laundryStepPlugIn: "เสียบปลั๊กเพื่อเปิดเครื่อง",
+        laundryStepStaffActivate: "รอเจ้าหน้าที่เปิดเครื่อง",
+        laundryStepLoadClothes: "ใส่ผ้าและน้ำยาซักผ้า",
+        laundryStepStart: "กดปุ่มเริ่มทำงาน",
+        laundryStepFinish: "รอจนเครื่องทำงานเสร็จ",
+
+        // Instruction Posters
+        laundrySelfServicePoster: "ป้ายแนะนำวิธีใช้งานเครื่องซักผ้าแบบบริการตนเอง",
+        laundryStaffAssistedPoster: "ป้ายแนะนำวิธีใช้งานเครื่องซักผ้าที่ต้องให้เจ้าหน้าที่เปิดเครื่อง",
+
+        laundryPosterHint: "แตะเพื่อขยายภาพ",
+
+
+        // Parking
         parkingTitle: "ที่จอดรถ",
-        parkingDescription: "คอนวิเนียนรีสอร์ทมีพื้นที่จอดรถยนต์และรถจักรยานยนต์สำหรับผู้เข้าพัก",
+        parkingDescription: "ข้อมูลที่จอดรถยนต์และรถจักรยานยนต์",
         carParking: "ที่จอดรถยนต์",
         motorcycleParking: "ที่จอดรถจักรยานยนต์",
         parkingRules: "ข้อกำหนดการจอดรถ",
+        parkingHotelGuests: "ผู้เข้าพักรายวัน",
+        parkingHotelDescription: "พื้นที่จอดรถสงวนสิทธิ์สำหรับผู้เข้าพักรายวันทุกช่องทางการจอง โดยไม่มีค่าใช้จ่าย",
+        parkingResidentialTenants: "ผู้เช่ารายเดือน",
+        parkingResidentialDescription: "ผู้เช่ารายเดือนต้องจองพื้นที่จอดรถล่วงหน้าก่อนนำรถเข้าจอด",
+        parkingDesignatedAreas: "กรุณาจอดรถในพื้นที่ที่กำหนดเท่านั้น",
 
+        
         // Common Seating Area
-
         seatingAreaTitle: "พื้นที่นั่งพักส่วนกลาง",
-        seatingAreaDescription: "ผู้เข้าพักสามารถใช้พื้นที่นั่งพักส่วนกลางเพื่อพักผ่อน",
+        seatingAreaDescription: "พื้นที่นั่งพักผ่อนกลางแจ้งสำหรับผู้เข้าพัก",
+        seatingAreaDetails: "เพลิดเพลินกับพื้นที่นั่งพักกลางแจ้งแบบมีหลังคา สำหรับพักผ่อนระหว่างการเข้าพัก",
+        seatingAreaPhotoCaption: "พื้นที่นั่งพักส่วนกลาง",
+        seatingAreaGuidelines: "ข้อแนะนำการใช้พื้นที่ส่วนกลาง",
+        seatingAreaGuidelinesDescription: "กรุณารักษาความสะอาดและไม่รบกวนผู้เข้าพักท่านอื่น",
 
+        
         // Front Office
-
         frontOfficeTitle: "จุดติดต่อห้องพัก",
-        frontOfficeDescription: "ผู้เข้าพักสามารถสอบถามข้อมูลและขอความช่วยเหลือได้ที่จุดติดต่อห้องพักในเวลาทำการ",
+        frontOfficeDescription: "เวลาทำการ การสอบถามข้อมูล และการช่วยเหลือผู้เข้าพัก",
         officeHours: "เวลาทำการ",
+        frontOfficeHours: "09:00 – 17:00 น.",
+        frontOfficePhotoCaption: "จุดติดต่อห้องพัก",
+        frontOfficeServices: "บริการที่จุดติดต่อห้องพัก",
+        frontOfficeGuestAssistance: "สอบถามข้อมูลและขอความช่วยเหลือ",
+        frontOfficeRoomInquiries: "ติดต่อสอบถามห้องพัก",
+        frontOfficeLaundryService: "บริการเปิดเครื่องซักผ้าโดยเจ้าหน้าที่",
+        frontOfficeOutsideHours: "นอกเวลาทำการ",
+        frontOfficeOutsideHoursDescription: "กรุณาศึกษาวิธีเช็กอินและเช็กเอาต์ด้วยตนเองในคู่มือการเข้าพัก",
+
+
+        // Facilities Important Information
+        facilitiesImportantTitle: "ข้อมูลสำคัญ",
+        facilitiesKeepClean: "กรุณารักษาความสะอาดบริเวณพื้นที่ส่วนกลาง",
+        facilitiesConsiderOthers: "กรุณาใช้พื้นที่ส่วนกลางโดยไม่รบกวนผู้เข้าพักท่านอื่น",
+        facilitiesStaffHours: "บริการที่ต้องใช้เจ้าหน้าที่เปิดให้บริการเฉพาะเวลาทำการ (09:00–17:00 น.)",
+        facilitiesContactStaff: "หากต้องการความช่วยเหลือในการใช้สิ่งอำนวยความสะดวก กรุณาติดต่อเจ้าหน้าที่",
+
+
     }
 
 };

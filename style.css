@@ -5681,3 +5681,155 @@ html[lang="th"] .contact-important-item p {
         font-size: 14px;
     }
 }
+
+/* ========================================
+   WI-FI GUIDE
+======================================== */
+.wifi-section {
+    background: var(--color-surface);
+    border-radius: var(--radius-lg);
+    padding: 24px;
+    margin-bottom: 32px;
+}
+.wifi-section-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+.wifi-section-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 48px;
+    height: 48px;
+    background: #F0F2ED;
+    color: var(--color-primary);
+    border-radius: var(--radius-md);
+}
+.wifi-section-icon svg {
+    width: 24px;
+    height: 24px;
+}
+.wifi-section-header h2 {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 1.4;
+    color: var(--color-primary);
+}
+
+/* Photograph Gallery */
+.wifi-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: 16px;
+}
+.wifi-image-button {
+    position: relative;
+    display: block;
+    width: 100%;
+    min-width: 0;
+    padding: 0;
+    border: none;
+    border-radius: var(--radius-md);
+    background: #F0F2ED;
+    overflow: hidden;
+    cursor: zoom-in;
+}
+.wifi-image-button img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+.wifi-image-button:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 3px;
+}
+.wifi-image-expand {
+    position: absolute;
+    right: 12px;
+    bottom: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    background: var(--color-primary);
+    color: var(--color-surface);
+    border-radius: var(--radius-sm);
+}
+.wifi-image-expand svg {
+    width: 16px;
+    height: 16px;
+}
+
+/* Gallery Hint */
+.wifi-gallery-hint {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 16px;
+    color: var(--color-text-muted);
+    font-size: 13px;
+    line-height: 1.5;
+}
+.wifi-gallery-hint svg {
+    flex-shrink: 0;
+    width: 16px;
+    height: 16px;
+}
+
+/* Thai Typography */
+html[lang="th"] .wifi-section-header h2 {
+    line-height: 1.6;
+}
+html[lang="th"] .wifi-gallery-hint {
+    line-height: 1.8;
+}
+
+/* Mobile Layout */
+@media (max-width: 600px) {
+    .wifi-section {
+        padding: 16px;
+        margin-bottom: 24px;
+    }
+    .wifi-section-header {
+        gap: 12px;
+        margin-bottom: 16px;
+    }
+    .wifi-section-icon {
+        width: 40px;
+        height: 40px;
+    }
+    .wifi-section-icon svg {
+        width: 20px;
+        height: 20px;
+    }
+    .wifi-section-header h2 {
+        font-size: 18px;
+    }
+    .wifi-gallery {
+        gap: 10px;
+    }
+    .wifi-image-button {
+        border-radius: var(--radius-sm);
+    }
+    .wifi-image-expand {
+        right: 8px;
+        bottom: 8px;
+        width: 26px;
+        height: 26px;
+    }
+    .wifi-image-expand svg {
+        width: 14px;
+        height: 14px;
+    }
+    .wifi-gallery-hint {
+        margin-top: 12px;
+        font-size: 12px;
+    }
+}

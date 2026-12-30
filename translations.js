@@ -445,6 +445,13 @@ const translations = {
         foodImportantCheckHours: "Please check opening hours before visiting.",
         foodImportantDelivery: "Food delivery availability depends on the service provider.",
 
+        // Wi-Fi Guide
+        wifiGuideIntro: "Find Wi-Fi connection information for your stay.",
+        wifiInformationTitle: "Wi-Fi Information",
+        wifiImageOneAlt: "Wi-Fi connection information — guide 1",
+        wifiImageTwoAlt: "Wi-Fi connection information — guide 2",
+        wifiEnlargeHint: "Tap an image to enlarge",
+
 
     },
 
@@ -894,6 +901,13 @@ const translations = {
         foodImportantHoursPrices: "เวลาเปิด–ปิดและราคาอาจมีการเปลี่ยนแปลง",
         foodImportantCheckHours: "กรุณาตรวจสอบเวลาเปิด–ปิดก่อนเดินทาง",
         foodImportantDelivery: "ความพร้อมในการจัดส่งอาหารขึ้นอยู่กับผู้ให้บริการ",
+
+        // Wi-Fi Guide
+        wifiGuideIntro: "ข้อมูลการเชื่อมต่อ Wi-Fi ระหว่างการเข้าพัก",
+        wifiInformationTitle: "ข้อมูลการเชื่อมต่อ Wi-Fi",
+        wifiImageOneAlt: "ข้อมูลการเชื่อมต่อ Wi-Fi — คู่มือที่ 1",
+        wifiImageTwoAlt: "ข้อมูลการเชื่อมต่อ Wi-Fi — คู่มือที่ 2",
+        wifiEnlargeHint: "แตะที่ภาพเพื่อขยาย",
 
 
     }

@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en" class="components-loading">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Find Wi-Fi connection information for your stay at Convenient Resort.">
+    <title>Convenient Resort | Wi-Fi Guide</title>
+    <link rel="icon" type="image/svg+xml" href="../assets/logos/logo-withoutTypo.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+    <script>
+        setTimeout(() => {
+            document.documentElement.classList.remove("components-loading");
+        }, 2500);
+    </script>
+    <noscript>
+        <style>
+            html.components-loading body {
+                visibility: visible;
+            }
+        </style>
+    </noscript>
+</head>
+<body data-page-title="wifiGuide">
+    <div data-component="header"></div>
+    <main class="main-container guide-page">
+        <!-- Back Navigation -->
+        <a href="../index.html" class="back-link">
+            <i data-lucide="arrow-left"></i>
+            <span data-i18n="navGuide">Accommodation Guide</span>
+        </a>
+
+        <!-- Page Introduction -->
+        <section class="page-intro">
+            <div class="page-icon">
+                <i data-lucide="wifi"></i>
+            </div>
+            <p class="section-label" data-i18n="yourStay">Your Stay</p>
+            <h1 data-i18n="wifiGuide">Wi-Fi Guide</h1>
+            <p class="page-description" data-i18n="wifiGuideIntro">Find Wi-Fi connection information for your stay.</p>
+        </section>
+
+        <!-- Wi-Fi Information Gallery -->
+        <section class="wifi-section">
+            <div class="wifi-section-header">
+                <div class="wifi-section-icon">
+                    <i data-lucide="wifi" aria-hidden="true"></i>
+                </div>
+                <h2 data-i18n="wifiInformationTitle">Wi-Fi Information</h2>
+            </div>
+            <div class="wifi-gallery">
+                <button type="button" class="wifi-image-button" data-lightbox-trigger>
+                    <img src="../assets/images/wifi/wifi-guide-01.webp" alt="Wi-Fi connection information — guide 1" data-i18n-alt="wifiImageOneAlt">
+                    <span class="wifi-image-expand" aria-hidden="true">
+                        <i data-lucide="maximize-2"></i>
+                    </span>
+                </button>
+                <button type="button" class="wifi-image-button" data-lightbox-trigger>
+                    <img src="../assets/images/wifi/wifi-guide-02.webp" alt="Wi-Fi connection information — guide 2" data-i18n-alt="wifiImageTwoAlt">
+                    <span class="wifi-image-expand" aria-hidden="true">
+                        <i data-lucide="maximize-2"></i>
+                    </span>
+                </button>
+            </div>
+            <div class="wifi-gallery-hint">
+                <i data-lucide="zoom-in" aria-hidden="true"></i>
+                <span data-i18n="wifiEnlargeHint">Tap an image to enlarge</span>
+            </div>
+        </section>
+
+        <!-- Shared Assistance -->
+        <div data-component="assistance"></div>
+    </main>
+    <div data-component="footer"></div>
+    <div data-component="lightbox"></div>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="../translations.js"></script>
+    <script src="../components.js"></script>
+    <script src="../script.js"></script>
+</body>
+</html>
+

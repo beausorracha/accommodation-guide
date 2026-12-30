@@ -60,6 +60,44 @@ const translations = {
         contactAssistance: "Contact & Assistance",
         contactAssistanceDescription: "We're here to help",
 
+        // Contact & Assistance
+        contactAssistanceIntro: "Find contact information, front office hours and assistance during your stay.",
+
+        // Need Assistance Overview
+        contactOverviewTitle: "Need Assistance?",
+        contactOverviewDescription: "Contact our team if you need help during your stay at Convenient Resort.",
+
+        // Contact Us
+        contactUsTitle: "Contact Us",
+        contactPhoneTitle: "Phone",
+        contactPhoneDescription: "Contact our team by phone.",
+        contactCallButton: "Call Us",
+        contactLineTitle: "LINE",
+        contactLineDescription: "Contact us via LINE.",
+        contactLineButton: "Contact via LINE",
+
+        // Front Office Hours
+        contactOfficeTitle: "Front Office Hours",
+        contactOfficeHoursLabel: "Office Hours",
+        contactOfficeDescription: "Please visit the front office during office hours for in-person assistance.",
+        contactOfficeOutsideHours: "Self check-in and self check-out instructions are available outside office hours.",
+
+        // Our Location
+        contactLocationTitle: "Our Location",
+        contactLocationName: "Convenient Resort",
+        contactLocationArea: "Lat Krabang, Bangkok, Thailand",
+        contactLocationDescription: "Use Google Maps for directions to Convenient Resort.",
+        contactLocationMapsButton: "Open in Google Maps",
+        contactLocationImageAlt: "Convenient Resort property exterior",
+
+        // Important Information
+        contactImportantTitle: "Important Information",
+        contactImportantUrgent: "For urgent assistance, please contact us by phone.",
+        contactImportantRoom: "Please provide your room number when requesting assistance.",
+        contactImportantBooking: "For booking-related inquiries, please provide your booking details.",
+        contactImportantResponse: "Response times may vary.",
+
+
         // Global Footer
         footerLocation: "Lat Krabang, Bangkok, Thailand",
         footerContact: "Contact Us",
@@ -463,6 +501,44 @@ const translations = {
 
         contactAssistance: "ติดต่อและขอความช่วยเหลือ",
         contactAssistanceDescription: "ช่องทางติดต่อเจ้าหน้าที่",
+
+        // Contact & Assistance
+        contactAssistanceIntro: "ข้อมูลการติดต่อ เวลาทำการสำนักงาน และการขอความช่วยเหลือระหว่างการเข้าพัก",
+
+        // Need Assistance Overview
+        contactOverviewTitle: "ต้องการความช่วยเหลือ?",
+        contactOverviewDescription: "หากต้องการความช่วยเหลือระหว่างการเข้าพัก สามารถติดต่อเจ้าหน้าที่ของคอนวิเนียนรีสอร์ทได้",
+
+        // Contact Us
+        contactUsTitle: "ติดต่อเรา",
+        contactPhoneTitle: "โทรศัพท์",
+        contactPhoneDescription: "ติดต่อเจ้าหน้าที่ทางโทรศัพท์",
+        contactCallButton: "โทรหาเรา",
+        contactLineTitle: "LINE",
+        contactLineDescription: "ติดต่อเราผ่าน LINE",
+        contactLineButton: "ติดต่อผ่าน LINE",
+
+        // Front Office Hours
+        contactOfficeTitle: "เวลาทำการสำนักงาน",
+        contactOfficeHoursLabel: "เวลาทำการ",
+        contactOfficeDescription: "สามารถติดต่อเจ้าหน้าที่ที่สำนักงานได้ในเวลาทำการ",
+        contactOfficeOutsideHours: "นอกเวลาทำการ สามารถดูคำแนะนำสำหรับการเช็คอินและเช็คเอาท์ด้วยตนเองได้",
+
+        // Our Location
+        contactLocationTitle: "ที่ตั้งของเรา",
+        contactLocationName: "คอนวิเนียนรีสอร์ท",
+        contactLocationArea: "ลาดกระบัง กรุงเทพมหานคร",
+        contactLocationDescription: "สามารถดูเส้นทางมายังคอนวิเนียนรีสอร์ทผ่าน Google Maps",
+        contactLocationMapsButton: "เปิดใน Google Maps",
+        contactLocationImageAlt: "ภาพภายนอกอาคารคอนวิเนียนรีสอร์ท",
+
+        // Important Information
+        contactImportantTitle: "ข้อมูลสำคัญ",
+        contactImportantUrgent: "หากต้องการความช่วยเหลือเร่งด่วน กรุณาติดต่อทางโทรศัพท์",
+        contactImportantRoom: "กรุณาแจ้งหมายเลขห้องพักเมื่อติดต่อขอความช่วยเหลือ",
+        contactImportantBooking: "หากติดต่อเกี่ยวกับการจองห้องพัก กรุณาแจ้งรายละเอียดการจอง",
+        contactImportantResponse: "ระยะเวลาในการตอบกลับอาจแตกต่างกันไป",
+
 
         // Global Footer
         footerLocation: "ลาดกระบัง กรุงเทพมหานคร ประเทศไทย",

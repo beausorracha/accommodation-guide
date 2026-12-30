@@ -5116,3 +5116,568 @@ html[lang="th"] .food-important-item p {
     }
 
 }
+
+
+/* ========================================
+   CONTACT & ASSISTANCE
+======================================== */
+
+/* Need Assistance Overview */
+
+.contact-overview {
+    background: var(--color-primary);
+    color: var(--color-surface);
+    border-radius: var(--radius-lg);
+    padding: 24px;
+    margin-bottom: 32px;
+}
+
+.contact-overview-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 56px;
+    height: 56px;
+    background: rgba(255, 255, 255, 0.12);
+    border-radius: var(--radius-md);
+    margin-bottom: 16px;
+}
+
+.contact-overview-icon svg {
+    width: 28px;
+    height: 28px;
+}
+
+.contact-overview h2 {
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 1.4;
+    color: var(--color-surface);
+    margin: 0 0 12px;
+}
+
+.contact-overview p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.85);
+    margin: 0;
+}
+
+/* Thai Typography */
+
+html[lang="th"] .contact-overview h2 {
+    line-height: 1.6;
+}
+
+html[lang="th"] .contact-overview p {
+    line-height: 1.8;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    .contact-overview {
+        padding: 20px;
+        margin-bottom: 24px;
+    }
+
+    .contact-overview-icon {
+        width: 48px;
+        height: 48px;
+        margin-bottom: 12px;
+    }
+
+    .contact-overview-icon svg {
+        width: 24px;
+        height: 24px;
+    }
+
+    .contact-overview h2 {
+        font-size: 20px;
+        margin-bottom: 8px;
+    }
+
+    .contact-overview p {
+        font-size: 14px;
+    }
+}
+
+/* Contact Section - Shared Styles */
+
+.contact-section {
+    background: var(--color-surface);
+    border-radius: var(--radius-lg);
+    padding: 24px;
+    margin-bottom: 32px;
+}
+
+.contact-section-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.contact-section-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 48px;
+    height: 48px;
+    background: #F0F2ED;
+    color: var(--color-primary);
+    border-radius: var(--radius-md);
+}
+
+.contact-section-icon svg {
+    width: 24px;
+    height: 24px;
+}
+
+.contact-section-header h2 {
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 1.4;
+    color: var(--color-primary);
+    margin: 0;
+}
+
+/* Contact Methods */
+
+.contact-methods {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.contact-method {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    min-width: 0;
+    padding: 20px;
+    background: #F0F2ED;
+    border-radius: var(--radius-md);
+}
+
+.contact-method-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    background: #E3E7DE;
+    color: var(--color-primary);
+    border-radius: var(--radius-md);
+}
+
+.contact-method-icon svg {
+    width: 24px;
+    height: 24px;
+}
+
+.contact-method-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.contact-method-content h3 {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--color-text-muted);
+    margin: 0 0 6px;
+}
+
+.contact-method-value {
+    display: block;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1.4;
+    color: var(--color-primary);
+    overflow-wrap: anywhere;
+    margin-bottom: 8px;
+}
+
+.contact-method-content p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--color-text-muted);
+    margin: 0;
+}
+
+/* Contact Action Buttons */
+
+.contact-action-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    min-height: 44px;
+    box-sizing: border-box;
+    padding: 12px 16px;
+    background: var(--color-primary);
+    color: var(--color-surface);
+    border-radius: var(--radius-md);
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.5;
+    text-align: center;
+    text-decoration: none;
+    transition: background 0.2s ease;
+}
+
+.contact-action-button:hover {
+    background: #465B50;
+    color: var(--color-surface);
+}
+
+.contact-action-button:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 3px;
+}
+
+.contact-action-button svg {
+    flex-shrink: 0;
+    width: 18px;
+    height: 18px;
+}
+
+.contact-action-button span {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+/* Thai Typography */
+
+html[lang="th"] .contact-section-header h2 {
+    line-height: 1.6;
+}
+
+html[lang="th"] .contact-method-content p {
+    line-height: 1.8;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    .contact-section {
+        padding: 16px;
+        margin-bottom: 24px;
+    }
+
+    .contact-section-header {
+        gap: 12px;
+        margin-bottom: 20px;
+    }
+
+    .contact-section-icon,
+    .contact-method-icon {
+        width: 40px;
+        height: 40px;
+    }
+
+    .contact-section-icon svg,
+    .contact-method-icon svg {
+        width: 20px;
+        height: 20px;
+    }
+
+    .contact-section-header h2 {
+        font-size: 18px;
+    }
+
+    .contact-methods {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .contact-method {
+        padding: 16px;
+        gap: 12px;
+    }
+
+    .contact-method-content h3 {
+        font-size: 13px;
+    }
+
+    .contact-method-value {
+        font-size: 18px;
+    }
+
+    .contact-method-content p {
+        font-size: 13px;
+    }
+
+    .contact-action-button {
+        font-size: 13px;
+        gap: 8px;
+        padding: 12px;
+    }
+
+    .contact-action-button svg {
+        width: 16px;
+        height: 16px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .contact-action-button {
+        transition: none;
+    }
+}
+
+
+/* Front Office Hours */
+
+.contact-office-hours {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    padding: 24px;
+    background: #F0F2ED;
+    border-radius: var(--radius-md);
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.contact-office-hours span {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--color-text-muted);
+}
+
+.contact-office-hours strong {
+    font-size: 32px;
+    font-weight: 600;
+    line-height: 1.4;
+    font-variant-numeric: tabular-nums;
+    color: var(--color-primary);
+}
+
+.contact-office-description {
+    font-size: 15px;
+    line-height: 1.6;
+    color: var(--color-text-muted);
+    margin: 0 0 20px;
+}
+
+.contact-office-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding-top: 20px;
+    border-top: 1px solid var(--color-border);
+}
+
+.contact-office-note svg {
+    flex-shrink: 0;
+    width: 22px;
+    height: 22px;
+    color: var(--color-primary);
+    margin-top: 1px;
+}
+
+.contact-office-note p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--color-text-muted);
+    margin: 0;
+}
+
+/* Thai Typography */
+
+html[lang="th"] .contact-office-description,
+html[lang="th"] .contact-office-note p {
+    line-height: 1.8;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    .contact-office-hours {
+        padding: 20px 16px;
+        gap: 6px;
+        margin-bottom: 16px;
+    }
+
+    .contact-office-hours span {
+        font-size: 13px;
+    }
+
+    .contact-office-hours strong {
+        font-size: 26px;
+    }
+
+    .contact-office-description {
+        font-size: 14px;
+        margin-bottom: 16px;
+    }
+
+    .contact-office-note {
+        gap: 10px;
+        padding-top: 16px;
+    }
+
+    .contact-office-note svg {
+        width: 20px;
+        height: 20px;
+    }
+
+    .contact-office-note p {
+        font-size: 13px;
+    }
+}
+
+
+/* Our Location */
+
+.contact-location-image {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    background: #F0F2ED;
+    border-radius: var(--radius-md);
+    margin-bottom: 24px;
+}
+
+.contact-location-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.contact-location-content {
+    margin-bottom: 24px;
+}
+
+.contact-location-content h3 {
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 1.4;
+    color: var(--color-primary);
+    margin: 0 0 6px;
+}
+
+.contact-location-area {
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--color-text-muted);
+    margin: 0 0 16px;
+}
+
+.contact-location-description {
+    font-size: 15px;
+    line-height: 1.6;
+    color: var(--color-text-muted);
+    margin: 0;
+}
+
+.contact-action-button .contact-location-external {
+    width: 14px;
+    height: 14px;
+}
+
+/* Thai Typography */
+
+html[lang="th"] .contact-location-content h3 {
+    line-height: 1.6;
+}
+
+html[lang="th"] .contact-location-area,
+html[lang="th"] .contact-location-description {
+    line-height: 1.8;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    .contact-location-image {
+        margin-bottom: 20px;
+    }
+
+    .contact-location-content {
+        margin-bottom: 20px;
+    }
+
+    .contact-location-content h3 {
+        font-size: 18px;
+    }
+
+    .contact-location-area {
+        font-size: 13px;
+        margin-bottom: 12px;
+    }
+
+    .contact-location-description {
+        font-size: 14px;
+    }
+
+    .contact-action-button .contact-location-external {
+        width: 12px;
+        height: 12px;
+    }
+}
+
+
+/* Important Information */
+
+.contact-important-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.contact-important-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.contact-important-item svg {
+    flex-shrink: 0;
+    width: 22px;
+    height: 22px;
+    color: var(--color-primary);
+    margin-top: 1px;
+}
+
+.contact-important-item p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: var(--color-text-muted);
+    margin: 0;
+}
+
+/* Thai Typography */
+
+html[lang="th"] .contact-important-item p {
+    line-height: 1.8;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    .contact-important-list {
+        gap: 12px;
+    }
+
+    .contact-important-item {
+        gap: 10px;
+    }
+
+    .contact-important-item svg {
+        width: 20px;
+        height: 20px;
+    }
+
+    .contact-important-item p {
+        font-size: 14px;
+    }
+}

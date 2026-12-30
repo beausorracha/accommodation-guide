@@ -1,0 +1,279 @@
+
+<!DOCTYPE html>
+<html lang="en" class="components-loading">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Find contact information, front office hours and assistance during your stay at Convenient Resort.">
+
+    <title>Contact &amp; Assistance | Convenient Resort</title>
+
+    <!-- Favicon -->
+
+    <link rel="icon"
+          type="image/svg+xml"
+          href="../assets/logos/logo-withoutTypo.svg">
+
+    <!-- Google Fonts -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Thai:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- Main Stylesheet -->
+
+    <link rel="stylesheet" href="../style.css">
+
+    <!-- Component Loading Fallback -->
+
+    <script>
+        setTimeout(() => {
+            document.documentElement.classList.remove(
+                "components-loading"
+            );
+        }, 2500);
+    </script>
+
+    <noscript>
+        <style>
+            html.components-loading body {
+                visibility: visible;
+                opacity: 1;
+            }
+        </style>
+    </noscript>
+
+</head>
+
+<body data-page-title="contactAssistance">
+
+    <!-- Shared Header -->
+
+    <div data-component="header"></div>
+
+    <!-- Main Content -->
+
+    <main class="main-container guide-page">
+
+        <!-- Back Navigation -->
+
+        <a href="../index.html" class="back-link">
+
+            <i data-lucide="arrow-left"></i>
+
+            <span data-i18n="navGuide">
+                Accommodation Guide
+            </span>
+
+        </a>
+
+        <!-- Page Introduction -->
+
+        <section class="page-intro">
+
+            <div class="page-icon">
+
+                <i data-lucide="message-circle"></i>
+
+            </div>
+
+            <p class="section-label"
+               data-i18n="exploreAssistance">
+
+                Explore &amp; Assistance
+
+            </p>
+
+            <h1 data-i18n="contactAssistance">
+
+                Contact &amp; Assistance
+
+            </h1>
+
+            <p class="page-description"
+               data-i18n="contactAssistanceIntro">
+
+                Find contact information, front office hours
+                and assistance during your stay.
+
+            </p>
+
+        </section>
+
+        <!-- Need Assistance Overview -->
+
+        <section class="contact-overview">
+            <div class="contact-overview-icon">
+                <i data-lucide="headset" aria-hidden="true"></i>
+            </div>
+            <h2 data-i18n="contactOverviewTitle">Need Assistance?</h2>
+            <p data-i18n="contactOverviewDescription">Contact our team if you need help during your stay at Convenient Resort.</p>
+        </section>
+
+        <!-- Contact Us -->
+
+        <section class="contact-section contact-methods-section">
+            <div class="contact-section-header">
+                <div class="contact-section-icon">
+                    <i data-lucide="contact" aria-hidden="true"></i>
+                </div>
+                <h2 data-i18n="contactUsTitle">Contact Us</h2>
+            </div>
+
+            <div class="contact-methods">
+                <!-- Phone -->
+                <article class="contact-method">
+                    <div class="contact-method-icon">
+                        <i data-lucide="phone" aria-hidden="true"></i>
+                    </div>
+                    <div class="contact-method-content">
+                        <h3 data-i18n="contactPhoneTitle">Phone</h3>
+                        <strong class="contact-method-value">+66 81 564 6952</strong>
+                        <p data-i18n="contactPhoneDescription">Contact our team by phone.</p>
+                    </div>
+                    <a href="tel:+66815646952" class="contact-action-button">
+                        <i data-lucide="phone" aria-hidden="true"></i>
+                        <span data-i18n="contactCallButton">Call Us</span>
+                    </a>
+                </article>
+
+                <!-- LINE -->
+                <article class="contact-method">
+                    <div class="contact-method-icon">
+                        <i data-lucide="message-circle" aria-hidden="true"></i>
+                    </div>
+                    <div class="contact-method-content">
+                        <h3 data-i18n="contactLineTitle">LINE</h3>
+                        <strong class="contact-method-value">@kanokkorn38</strong>
+                        <p data-i18n="contactLineDescription">Contact us via LINE.</p>
+                    </div>
+                    <a href="https://line.me/R/ti/p/@kanokkorn38"
+                    class="contact-action-button"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                        <i data-lucide="message-circle" aria-hidden="true"></i>
+                        <span data-i18n="contactLineButton">Contact via LINE</span>
+                    </a>
+                </article>
+            </div>
+        </section>
+
+        <!-- Front Office Hours -->
+
+        <section class="contact-section contact-office-section">
+            <div class="contact-section-header">
+                <div class="contact-section-icon">
+                    <i data-lucide="clock" aria-hidden="true"></i>
+                </div>
+                <h2 data-i18n="contactOfficeTitle">Front Office Hours</h2>
+            </div>
+
+            <div class="contact-office-hours">
+                <span data-i18n="contactOfficeHoursLabel">Office Hours</span>
+                <strong>09:00 – 17:00</strong>
+            </div>
+
+            <p class="contact-office-description" data-i18n="contactOfficeDescription">Please visit the front office during office hours for in-person assistance.</p>
+
+            <div class="contact-office-note">
+                <i data-lucide="info" aria-hidden="true"></i>
+                <p data-i18n="contactOfficeOutsideHours">Self check-in and self check-out instructions are available outside office hours.</p>
+            </div>
+        </section>
+
+        <!-- Our Location -->
+
+        <section class="contact-section contact-location-section">
+            <div class="contact-section-header">
+                <div class="contact-section-icon">
+                    <i data-lucide="map-pin" aria-hidden="true"></i>
+                </div>
+                <h2 data-i18n="contactLocationTitle">Our Location</h2>
+            </div>
+
+            <div class="contact-location-image">
+                <img src="../assets/images/property/whole-building.webp"
+                    alt="Convenient Resort property exterior"
+                    data-i18n-alt="contactLocationImageAlt"
+                    loading="lazy">
+            </div>
+
+            <div class="contact-location-content">
+                <h3 data-i18n="contactLocationName">Convenient Resort</h3>
+                <p class="contact-location-area" data-i18n="contactLocationArea">Lat Krabang, Bangkok, Thailand</p>
+                <p class="contact-location-description" data-i18n="contactLocationDescription">Use Google Maps for directions to Convenient Resort.</p>
+            </div>
+
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Convenient+Resort+Lat+Krabang+Bangkok"
+            class="contact-action-button"
+            target="_blank"
+            rel="noopener noreferrer">
+                <i data-lucide="map-pin" aria-hidden="true"></i>
+                <span data-i18n="contactLocationMapsButton">Open in Google Maps</span>
+                <i data-lucide="external-link" class="contact-location-external" aria-hidden="true"></i>
+            </a>
+        </section>
+
+        <!-- Important Information -->
+
+        <section class="contact-section contact-important-section">
+            <div class="contact-section-header">
+                <div class="contact-section-icon">
+                    <i data-lucide="info" aria-hidden="true"></i>
+                </div>
+                <h2 data-i18n="contactImportantTitle">Important Information</h2>
+            </div>
+
+            <ul class="contact-important-list">
+                <li class="contact-important-item">
+                    <i data-lucide="phone" aria-hidden="true"></i>
+                    <p data-i18n="contactImportantUrgent">For urgent assistance, please contact us by phone.</p>
+                </li>
+                <li class="contact-important-item">
+                    <i data-lucide="door-open" aria-hidden="true"></i>
+                    <p data-i18n="contactImportantRoom">Please provide your room number when requesting assistance.</p>
+                </li>
+                <li class="contact-important-item">
+                    <i data-lucide="calendar-check" aria-hidden="true"></i>
+                    <p data-i18n="contactImportantBooking">For booking-related inquiries, please provide your booking details.</p>
+                </li>
+                <li class="contact-important-item">
+                    <i data-lucide="clock" aria-hidden="true"></i>
+                    <p data-i18n="contactImportantResponse">Response times may vary.</p>
+                </li>
+            </ul>
+        </section>
+
+    </main>
+
+    <!-- Shared Footer -->
+
+    <div data-component="footer"></div>
+
+    <!-- Lucide Icons -->
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Shared Scripts -->
+
+    <script src="../translations.js"></script>
+
+    <script src="../components.js"></script>
+
+    <script src="../script.js"></script>
+
+</body>
+
+</html>

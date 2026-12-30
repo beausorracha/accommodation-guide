@@ -107,6 +107,15 @@ function setLanguage(language) {
 
     });
 
+    // Translate image alternative text
+    document.querySelectorAll('[data-i18n-alt]').forEach((element) => {
+        const key = element.dataset.i18nAlt;
+        const translation = translations[language]?.[key];
+        if (translation) {
+            element.setAttribute('alt', translation);
+        }
+    });
+
     // Update active language button
     languageButtons.forEach(button => {
 

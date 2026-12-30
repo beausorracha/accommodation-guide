@@ -1,0 +1,924 @@
+
+<!DOCTYPE html>
+<html lang="en" class="components-loading">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Discover nearby restaurants, cafés, local markets and food delivery options near Convenient Resort.">
+
+    <title>Nearby Food | Convenient Resort</title>
+
+    <link rel="icon"
+          type="image/svg+xml"
+          href="../assets/logos/logo-withoutTypo.svg">
+
+    <!-- Google Fonts -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Thai:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- Main Stylesheet -->
+
+    <link rel="stylesheet" href="../style.css">
+
+    <!-- Component Loading Fallback -->
+
+    <script>
+        setTimeout(() => {
+            document.documentElement.classList.remove(
+                "components-loading"
+            );
+        }, 2500);
+    </script>
+
+    <noscript>
+        <style>
+            .components-loading body {
+                visibility: visible;
+                opacity: 1;
+            }
+        </style>
+    </noscript>
+
+</head>
+
+<body data-page-title="nearbyFood">
+
+    <!-- Shared Header -->
+
+    <div data-component="header"></div>
+
+    <!-- Main Content -->
+
+    <main class="main-container guide-page">
+
+        <!-- Back Navigation -->
+
+        <a href="../index.html" class="back-link">
+
+            <i data-lucide="arrow-left"></i>
+
+            <span data-i18n="navGuide">
+                Accommodation Guide
+            </span>
+
+        </a>
+
+        <!-- Page Introduction -->
+
+        <section class="page-intro">
+
+            <div class="page-icon">
+
+                <i data-lucide="utensils"></i>
+
+            </div>
+
+            <p class="section-label"
+               data-i18n="exploreAssistance">
+
+                Explore &amp; Assistance
+
+            </p>
+
+            <h1 data-i18n="nearbyFood">
+                Nearby Food
+            </h1>
+
+            <p class="page-description"
+               data-i18n="nearbyFoodIntro">
+
+                Discover nearby restaurants, cafés,
+                local markets and food delivery
+                options during your stay.
+
+            </p>
+
+        </section>
+        
+        <!-- Explore Lat Krabang Overview -->
+
+        <section class="nearby-food-overview">
+
+            <div class="nearby-food-overview-icon">
+
+                <i data-lucide="map-pin"
+                aria-hidden="true"></i>
+
+            </div>
+
+            <h2 data-i18n="foodExploreTitle">
+                Explore Lat Krabang
+            </h2>
+
+            <p data-i18n="foodExploreDescription">
+                Explore our recommended places to eat,
+                drink and shop near Convenient Resort.
+            </p>
+
+        </section>
+
+
+        <!-- Nearby Food Categories -->
+
+        <div class="nearby-food-list">
+
+            <!-- Restaurants -->
+
+            <details class="food-category" id="restaurants">
+
+                <summary class="food-category-summary">
+
+                    <div class="food-category-icon">
+                        <i data-lucide="utensils"
+                        aria-hidden="true"></i>
+                    </div>
+
+                    <div class="food-category-content">
+
+                        <h2 data-i18n="foodRestaurantsTitle">
+                            Restaurants
+                        </h2>
+
+                        <p data-i18n="foodRestaurantsDescription">
+                            Local restaurants and dining options.
+                        </p>
+
+                        <span class="food-category-count">
+                            5 <span data-i18n="foodLocationPlural">locations</span>
+                        </span>
+
+                    </div>
+
+                    <i data-lucide="chevron-down"
+                    class="food-category-chevron"
+                    aria-hidden="true"></i>
+
+                </summary>
+
+                <div class="food-category-details">
+
+                    <!-- Restaurant Locations -->
+
+                    <!-- Beyond Beef & Bar -->
+
+                    <article class="food-location-card">
+
+                        <div class="food-location-content">
+
+                            <h3 data-i18n="foodBeyondBeef">
+                                Beyond Beef &amp; Bar Rooftop Airport
+                            </h3>
+
+                            <p data-i18n="foodBeyondBeefType">
+                                Japanese BBQ
+                            </p>
+
+                        </div>
+
+                        <a href="https://maps.app.goo.gl/RFRFjS9dMvaAKryd9"
+                        class="food-maps-button"
+                        target="_blank"
+                        rel="noopener noreferrer">
+
+                            <i data-lucide="map-pin"
+                            aria-hidden="true"></i>
+
+                            <span data-i18n="foodOpenMaps">
+                                Open in Google Maps
+                            </span>
+
+                            <i data-lucide="external-link"
+                            class="food-maps-external"
+                            aria-hidden="true"></i>
+
+                        </a>
+
+                    </article>
+
+
+                    <!-- Reun Rim Num Lat Krabang -->
+
+                    <article class="food-location-card">
+
+                        <div class="food-location-content">
+
+                            <h3 data-i18n="foodReunRimNum">
+                                Reun Rim Num Lat Krabang
+                            </h3>
+
+                            <p data-i18n="foodReunRimNumType">
+                                Restaurant
+                            </p>
+
+                        </div>
+
+                        <a href="https://maps.app.goo.gl/mBeUwfZGg2722MuTA"
+                        class="food-maps-button"
+                        target="_blank"
+                        rel="noopener noreferrer">
+
+                            <i data-lucide="map-pin"
+                            aria-hidden="true"></i>
+
+                            <span data-i18n="foodOpenMaps">
+                                Open in Google Maps
+                            </span>
+
+                            <i data-lucide="external-link"
+                            class="food-maps-external"
+                            aria-hidden="true"></i>
+
+                        </a>
+
+                    </article>
+
+
+                    <!-- Suki Teenoi -->
+
+                    <article class="food-location-card">
+
+                        <div class="food-location-content">
+
+                            <h3 data-i18n="foodSukiTeenoi">
+                                Suki Teenoi Lat Krabang 24/1
+                            </h3>
+
+                            <p data-i18n="foodSukiTeenoiType">
+                                Suki restaurant
+                            </p>
+
+                        </div>
+
+                        <a href="https://maps.app.goo.gl/vb2u1Dw6Hjnk7LqH6"
+                        class="food-maps-button"
+                        target="_blank"
+                        rel="noopener noreferrer">
+
+                            <i data-lucide="map-pin"
+                            aria-hidden="true"></i>
+
+                            <span data-i18n="foodOpenMaps">
+                                Open in Google Maps
+                            </span>
+
+                            <i data-lucide="external-link"
+                            class="food-maps-external"
+                            aria-hidden="true"></i>
+
+                        </a>
+
+                    </article>
+
+
+                    <!-- Keaw Kai Krob -->
+
+                    <article class="food-location-card">
+
+                        <div class="food-location-content">
+
+                            <h3 data-i18n="foodKeawKaiKrob">
+                                Keaw Kai Krob
+                            </h3>
+
+                            <p data-i18n="foodKeawKaiKrobType">
+                                Crispy chicken
+                            </p>
+
+                        </div>
+
+                        <a href="https://maps.app.goo.gl/iV9q6fNYY4DKzoEW9"
+                        class="food-maps-button"
+                        target="_blank"
+                        rel="noopener noreferrer">
+
+                            <i data-lucide="map-pin"
+                            aria-hidden="true"></i>
+
+                            <span data-i18n="foodOpenMaps">
+                                Open in Google Maps
+                            </span>
+
+                            <i data-lucide="external-link"
+                            class="food-maps-external"
+                            aria-hidden="true"></i>
+
+                        </a>
+
+                    </article>
+
+
+                    <!-- Krua Muang Ve -->
+
+                    <article class="food-location-card">
+
+                        <div class="food-location-content">
+
+                            <h3 data-i18n="foodKruaMuangVe">
+                                Krua Muang Ve
+                            </h3>
+
+                            <p data-i18n="foodKruaMuangVeType">
+                                Restaurant
+                            </p>
+
+                        </div>
+
+                        <a href="https://maps.app.goo.gl/rbUXXQu74a3WraPP7"
+                        class="food-maps-button"
+                        target="_blank"
+                        rel="noopener noreferrer">
+
+                            <i data-lucide="map-pin"
+                            aria-hidden="true"></i>
+
+                            <span data-i18n="foodOpenMaps">
+                                Open in Google Maps
+                            </span>
+
+                            <i data-lucide="external-link"
+                            class="food-maps-external"
+                            aria-hidden="true"></i>
+
+                        </a>
+
+                    </article>
+
+
+                </div>
+
+            </details>
+
+            <!-- Shopping & Dining -->
+
+            <details class="food-category" id="shopping-dining">
+
+                <summary class="food-category-summary">
+
+                    <div class="food-category-icon">
+                        <i data-lucide="shopping-bag"
+                        aria-hidden="true"></i>
+                    </div>
+
+                    <div class="food-category-content">
+
+                        <h2 data-i18n="foodShoppingTitle">
+                            Shopping &amp; Dining
+                        </h2>
+
+                        <p data-i18n="foodShoppingDescription">
+                            Shopping malls and dining options.
+                        </p>
+
+                        <span class="food-category-count">
+                            2 <span data-i18n="foodLocationPlural">locations</span>
+                        </span>
+
+                    </div>
+
+                    <i data-lucide="chevron-down"
+                    class="food-category-chevron"
+                    aria-hidden="true"></i>
+
+                </summary>
+
+                <div class="food-category-details">
+
+                    <!-- Shopping & Dining Locations -->
+
+                    <!-- Robinson Lifestyle Lat Krabang -->
+
+                    <article class="food-location-card">
+
+                        <div class="food-location-content">
+
+                            <h3 data-i18n="foodRobinson">
+                                Robinson Lifestyle Lat Krabang
+                            </h3>
+
+                            <p data-i18n="foodShoppingMallType">
+                                Shopping mall
+                            </p>
+
+                        </div>
+
+                        <a href="https://maps.app.goo.gl/qzwxDqdERrBfsT1c8"
+                        class="food-maps-button"
+                        target="_blank"
+                        rel="noopener noreferrer">
+
+                            <i data-lucide="map-pin"
+                            aria-hidden="true"></i>
+
+                            <span data-i18n="foodOpenMaps">
+                                Open in Google Maps
+                            </span>
+
+                            <i data-lucide="external-link"
+                            class="food-maps-external"
+                            aria-hidden="true"></i>
+
+                        </a>
+
+                    </article>
+
+                    <!-- The Paseo Mall Lat Krabang -->
+
+                    <article class="food-location-card">
+
+                        <div class="food-location-content">
+
+                            <h3 data-i18n="foodPaseo">
+                                The Paseo Mall Lat Krabang
+                            </h3>
+
+                            <p data-i18n="foodShoppingMallType">
+                                Shopping mall
+                            </p>
+
+                        </div>
+
+                        <a href="https://maps.app.goo.gl/gXj8ou77ackmtDUt6"
+                        class="food-maps-button"
+                        target="_blank"
+                        rel="noopener noreferrer">
+
+                            <i data-lucide="map-pin"
+                            aria-hidden="true"></i>
+
+                            <span data-i18n="foodOpenMaps">
+                                Open in Google Maps
+                            </span>
+
+                            <i data-lucide="external-link"
+                            class="food-maps-external"
+                            aria-hidden="true"></i>
+
+                        </a>
+
+                    </article>
+
+                </div>
+
+            </details>
+
+            <!-- Convenience Stores -->
+
+            <details class="food-category" id="convenience-stores">
+
+                <summary class="food-category-summary">
+
+                    <div class="food-category-icon">
+                        <i data-lucide="store"
+                        aria-hidden="true"></i>
+                    </div>
+
+                    <div class="food-category-content">
+
+                        <h2 data-i18n="foodConvenienceTitle">
+                            Convenience Stores
+                        </h2>
+
+                        <p data-i18n="foodConvenienceDescription">
+                            Snacks, drinks and everyday essentials.
+                        </p>
+
+                        <span class="food-category-count">
+                            1 <span data-i18n="foodLocationSingular">location</span>
+                        </span>
+
+                    </div>
+
+                    <i data-lucide="chevron-down"
+                    class="food-category-chevron"
+                    aria-hidden="true"></i>
+
+                </summary>
+
+                <div class="food-category-details">
+                    
+                    <!-- Convenience Store Locations -->
+
+                    <!-- 7-Eleven -->
+
+                    <article class="food-location-card">
+
+                        <div class="food-location-content">
+
+                            <h3 data-i18n="foodSevenEleven">
+                                7-Eleven
+                            </h3>
+
+                            <p data-i18n="foodConvenienceType">
+                                Convenience store
+                            </p>
+
+                        </div>
+
+                        <a href="https://maps.app.goo.gl/gmmZ4Tpvjdj3mNaaA"
+                        class="food-maps-button"
+                        target="_blank"
+                        rel="noopener noreferrer">
+
+                            <i data-lucide="map-pin"
+                            aria-hidden="true"></i>
+
+                            <span data-i18n="foodOpenMaps">
+                                Open in Google Maps
+                            </span>
+
+                            <i data-lucide="external-link"
+                            class="food-maps-external"
+                            aria-hidden="true"></i>
+
+                        </a>
+
+                    </article>
+
+                </div>
+
+            </details>
+
+            <!-- Local Markets -->
+
+            <details class="food-category" id="local-markets">
+
+                <summary class="food-category-summary">
+
+                    <div class="food-category-icon">
+                        <i data-lucide="moon"
+                        aria-hidden="true"></i>
+                    </div>
+
+                    <div class="food-category-content">
+
+                        <h2 data-i18n="foodMarketsTitle">
+                            Local Markets
+                        </h2>
+
+                        <p data-i18n="foodMarketsDescription">
+                            Explore local food and street food.
+                        </p>
+
+                        <span class="food-category-count">
+                            1 <span data-i18n="foodLocationSingular">location</span>
+                        </span>
+
+                    </div>
+
+                    <i data-lucide="chevron-down"
+                    class="food-category-chevron"
+                    aria-hidden="true"></i>
+
+                </summary>
+
+                <div class="food-category-details">
+
+                    <!-- Local Market Locations -->
+
+                    <!-- Lat Krabang Night Market -->
+
+                    <article class="food-location-card">
+
+                        <div class="food-location-content">
+
+                            <h3 data-i18n="foodNightMarket">
+                                Lat Krabang Night Market
+                            </h3>
+
+                            <p data-i18n="foodNightMarketType">
+                                Night market
+                            </p>
+
+                        </div>
+
+                        <a href="https://maps.app.goo.gl/kQh82a5EM5M5ftrD8"
+                        class="food-maps-button"
+                        target="_blank"
+                        rel="noopener noreferrer">
+
+                            <i data-lucide="map-pin"
+                            aria-hidden="true"></i>
+
+                            <span data-i18n="foodOpenMaps">
+                                Open in Google Maps
+                            </span>
+
+                            <i data-lucide="external-link"
+                            class="food-maps-external"
+                            aria-hidden="true"></i>
+
+                        </a>
+
+                    </article>
+
+                </div>
+
+            </details>
+
+            <!-- Cafés -->
+
+            <details class="food-category" id="cafes">
+
+                <summary class="food-category-summary">
+
+                    <div class="food-category-icon">
+                        <i data-lucide="coffee"
+                        aria-hidden="true"></i>
+                    </div>
+
+                    <div class="food-category-content">
+
+                        <h2 data-i18n="foodCafesTitle">
+                            Cafés
+                        </h2>
+
+                        <p data-i18n="foodCafesDescription">
+                            Discover nearby cafés and drinks.
+                        </p>
+
+                        <span class="food-category-count">
+                            1 <span data-i18n="foodLocationSingular">location</span>
+                        </span>
+
+                    </div>
+
+                    <i data-lucide="chevron-down"
+                    class="food-category-chevron"
+                    aria-hidden="true"></i>
+
+                </summary>
+
+                <div class="food-category-details">
+
+                    <!-- Café Locations -->
+
+                    <!-- Chamatcha -->
+
+                    <article class="food-location-card">
+
+                        <div class="food-location-content">
+
+                            <h3 data-i18n="foodChamatcha">
+                                Chamatcha
+                            </h3>
+
+                            <p data-i18n="foodChamatchaType">
+                                Matcha café
+                            </p>
+
+                        </div>
+
+                        <a href="https://maps.app.goo.gl/w9fJXhRxy1LHnjH8A"
+                        class="food-maps-button"
+                        target="_blank"
+                        rel="noopener noreferrer">
+
+                            <i data-lucide="map-pin"
+                            aria-hidden="true"></i>
+
+                            <span data-i18n="foodOpenMaps">
+                                Open in Google Maps
+                            </span>
+
+                            <i data-lucide="external-link"
+                            class="food-maps-external"
+                            aria-hidden="true"></i>
+
+                        </a>
+
+                    </article>
+
+                </div>
+
+            </details>
+
+        </div>
+
+        <!-- Food Delivery -->
+
+        <section class="food-delivery-section">
+
+            <div class="food-delivery-header">
+
+                <div class="food-category-icon">
+                    <i data-lucide="bike"
+                    aria-hidden="true"></i>
+                </div>
+
+                <h2 data-i18n="foodDeliveryTitle">
+                    Food Delivery
+                </h2>
+
+            </div>
+
+            <p class="food-delivery-description"
+            data-i18n="foodDeliveryDescription">
+
+                Order food directly to Convenient Resort
+                using your preferred food delivery application.
+
+            </p>
+
+            <!-- Food Delivery Applications -->
+
+            <div class="food-delivery-apps">
+
+                <!-- GrabFood -->
+
+                <article class="food-delivery-app">
+
+                    <div class="food-delivery-app-icon">
+                        <i data-lucide="smartphone"
+                        aria-hidden="true"></i>
+                    </div>
+
+                    <div class="food-delivery-app-content">
+
+                        <h3 data-i18n="foodGrabFood">
+                            GrabFood
+                        </h3>
+
+                        <p data-i18n="foodDeliveryApp">
+                            Food delivery application
+                        </p>
+
+                    </div>
+
+                </article>
+
+                <!-- LINE MAN -->
+
+                <article class="food-delivery-app">
+
+                    <div class="food-delivery-app-icon">
+                        <i data-lucide="smartphone"
+                        aria-hidden="true"></i>
+                    </div>
+
+                    <div class="food-delivery-app-content">
+
+                        <h3 data-i18n="foodLineMan">
+                            LINE MAN
+                        </h3>
+
+                        <p data-i18n="foodDeliveryApp">
+                            Food delivery application
+                        </p>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+            <!-- Delivery Destination -->
+
+            <div class="food-delivery-destination">
+
+                <div class="food-destination-header">
+
+                    <i data-lucide="map-pin"
+                    aria-hidden="true"></i>
+
+                    <h3 data-i18n="foodDeliveryDestination">
+                        Delivery Destination
+                    </h3>
+
+                </div>
+
+                <div class="food-destination-content">
+
+                    <strong id="food-delivery-hotel-name"
+                            data-i18n="foodDeliveryHotelName">
+
+                        Convenient Resort
+
+                    </strong>
+
+                    <p id="food-delivery-hotel-area"
+                    data-i18n="foodDeliveryHotelArea">
+
+                        Lat Krabang, Bangkok, Thailand
+
+                    </p>
+
+                </div>
+
+                <!-- Copy Hotel Information -->
+
+                <button type="button"
+                        class="food-copy-button"
+                        id="food-copy-button">
+
+                    <i data-lucide="copy"
+                    aria-hidden="true"></i>
+
+                    <span data-i18n="foodCopyLocation">
+                        Copy Hotel Name &amp; Area
+                    </span>
+
+                </button>
+
+                <p class="food-copy-status"
+                id="food-copy-status"
+                role="status"
+                aria-live="polite"></p>
+
+            </div>
+
+        </section>
+        
+        <!-- Important Information -->
+
+        <section class="food-important-section">
+
+            <div class="food-important-header">
+
+                <div class="food-category-icon">
+                    <i data-lucide="info"
+                    aria-hidden="true"></i>
+                </div>
+
+                <h2 data-i18n="foodImportantTitle">
+                    Important Information
+                </h2>
+
+            </div>
+
+            <ul class="food-important-list">
+
+                <li class="food-important-item">
+
+                    <i data-lucide="calendar-clock"
+                    aria-hidden="true"></i>
+
+                    <p data-i18n="foodImportantHoursPrices">
+                        Opening hours and prices may change.
+                    </p>
+
+                </li>
+
+                <li class="food-important-item">
+
+                    <i data-lucide="clock"
+                    aria-hidden="true"></i>
+
+                    <p data-i18n="foodImportantCheckHours">
+                        Please check opening hours before visiting.
+                    </p>
+
+                </li>
+
+                <li class="food-important-item">
+
+                    <i data-lucide="bike"
+                    aria-hidden="true"></i>
+
+                    <p data-i18n="foodImportantDelivery">
+                        Food delivery availability depends
+                        on the service provider.
+                    </p>
+
+                </li>
+
+            </ul>
+
+        </section>
+
+        <!-- Shared Assistance -->
+
+        <div data-component="assistance"></div>
+
+    </main>
+
+    <!-- Shared Footer -->
+
+    <div data-component="footer"></div>
+
+    <!-- Scripts -->
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script src="../translations.js"></script>
+
+    <script src="../components.js"></script>
+
+    <script src="../script.js"></script>
+
+</body>
+
+</html>

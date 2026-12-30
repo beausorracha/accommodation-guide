@@ -311,6 +311,102 @@ const translations = {
         transferLocationAddress: "Lat Krabang, Bangkok, Thailand",
         transferOpenMaps: "Open in Google Maps",
 
+        // ========================================
+        // NEARBY FOOD
+        // ========================================
+
+        // Page Introduction
+
+        nearbyFoodIntro: "Discover nearby restaurants, cafés, local markets and food delivery options during your stay.",
+
+        // Explore Lat Krabang
+
+        foodExploreTitle: "Explore Lat Krabang",
+        foodExploreDescription: "Explore our recommended places to eat, drink and shop near Convenient Resort.",
+
+        // Restaurants
+
+        foodRestaurantsTitle: "Restaurants",
+        foodRestaurantsDescription: "Local restaurants and dining options.",
+
+        foodBeyondBeef: "Beyond Beef & Bar Rooftop Airport",
+        foodBeyondBeefType: "Japanese BBQ",
+
+        foodReunRimNum: "Reun Rim Num Lat Krabang",
+        foodReunRimNumType: "Restaurant",
+
+        foodSukiTeenoi: "Suki Teenoi Lat Krabang 24/1",
+        foodSukiTeenoiType: "Suki restaurant",
+
+        foodKeawKaiKrob: "Keaw Kai Krob",
+        foodKeawKaiKrobType: "Crispy chicken",
+
+        foodKruaMuangVe: "Krua Muang Ve",
+        foodKruaMuangVeType: "Restaurant",
+
+        // Shopping & Dining
+
+        foodShoppingTitle: "Shopping & Dining",
+        foodShoppingDescription: "Shopping malls and dining options.",
+
+        foodRobinson: "Robinson Lifestyle Lat Krabang",
+        foodPaseo: "The Paseo Mall Lat Krabang",
+        foodShoppingMallType: "Shopping mall",
+
+        // Convenience Stores
+
+        foodConvenienceTitle: "Convenience Stores",
+        foodConvenienceDescription: "Snacks, drinks and everyday essentials.",
+
+        foodSevenEleven: "7-Eleven",
+        foodConvenienceType: "Convenience store",
+
+        // Local Markets
+
+        foodMarketsTitle: "Local Markets",
+        foodMarketsDescription: "Explore local food and street food.",
+
+        foodNightMarket: "Lat Krabang Night Market",
+        foodNightMarketType: "Night market",
+
+        // Cafés
+
+        foodCafesTitle: "Cafés",
+        foodCafesDescription: "Discover nearby cafés and drinks.",
+
+        foodChamatcha: "Chamatcha",
+        foodChamatchaType: "Matcha café",
+
+        // Shared Location Labels
+
+        foodLocationSingular: "location",
+        foodLocationPlural: "locations",
+        foodOpenMaps: "Open in Google Maps",
+
+        // Food Delivery
+
+        foodDeliveryTitle: "Food Delivery",
+        foodDeliveryDescription: "Order food directly to Convenient Resort using your preferred food delivery application.",
+
+        foodGrabFood: "GrabFood",
+        foodLineMan: "LINE MAN",
+        foodDeliveryApp: "Food delivery application",
+
+        foodDeliveryDestination: "Delivery Destination",
+        foodDeliveryHotelName: "Convenient Resort",
+        foodDeliveryHotelArea: "Lat Krabang, Bangkok, Thailand",
+
+        foodCopyLocation: "Copy Hotel Name & Area",
+        foodCopySuccess: "Copied!",
+        foodCopyError: "Unable to copy. Please copy the hotel information manually.",
+
+        // Important Information
+
+        foodImportantTitle: "Important Information",
+        foodImportantHoursPrices: "Opening hours and prices may change.",
+        foodImportantCheckHours: "Please check opening hours before visiting.",
+        foodImportantDelivery: "Food delivery availability depends on the service provider.",
+
 
     },
 
@@ -362,7 +458,7 @@ const translations = {
         // Explore & Assistance
         exploreAssistance: "สถานที่ใกล้เคียงและความช่วยเหลือ",
 
-        nearbyFood: "ร้านอาหารใกล้เคียง",
+        nearbyFood: "อาหารและร้านค้าใกล้ที่พัก",
         nearbyFoodDescription: "แนะนำร้านอาหารใกล้ที่พัก",
 
         contactAssistance: "ติดต่อและขอความช่วยเหลือ",
@@ -626,6 +722,103 @@ const translations = {
         transferLocationTitle: "ที่ตั้งของที่พัก",
         transferLocationAddress: "ลาดกระบัง กรุงเทพมหานคร",
         transferOpenMaps: "เปิดใน Google Maps",
+
+        // ========================================
+        // NEARBY FOOD
+        // ========================================
+
+        // Page Introduction
+
+        nearbyFoodIntro: "แนะนำร้านอาหาร คาเฟ่ ตลาด และบริการสั่งอาหารเดลิเวอรี เพื่อความสะดวกตลอดการเข้าพัก",
+
+        // Explore Lat Krabang
+
+        foodExploreTitle: "สำรวจย่านลาดกระบัง",
+        foodExploreDescription: "สำรวจร้านอาหาร เครื่องดื่ม และแหล่งช้อปปิ้งที่เราแนะนำใกล้คอนวิเนียนรีสอร์ท",
+
+        // Restaurants
+
+        foodRestaurantsTitle: "ร้านอาหาร",
+        foodRestaurantsDescription: "ร้านอาหารและแหล่งของกินใกล้ที่พัก",
+
+        foodBeyondBeef: "Beyond Beef & Bar Rooftop Airport",
+        foodBeyondBeefType: "อาหารญี่ปุ่นและปิ้งย่าง",
+
+        foodReunRimNum: "เรือนริมน้ำลาดกระบัง",
+        foodReunRimNumType: "ร้านอาหาร",
+
+        foodSukiTeenoi: "สุกี้ตี๋น้อย ลาดกระบัง 24/1",
+        foodSukiTeenoiType: "ร้านสุกี้",
+
+        foodKeawKaiKrob: "แก้วไก่กรอบ",
+        foodKeawKaiKrobType: "ไก่กรอบ",
+
+        foodKruaMuangVe: "Krua Muang Ve",
+        foodKruaMuangVeType: "ร้านอาหาร",
+
+        // Shopping & Dining
+
+        foodShoppingTitle: "ศูนย์การค้า",
+        foodShoppingDescription: "ศูนย์การค้าและร้านอาหาร",
+
+        foodRobinson: "โรบินสัน ไลฟ์สไตล์ ลาดกระบัง",
+        foodPaseo: "เดอะพาซิโอ มอลล์ ลาดกระบัง",
+        foodShoppingMallType: "ศูนย์การค้า",
+
+        // Convenience Stores
+
+        foodConvenienceTitle: "ร้านสะดวกซื้อ",
+        foodConvenienceDescription: "ขนม เครื่องดื่ม และของใช้ประจำวัน",
+
+        foodSevenEleven: "เซเว่น อีเลฟเว่น",
+        foodConvenienceType: "ร้านสะดวกซื้อ",
+
+        // Local Markets
+
+        foodMarketsTitle: "ตลาดท้องถิ่น",
+        foodMarketsDescription: "แหล่งอาหารและของกินท้องถิ่น",
+
+        foodNightMarket: "ตลาดนัดหน้าเขต ลาดกระบัง 38/5",
+        foodNightMarketType: "ตลาดนัดกลางคืน",
+
+        // Cafés
+
+        foodCafesTitle: "คาเฟ่",
+        foodCafesDescription: "ร้านคาเฟ่และเครื่องดื่มใกล้ที่พัก",
+
+        foodChamatcha: "Chamatcha",
+        foodChamatchaType: "คาเฟ่มัทฉะ",
+
+        // Shared Location Labels
+
+        foodLocationSingular: "สถานที่",
+        foodLocationPlural: "สถานที่",
+        foodOpenMaps: "เปิดใน Google Maps",
+
+        // Food Delivery
+
+        foodDeliveryTitle: "บริการสั่งอาหารเดลิเวอรี",
+        foodDeliveryDescription: "สั่งอาหารมาส่งที่คอนวิเนียนรีสอร์ทผ่านแอปพลิเคชันที่คุณต้องการ",
+
+        foodGrabFood: "GrabFood",
+        foodLineMan: "LINE MAN",
+        foodDeliveryApp: "แอปพลิเคชันสั่งอาหาร",
+
+        foodDeliveryDestination: "สถานที่จัดส่ง",
+        foodDeliveryHotelName: "คอนวิเนียนรีสอร์ท",
+        foodDeliveryHotelArea: "ลาดกระบัง กรุงเทพมหานคร",
+
+        foodCopyLocation: "คัดลอกชื่อและพื้นที่ของที่พัก",
+        foodCopySuccess: "คัดลอกแล้ว!",
+        foodCopyError: "ไม่สามารถคัดลอกได้ กรุณาคัดลอกข้อมูลที่พักด้วยตนเอง",
+
+        // Important Information
+
+        foodImportantTitle: "ข้อมูลสำคัญ",
+        foodImportantHoursPrices: "เวลาเปิด–ปิดและราคาอาจมีการเปลี่ยนแปลง",
+        foodImportantCheckHours: "กรุณาตรวจสอบเวลาเปิด–ปิดก่อนเดินทาง",
+        foodImportantDelivery: "ความพร้อมในการจัดส่งอาหารขึ้นอยู่กับผู้ให้บริการ",
+
 
     }
 

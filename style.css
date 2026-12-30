@@ -4263,3 +4263,856 @@ html[lang="th"] .transfer-location-content p {
     }
 
 }
+
+/* ========================================
+   NEARBY FOOD — OVERVIEW
+======================================== */
+
+.nearby-food-overview {
+    background-color: var(--color-primary);
+    color: var(--color-surface);
+    border-radius: var(--radius-lg);
+    padding: 24px;
+    margin-bottom: 32px;
+}
+
+.nearby-food-overview-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 56px;
+    height: 56px;
+    background-color: rgba(255, 255, 255, 0.12);
+    border-radius: var(--radius-md);
+    margin-bottom: 16px;
+}
+
+.nearby-food-overview-icon svg {
+    width: 28px;
+    height: 28px;
+}
+
+.nearby-food-overview h2 {
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 1.4;
+    color: var(--color-surface);
+    margin: 0 0 12px;
+}
+
+.nearby-food-overview p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.85);
+    margin: 0;
+}
+
+
+/* Thai Typography */
+
+html[lang="th"] .nearby-food-overview h2 {
+    line-height: 1.6;
+}
+
+html[lang="th"] .nearby-food-overview p {
+    line-height: 1.8;
+}
+
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+
+    .nearby-food-overview {
+        padding: 20px;
+        margin-bottom: 24px;
+    }
+
+    .nearby-food-overview-icon {
+        width: 48px;
+        height: 48px;
+        margin-bottom: 12px;
+    }
+
+    .nearby-food-overview-icon svg {
+        width: 24px;
+        height: 24px;
+    }
+
+    .nearby-food-overview h2 {
+        font-size: 20px;
+        margin-bottom: 8px;
+    }
+
+    .nearby-food-overview p {
+        font-size: 14px;
+    }
+
+}
+
+/* ========================================
+   NEARBY FOOD — CATEGORY ACCORDIONS
+======================================== */
+
+.nearby-food-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 32px;
+}
+
+
+/* Category Card */
+
+.food-category {
+    background-color: var(--color-surface);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+}
+
+
+/* Category Summary */
+
+.food-category-summary {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 24px;
+    cursor: pointer;
+    list-style: none;
+}
+
+.food-category-summary::-webkit-details-marker {
+    display: none;
+}
+
+.food-category-summary::marker {
+    content: "";
+}
+
+.food-category-summary:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: -4px;
+    border-radius: var(--radius-lg);
+}
+
+
+/* Category Icon */
+
+.food-category-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    background-color: #F0F2ED;
+    color: var(--color-primary);
+    border-radius: var(--radius-md);
+}
+
+.food-category-icon svg {
+    width: 24px;
+    height: 24px;
+}
+
+
+/* Category Text */
+
+.food-category-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.food-category-content h2 {
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1.4;
+    color: var(--color-primary);
+    margin: 0 0 4px;
+}
+
+.food-category-content p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--color-text-muted);
+    margin: 0;
+}
+
+.food-category-count {
+    display: block;
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 1.5;
+    color: var(--color-secondary);
+    margin-top: 6px;
+}
+
+
+/* Expand / Collapse Chevron */
+
+.food-category-chevron {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+    color: var(--color-primary);
+    transition: transform 0.2s ease;
+}
+
+.food-category[open] .food-category-chevron {
+    transform: rotate(180deg);
+}
+
+
+/* Expanded Category Content */
+
+.food-category-details {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 0 24px;
+    padding: 20px 0 24px;
+    border-top: 1px solid var(--color-border);
+}
+
+
+/* Thai Typography */
+
+html[lang="th"] .food-category-content h2 {
+    line-height: 1.6;
+}
+
+html[lang="th"] .food-category-content p {
+    line-height: 1.8;
+}
+
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+
+    .nearby-food-list {
+        gap: 12px;
+        margin-bottom: 24px;
+    }
+
+    .food-category-summary {
+        padding: 16px;
+        gap: 12px;
+    }
+
+    .food-category-icon {
+        width: 40px;
+        height: 40px;
+    }
+
+    .food-category-icon svg {
+        width: 20px;
+        height: 20px;
+    }
+
+    .food-category-content h2 {
+        font-size: 18px;
+    }
+
+    .food-category-content p {
+        font-size: 13px;
+    }
+
+    .food-category-count {
+        font-size: 12px;
+        margin-top: 4px;
+    }
+
+    .food-category-chevron {
+        width: 18px;
+        height: 18px;
+    }
+
+    .food-category-details {
+        margin: 0 16px;
+        padding: 16px 0;
+        gap: 12px;
+    }
+
+}
+
+
+/* Reduced Motion Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .food-category-chevron {
+        transition: none;
+    }
+
+}
+
+/* ========================================
+   NEARBY FOOD — LOCATION CARDS
+======================================== */
+
+.food-location-card {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 16px;
+    background-color: #F5F7F3;
+    border-radius: var(--radius-md);
+    min-width: 0;
+}
+
+
+/* Location Information */
+
+.food-location-content {
+    min-width: 0;
+}
+
+.food-location-content h3 {
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.4;
+    color: var(--color-primary);
+    overflow-wrap: anywhere;
+    margin: 0 0 4px;
+}
+
+.food-location-content p {
+    font-size: 13px;
+    line-height: 1.6;
+    color: var(--color-text-muted);
+    margin: 0;
+}
+
+
+/* Google Maps Button */
+
+.food-maps-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    width: 100%;
+    min-height: 44px;
+    box-sizing: border-box;
+    padding: 12px 16px;
+
+    background-color: var(--color-primary);
+    color: var(--color-surface);
+
+    border-radius: var(--radius-md);
+    text-decoration: none;
+    text-align: center;
+
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.5;
+
+    transition: background-color 0.2s ease;
+}
+
+.food-maps-button:hover {
+    background-color: #465B50;
+    color: var(--color-surface);
+}
+
+.food-maps-button:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 3px;
+}
+
+.food-maps-button svg {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+}
+
+.food-maps-button .food-maps-external {
+    width: 14px;
+    height: 14px;
+}
+
+.food-maps-button span {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+
+/* Thai Typography */
+
+html[lang="th"] .food-location-content h3 {
+    line-height: 1.6;
+}
+
+html[lang="th"] .food-location-content p {
+    line-height: 1.8;
+}
+
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+
+    .food-location-card {
+        padding: 12px;
+        gap: 12px;
+    }
+
+    .food-location-content h3 {
+        font-size: 15px;
+    }
+
+    .food-location-content p {
+        font-size: 13px;
+    }
+
+    .food-maps-button {
+        padding: 12px;
+        gap: 8px;
+        font-size: 13px;
+    }
+
+    .food-maps-button svg {
+        width: 16px;
+        height: 16px;
+    }
+
+    .food-maps-button .food-maps-external {
+        width: 12px;
+        height: 12px;
+    }
+
+}
+
+
+/* Reduced Motion Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .food-maps-button {
+        transition: none;
+    }
+
+}
+
+/* ========================================
+   NEARBY FOOD — FOOD DELIVERY
+======================================== */
+
+.food-delivery-section {
+    background-color: var(--color-surface);
+    border-radius: var(--radius-lg);
+    padding: 24px;
+    margin-bottom: 32px;
+}
+
+/* Section Header */
+
+.food-delivery-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+.food-delivery-header h2 {
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 1.4;
+    color: var(--color-primary);
+    margin: 0;
+}
+
+.food-delivery-description {
+    font-size: 15px;
+    line-height: 1.6;
+    color: var(--color-text-muted);
+    margin: 0 0 24px;
+}
+
+/* Delivery Applications */
+
+.food-delivery-apps {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.food-delivery-app {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 16px;
+    background-color: #F5F7F3;
+    border-radius: var(--radius-md);
+}
+
+.food-delivery-app-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    background-color: #E3E7DE;
+    color: var(--color-primary);
+    border-radius: var(--radius-sm);
+}
+
+.food-delivery-app-icon svg {
+    width: 24px;
+    height: 24px;
+}
+
+.food-delivery-app-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.food-delivery-app-content h3 {
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.4;
+    color: var(--color-primary);
+    margin: 0 0 4px;
+}
+
+.food-delivery-app-content p {
+    font-size: 13px;
+    line-height: 1.6;
+    color: var(--color-text-muted);
+    margin: 0;
+}
+
+/* Delivery Destination */
+
+.food-delivery-destination {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 20px;
+    background-color: #F0F2ED;
+    border-radius: var(--radius-md);
+}
+
+.food-destination-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--color-primary);
+}
+
+.food-destination-header svg {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+}
+
+.food-destination-header h3 {
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.5;
+    margin: 0;
+}
+
+.food-destination-content strong {
+    display: block;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1.4;
+    color: var(--color-primary);
+    margin-bottom: 4px;
+}
+
+.food-destination-content p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--color-text-muted);
+    margin: 0;
+}
+
+/* Copy Hotel Information Button */
+
+.food-copy-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    width: 100%;
+    min-height: 44px;
+    box-sizing: border-box;
+    padding: 12px 16px;
+
+    border: none;
+    border-radius: var(--radius-md);
+
+    background-color: var(--color-primary);
+    color: var(--color-surface);
+
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.5;
+    text-align: center;
+
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.food-copy-button:hover {
+    background-color: #465B50;
+}
+
+.food-copy-button:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 3px;
+}
+
+.food-copy-button svg {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+}
+
+.food-copy-button span {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+/* Copy Feedback */
+
+.food-copy-status {
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.6;
+    text-align: center;
+    color: var(--color-primary);
+    margin: 0;
+}
+
+.food-copy-status:empty {
+    margin-top: -16px;
+}
+
+.food-copy-status.is-error {
+    color: #A33D3D;
+}
+
+/* Thai Typography */
+
+html[lang="th"] .food-delivery-header h2,
+html[lang="th"] .food-destination-content strong,
+html[lang="th"] .food-delivery-app-content h3 {
+    line-height: 1.6;
+}
+
+html[lang="th"] .food-delivery-description,
+html[lang="th"] .food-delivery-app-content p,
+html[lang="th"] .food-destination-content p,
+html[lang="th"] .food-copy-status {
+    line-height: 1.8;
+}
+
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+
+    .food-delivery-section {
+        padding: 16px;
+        margin-bottom: 24px;
+    }
+
+    .food-delivery-header {
+        gap: 12px;
+        margin-bottom: 12px;
+    }
+
+    .food-delivery-header h2 {
+        font-size: 18px;
+    }
+
+    .food-delivery-description {
+        font-size: 14px;
+        margin-bottom: 20px;
+    }
+
+    .food-delivery-apps {
+        margin-bottom: 20px;
+    }
+
+    .food-delivery-app {
+        padding: 12px;
+        gap: 12px;
+    }
+
+    .food-delivery-app-icon {
+        width: 40px;
+        height: 40px;
+    }
+
+    .food-delivery-app-icon svg {
+        width: 20px;
+        height: 20px;
+    }
+
+    .food-delivery-app-content h3 {
+        font-size: 15px;
+    }
+
+    .food-delivery-destination {
+        padding: 16px;
+        gap: 12px;
+    }
+
+    .food-destination-header h3 {
+        font-size: 14px;
+    }
+
+    .food-destination-content strong {
+        font-size: 18px;
+    }
+
+    .food-destination-content p {
+        font-size: 13px;
+    }
+
+    .food-copy-button {
+        padding: 12px;
+        font-size: 13px;
+        gap: 8px;
+    }
+
+    .food-copy-button svg {
+        width: 16px;
+        height: 16px;
+    }
+
+    .food-copy-status:empty {
+        margin-top: -12px;
+    }
+
+}
+
+/* Reduced Motion Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .food-copy-button {
+        transition: none;
+    }
+
+}
+
+/* ========================================
+   NEARBY FOOD — IMPORTANT INFORMATION
+======================================== */
+
+.food-important-section {
+    background-color: var(--color-surface);
+    border-radius: var(--radius-lg);
+    padding: 24px;
+    margin-bottom: 32px;
+}
+
+/* Section Header */
+
+.food-important-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.food-important-header h2 {
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 1.4;
+    color: var(--color-primary);
+    margin: 0;
+}
+
+/* Information List */
+
+.food-important-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.food-important-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.food-important-item svg {
+    width: 22px;
+    height: 22px;
+    flex-shrink: 0;
+    color: var(--color-primary);
+    margin-top: 1px;
+}
+
+.food-important-item p {
+    flex: 1;
+    min-width: 0;
+    font-size: 15px;
+    line-height: 1.6;
+    color: var(--color-text-muted);
+    margin: 0;
+}
+
+/* Thai Typography */
+
+html[lang="th"] .food-important-header h2 {
+    line-height: 1.6;
+}
+
+html[lang="th"] .food-important-item p {
+    line-height: 1.8;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+
+    .food-important-section {
+        padding: 16px;
+        margin-bottom: 24px;
+    }
+
+    .food-important-header {
+        gap: 12px;
+        margin-bottom: 20px;
+    }
+
+    .food-important-header h2 {
+        font-size: 18px;
+    }
+
+    .food-important-list {
+        gap: 12px;
+    }
+
+    .food-important-item {
+        gap: 10px;
+    }
+
+    .food-important-item svg {
+        width: 20px;
+        height: 20px;
+    }
+
+    .food-important-item p {
+        font-size: 14px;
+    }
+
+}

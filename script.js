@@ -259,3 +259,124 @@ initializeWebsite()
             "components-ready"
         );
     });
+
+
+// ========================================
+// NEARBY FOOD — COPY HOTEL INFORMATION
+// ========================================
+
+function initializeFoodDeliveryCopy() {
+
+    const copyButton = document.getElementById(
+        "food-copy-button"
+    );
+
+    const hotelName = document.getElementById(
+        "food-delivery-hotel-name"
+    );
+
+    const hotelArea = document.getElementById(
+        "food-delivery-hotel-area"
+    );
+
+    const copyStatus = document.getElementById(
+        "food-copy-status"
+    );
+
+
+    // Only initialize on the Nearby Food page
+
+    if (!copyButton || !hotelName ||
+        !hotelArea || !copyStatus) {
+        return;
+    }
+
+
+    let feedbackTimer;
+
+
+    // Copy hotel information
+
+    copyButton.addEventListener("click", async () => {
+
+        clearTimeout(feedbackTimer);
+
+        copyStatus.textContent = "";
+        copyStatus.classList.remove("is-error");
+
+        const hotelInformation = [
+            hotelName.textContent.trim(),
+            hotelArea.textContent.trim()
+        ].join("\n");
+
+        let feedbackKey;
+
+        try {
+
+            if (!navigator.clipboard) {
+                throw new Error("Clipboard unavailable");
+            }
+
+            await navigator.clipboard.writeText(
+                hotelInformation
+            );
+
+            feedbackKey = "foodCopySuccess";
+
+        } catch (error) {
+
+            feedbackKey = "foodCopyError";
+
+            copyStatus.classList.add("is-error");
+
+        }
+
+        const language =
+            document.documentElement.lang === "th"
+                ? "th"
+                : "en";
+
+        copyStatus.textContent =
+            translations[language][feedbackKey];
+
+
+        // Clear feedback after four seconds
+
+        feedbackTimer = setTimeout(() => {
+
+            copyStatus.textContent = "";
+            copyStatus.classList.remove("is-error");
+
+        }, 4000);
+
+    });
+
+
+    // Clear feedback when switching languages
+
+    document.addEventListener("languageChanged", () => {
+
+        clearTimeout(feedbackTimer);
+
+        copyStatus.textContent = "";
+        copyStatus.classList.remove("is-error");
+
+    });
+
+}
+
+
+// Initialize after the page is ready
+
+if (document.readyState === "loading") {
+
+    document.addEventListener(
+        "DOMContentLoaded",
+        initializeFoodDeliveryCopy
+    );
+
+} else {
+
+    initializeFoodDeliveryCopy();
+
+}
